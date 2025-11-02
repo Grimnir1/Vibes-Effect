@@ -38,7 +38,7 @@ function Portraits() {
             </section>
 
             <div className="container">
-                <p className="lead">
+                <p className="lead text-center">
                     Explore our corporate headshots portfolio, where each image delves into the unique stories and emotions of its subject. Our work aims to capture the essence of individuals, creating portraits that are both visually striking and deeply personal.
                 </p>
             </div>

@@ -45,8 +45,8 @@ function CorporatePhotography() {
                 <div className="container">
                     <div className="row">
                         <div className="col-md-12">
-                            <h2>Photography</h2>
-                            <p>At Vibes Effect Media, we take pride in capturing the energy, connections, and memorable moments that make each conference and corporate event unique. Our team specializes in professional event photography, traveling across the country to document gatherings of all sizes and industries. From intimate leadership retreats to large-scale conventions and trade shows, we bring a detail-oriented and creative approach to every event.</p>
+                            {/* <h2>Photography</h2> */}
+                            <p className="text-center">At Vibes Effect Media, we take pride in capturing the energy, connections, and memorable moments that make each conference and corporate event unique. Our team specializes in professional event photography, traveling across the country to document gatherings of all sizes and industries. From intimate leadership retreats to large-scale conventions and trade shows, we bring a detail-oriented and creative approach to every event.</p>
                         </div>
                     </div>
                 </div>

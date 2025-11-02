@@ -1,5 +1,5 @@
 import SEO from "../components/SEO";
-
+import "../css/VideoProduction.css";
 
 function VideoProduction() {
     const structuredData = {
@@ -39,15 +39,30 @@ function VideoProduction() {
             <section>
                 <div className="container">
                     <div className="row">
-                        <div className="col-md-12">
-                            <h2>Video Production</h2>
-                            <p>Professional video production services by Vibes Effect Media. We create engaging and memorable videos for corporate events, celebrations, and special occasions across Nigeria.</p>
+                        <div className="col-md-12 text-center text-primary">
+                            {/* <h2>Video Production</h2> */}
+                            <p>At Vibes Effect Media, we specialize in crafting compelling corporate videos that capture the essence of your brand and events. From engaging promotional content to impactful event recap videos, our team ensures your story is told with creativity and professionalism. Whether it's a conference, seminar, or company milestone, we bring your vision to life with stunning visuals and seamless storytelling. Let us help you make a lasting impression.</p>
                         </div>
                     </div>
                 </div>
 
                 <div>
-                    
+                    <div className="video-container container">
+                        <div>
+                            <video src="/Video/HALHAD Foundation.mp4" 
+                                    controls
+                                    autoPlay
+                                    muted
+                            ></video>
+                        </div>
+                        <div>
+                            <video src="/Video/HALHAD Foundation Founders Speech.mp4" 
+                                    controls
+                                    autoPlay
+                                    muted
+                            ></video>
+                        </div>
+                    </div>
                 </div>
             </section>
         
