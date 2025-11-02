@@ -1,0 +1,223 @@
+.banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(/tea1.webp);
+    background-size: cover;
+    background-position: top;
+    color: white;
+    text-align: center;
+    padding: 100px 0;
+    height: 100dvh;
+    display: flex;
+    align-items: center;
+}
+
+@media screen and (max-width: 480px) {
+    .vm {
+        display: block;
+    }
+}
+
+.lead2 {
+    font-size: 1.2rem;
+    color:var(--primary-color);
+}
+
+/* Team Section Styles */
+.team-section {
+    background-color: #f8f9fa;
+}
+
+.team-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.team-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    height: 350px;
+}
+
+.team-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.team-info {
+    padding: 25px;
+    text-align: center;
+}
+
+.team-name {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.team-role {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.team-bio {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+}
+
+@media screen and (max-width: 768px) {
+    .team-image-wrapper {
+        height: 300px;
+    }
+
+    .team-info {
+        padding: 20px;
+    }
+
+    .team-name {
+        font-size: 1.3rem;
+    }
+    /* .lead2{
+        font-size: 1rem;
+    } */
+}
+
+/* Awards Section Styles */
+.awards-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.award-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.award-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+.award-card img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+
+.award-content {
+    text-align: left;
+}
+
+.award-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ffd700;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.award-organization {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.award-description {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 15px;
+}
+
+.award-highlight {
+    background: rgba(255, 215, 0, 0.1);
+    border-left: 4px solid #ffd700;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 8px;
+    position: relative;
+}
+
+.award-highlight .fa-quote-left {
+    font-size: 24px;
+    color: #ffd700;
+    opacity: 0.5;
+    margin-bottom: 10px;
+}
+
+.award-quote {
+    font-size: 1.1rem;
+    font-style: italic;
+    color: #fff;
+    margin: 0;
+    line-height: 1.7;
+    font-weight: 500;
+}
+
+@media screen and (max-width: 768px) {
+    .award-card {
+        padding: 25px;
+    }
+
+    .award-card img {
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .award-title {
+        font-size: 1.5rem;
+    }
+
+    .award-organization {
+        font-size: 1rem;
+    }
+
+    .award-description {
+        font-size: 0.95rem;
+    }
+
+    .award-quote {
+        font-size: 1rem;
+    }
+
+    .award-content {
+        text-align: center;
+        margin-top: 20px;
+    }
+}
+
+
+
+.left-image{
+    max-width: 100%;
+}
+
+.who-we-are > p{
+    font-size: larger;
+}

@@ -1,0 +1,183 @@
+/* Footer styles from Angular project */
+.main-content {
+    flex: 1;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.footer {
+    background: var(--primary-color, #282c34);
+    color: #ffffff;
+    padding: 3rem 0 1rem;
+    margin-top: auto;
+    animation: slideUp 0.8s ease-out;
+}
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+    margin-bottom: 2rem;
+}
+.footer-section h5 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #ffffff;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+.footer-section h5::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 3px;
+    background: linear-gradient(90deg, #ff6b6b, #4ecdc4);
+    border-radius: 2px;
+}
+.footer-section p {
+    color:whitesmoke;
+    margin-bottom: 1rem;
+}
+.footer-links {
+    list-style: none;
+}
+.footer-links li {
+    margin-bottom: 0.75rem;
+}
+.footer-links a {
+    color:whitesmoke;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+}
+.footer-links a:hover {
+    color: #4ecdc4;
+    transform: translateX(8px);
+}
+.footer-links a::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #ff6b6b, #4ecdc4);
+    transition: width 0.3s ease;
+}
+.footer-links a:hover::before {
+    width: 100%;
+}
+.social-links {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    color: #ffffff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.social-links a:hover {
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+.social-links a.facebook:hover {
+    background: linear-gradient(135deg, #3b5998, #8b9dc3);
+}
+.social-links a.instagram:hover {
+    background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+}
+.social-links a.twitter:hover {
+    background: linear-gradient(135deg, #1da1f2, #0d8bd9);
+}
+.social-links a.linkedin:hover {
+    background: linear-gradient(135deg, #0077b5, #00a0dc);
+}
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: whitesmoke;
+}
+.footer-bottom p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+.contact-info {
+    margin-top: 1rem;
+}
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    color: whitesmoke;
+}
+.contact-item i {
+    width: 20px;
+    margin-right: 0.75rem;
+    color: #4ecdc4;
+}
+@media (max-width: 768px) {
+    .footer {
+        padding: 2rem 0 1rem;
+    }
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        text-align: center;
+    }
+    .footer-section h5::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .social-links {
+        justify-content: center;
+    }
+    .contact-item {
+        justify-content: center;
+    }
+}
+@media (max-width: 480px) {
+    .footer-container {
+        padding: 0 0.75rem;
+    }
+    .footer-content {
+        gap: 1.5rem;
+    }
+    .social-links a {
+        width: 40px;
+        height: 40px;
+    }
+}
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.footer-section {
+    transition: transform 0.3s ease;
+    border-radius: 8px;
+}

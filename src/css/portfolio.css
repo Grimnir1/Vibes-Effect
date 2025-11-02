@@ -1,0 +1,128 @@
+.wedding {
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(/WISEST3.webp);
+    background-size: cover;
+    height: 90dvh;
+    margin-bottom: 30px;
+    padding: 30px;
+    background-repeat: no-repeat;
+}
+
+.portraits {
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(/index1.webp);
+    height: 90dvh;
+    margin-bottom: 30px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.events {
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(/tea3.webp);
+    height: 90dvh;
+    margin-bottom: 30px;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.corporate {
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(/CORPORATEHEADSHOTS/landscape1.png);
+    height: 90dvh;
+    margin-bottom: 30px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.main-title {
+    font-size: 3rem;
+}
+
+.portfolio-button {
+    border: 1px solid black;
+    padding: 15px;
+    padding-left: 60px;
+    padding-right: 60px;
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    border-radius: 7px;
+}
+
+.portfolio-button:hover {
+    background-color: transparent;
+    color: black;
+    transition: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+}
+
+@media screen and (max-width: 768px) {
+    .portfolio-button {
+        padding: 10px;
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+    
+    .main-title {
+        font-size: 2rem;
+    }
+    
+    .wedding {
+        height: 50dvh;
+    }
+    
+    .portraits {
+        height: 50dvh;
+        background-position: center;
+    }
+    
+    .events {
+        height: 50dvh;
+    }
+    
+    .corporate {
+        height: 50dvh;
+    }
+}
+
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(/tea1.webp);
+    background-size: cover;
+    background-position: top;
+    height: 100vh;
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white !important;
+}
+
+.hero h1,
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+@media screen and (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .hero p {
+        font-size: 1.2rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+}
