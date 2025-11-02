@@ -31,7 +31,7 @@ function Portraits() {
                     <div className="row justify-content-center text-center mb-5">
                         <div className="col-md-8">
                             {/* <h2 className="display-5 section-header">Portrait Photography</h2> */}
-                            <h2 className="display-5 section-header">Corporate Headshots</h2>
+                            <h2 className="display-5 section-header">Headshots</h2>
                         </div>
                     </div>
                 </div>
@@ -65,7 +65,6 @@ function Portraits() {
                         // "/selected2.jpg",
                         // "/selected3.jpg",
                         // "/selected6.jpg",
-
                         "/Headshot1.jpg",
                         "/CORPORATEHEADSHOTS/DIMGBAH-JOY-PORTRAIT-3A-4cb7dada-2500.webp",
                         "/Headshot2.jpg",

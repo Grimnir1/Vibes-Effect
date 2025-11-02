@@ -30,7 +30,7 @@ function CorporateHeadshots() {
         <div className="container py-5">
           <div className="row justify-content-center text-center mb-5">
             <div className="col-md-8">
-              <h2 className="display-5 section-header">Corporate Headshots</h2>
+              <h2 className="display-5 section-header">Headshots</h2>
             </div>
           </div>
         </div>

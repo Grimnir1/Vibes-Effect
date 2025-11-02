@@ -20,7 +20,7 @@ function Navbar() {
   const dropdownItems = {
     services: [
       { label: "Headshots", path: "/gallery/portrait" },
-      { label: "Corprorate Photography", path: "/corporate-photography" },
+      { label: "Photography", path: "/corporate-photography" },
       { label: "Video Production", path: "/video-production" }
     ],
     information: [
