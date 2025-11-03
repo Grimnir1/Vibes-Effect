@@ -38,33 +38,14 @@ function Portraits() {
             </section>
 
             <div className="container">
-                <p className="lead text-center">
-                    Explore our corporate headshots portfolio, where each image delves into the unique stories and emotions of its subject. Our work aims to capture the essence of individuals, creating portraits that are both visually striking and deeply personal.
+                <p className="text-center text-primary">
+                    At Vibes Effect Media, we understand that first impressions matter—especially in the corporate world. Your headshot is often the first introduction to potential clients, partners, or employers. That’s why we specialize in creating high-quality, professional headshots that convey confidence, approachability, and professionalism. Whether you’re building your company’s website, updating LinkedIn profiles, or refreshing your marketing materials, our corporate headshots are designed to help you and your team stand out.
                 </p>
             </div>
 
             <section className="images-display">
                 <div className="layout-container container-fluid">
                     {[
-                        // "/selected1.jpg",
-                        // "/CORPORATEHEADSHOTS/BOSS-MANASSEH-PORTRAIT-2a-636b36e2-2500.webp",
-                        // "/selected5.jpg",
-                        // "/MISS-ADUN-PORTRAIT-3.jpg",
-                        // "/t1 (6).jpg",
-                        // "/hh (1).jpg",
-                        // "/DSC_7906-1.jpg",
-                        // "/DSC_7140.jpg",
-                        // "/DSC_8530a-30a41397-2500.jpg",
-                        // "/index1.webp",
-                        // "/selected4.jpg",
-                        // "/selected7.jpg",
-                        // "/MRS-FOLUKE-OLAJIDE-PORTRAIT-4-35b74d58-1000.webp",
-                        // "/MISS-GLORY-PORTAIT-1.webp",
-                        // "/VIB_4400.webp",
-                        // "/VIB_4422.webp",
-                        // "/selected2.jpg",
-                        // "/selected3.jpg",
-                        // "/selected6.jpg",
                         "/Headshot1.jpg",
                         "/CORPORATEHEADSHOTS/DIMGBAH-JOY-PORTRAIT-3A-4cb7dada-2500.webp",
                         "/Headshot2.jpg",
@@ -91,6 +72,13 @@ function Portraits() {
                         />
                     ))}
                 </div>
+
+                <div className="container text-center text-primary mt-5">
+                    <p>Our headshot sessions are tailored to meet the unique needs of your business. We collaborate with you to ensure the images align with your brand identity and communicate the values of your organization. From lighting and background selection to posing guidance, we pay attention to every detail to deliver polished results that represent your team at its best. Whether you’re a small business or a large corporation, we can accommodate teams of all sizes, offering both individual and group headshot packages.</p>
+                    <p>The process is streamlined and efficient because we know your time is valuable. We create a comfortable, stress-free environment, ensuring every team member feels at ease in front of the camera. For added convenience, we offer both in-studio and on-location sessions, allowing us to work around your schedule and preferences.</p>
+                    <p>Our corporate headshots aren’t just about taking great pictures—they’re about telling a story. Each image showcases professionalism while reflecting the unique personality of the individual and the company they represent. The result? Headshots that leave a memorable impression and elevate your professional presence.</p>
+                    <p>Partner with Vibes Effect Media to create corporate headshots that set you apart. Contact us today to learn more about our services or to schedule a session for your team. Let us help you make an impression that lasts!</p>
+                </div>
             </section>
 
             <section className="cta-section">
@@ -99,7 +87,7 @@ function Portraits() {
                     <p>Ready to book your session or ask a question? We're just a click away.</p>
                     <div className="cta-buttons">
                         <Link to="/booking" className="button">Book Now</Link>
-                        <Link to="/contact" className="button2">Contact Us</Link>
+                        {/* <Link to="/contact" className="button2">Contact Us</Link> */}
                     </div>
                     <p className="tagline">Vibes Effect Studio, Where energy meets elegance, and every picture tells your story.</p>
                 </div>
