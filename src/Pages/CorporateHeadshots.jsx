@@ -88,7 +88,7 @@ function CorporateHeadshots() {
           <p>Ready to book your session or ask a question? We're just a click away.</p>
           <div className="cta-buttons">
             <Link to="/booking" className="button">Book Now</Link>
-            <Link to="/contact" className="button2">Contact Us</Link>
+            {/* <Link to="/contact" className="button2">Contact Us</Link> */}
           </div>
           <p className="tagline">
             Vibes Effect Studio – Where energy meets elegance, and every picture tells your story.

@@ -122,8 +122,10 @@ function Home() {
             <div className="containeri container">
             <div className="left-section">
                 <p className="subtitle">GREAT VIBES, GREAT PICTURES</p>
-                <p className="description">Every shared moment is a story worth preserving. Vibes Effect Media captures life’s milestones with clarity, emotion, and timeless precision.</p>
-                <p className="description">Every story deserves to be told the way it truly feels. With a thoughtful eye and a genuine approach, we capture moments that show your journey, your people, and your progress — just as they are. Because the best stories are the real ones.</p>
+                <p className="description">Every moment we share tells a story of connection, growth, or celebration. At Vibes Effect Media, we capture those stories with honesty and heart,turning milestones into memories that truly last</p>
+                {/* <p className="description">
+                    Every story deserves to be told the way it truly feels. With a thoughtful eye and a genuine approach, we capture moments that show your journey, your people, and your progress — just as they are. Because the best stories are the real ones.
+                </p> */}
                 {/* <Link to="/gallery" className="cta-button">
                 EXPLORE OUR PORTFOLIO
                 </Link> */}
