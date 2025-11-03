@@ -84,7 +84,7 @@
 }
 
 .hero {
-    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(/tea1.webp);
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(/tea2.webp);
     background-size: cover;
     background-position: top;
     height: 100vh;

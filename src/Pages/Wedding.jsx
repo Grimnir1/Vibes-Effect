@@ -91,7 +91,7 @@ function Wedding() {
                             "/g&d5.webp",
                             "/g&d6.webp",
                             "/g&d7.webp",
-                            "/tea1.webp",
+                            "/tea2.webp",
                             "/g&d9.webp",
                         ].map((src, i) => (
                             <LazyLoadImage
@@ -118,7 +118,7 @@ function Wedding() {
                             "/WISEST2.webp",
                             "/WISEST3.webp",
                             "/WISEST4.webp",
-                            "/tea1.webp",
+                            "/tea2.webp",
                             "/WISEST5.webp",
                             "/weding7.webp",
                             "/wedding10.webp",

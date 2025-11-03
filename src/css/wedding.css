@@ -71,7 +71,7 @@
 
 
 .hero {
-    /* background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(/tea1.webp); */
+    /* background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(/tea2.webp); */
     height: 100vh;
     display: flex;
     flex-direction: column;
@@ -83,7 +83,7 @@
 }
 
 .hero1{
-    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(/tea1.webp) !important;
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(/tea2.webp) !important;
     background-size: cover !important;
     background-position: center !important;
 }

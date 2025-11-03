@@ -76,7 +76,7 @@ function CorporatePhotography() {
                         "/tea2.webp",
                         "/tea12.webp",
                         "/EVENT/PRADO/new.jpg",
-                        "/tea1.webp",
+                        "/tea2.webp",
                         "/EVENT/IWD/IMG-20250313-WA0029.webp",
                         "/EVENT/PRADO/VIB_0844.webp",
                         "/tea9.webp",

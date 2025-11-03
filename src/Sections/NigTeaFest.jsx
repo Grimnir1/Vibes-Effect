@@ -19,7 +19,7 @@ function NigTeaFest() {
 
                     <div className="layout-container container-fluid">
                         {[
-                            "/tea.webp", "/tea1.webp", "/tea2.webp", "/tea3.webp", "/tea4.webp",
+                            "/tea.webp", "/tea2.webp", "/tea2.webp", "/tea3.webp", "/tea4.webp",
                             "/tea5.webp", "/tea6.webp", "/tea7.webp", "/tea8.webp", "/tea9.webp",
                             "/tea10.webp", "/tea11.webp", "/tea12.webp", "/tea13.webp"
                         ].map((src, i) => (
