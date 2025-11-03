@@ -143,7 +143,7 @@ function Home() {
         </section>
 
         {/* Portfolio Section */}
-        {/* <section id="portfolio" className="py-5 text-primary">
+        <section id="portfolio" className="py-5 text-primary">
             <div className="container py-5">
             <div className="row justify-content-center text-center mb-5">
                 <div className="col-md-8">
@@ -165,7 +165,6 @@ function Home() {
 
             <div className="gallery-scroll" id="galleryScroll">
                 {[
-                { src: "/selected1.jpg", alt: "Wedding Gallery - Gift & Daniel 8" },
                 { src: "/MISS-GLORY-PORTAIT-3.jpg", alt: "Portrait Gallery - Miss Glory 3" },
                 { src: "/abot.webp", alt: "About Studio Gallery Image" },
                 { src: "/tea7.webp", alt: "Internaton tea festival 7" },
@@ -174,12 +173,9 @@ function Home() {
                 { src: "/CORPORATEHEADSHOTS/VIB_1140.webp", alt: "Corporate Headshot VIB 1140" },
                 { src: "/CORPORATEHEADSHOTS/DIMGBAH-JOY-PORTRAIT-3A-4cb7dada-2500.webp", alt: "Corporate Headshot Dimgbah Joy" },
                 { src: "/CORPORATEHEADSHOTS/16-3ae66cc0-2500.webp", alt: "Corporate headshot" },
-                { src: "/WISEST1.webp", alt: "Wedding Gallery - Esther & Wisdom 1" },
-                { src: "/tea9.webp", alt: "Wedding Gallery - Pal 4" },
                 { src: "/index1.webp", alt: "Portrait Index 1" },
                 { src: "/MISS-GLORY-PORTAIT-2.jpg", alt: "Gallery Image 12" },
                 { src: "/MRS-FOLUKE-OLAJIDE-PORTRAIT-4-35b74d58-1000.webp", alt: "Gallery Image 13" },
-                { src: "/tea6.webp", alt: "Gallery Image 14" },
                 ].map((img, i) => (
                 <div className="gallery-item" key={i}>
                     <img src={img.src} alt={img.alt} loading="lazy" />
@@ -199,7 +195,7 @@ function Home() {
 
             <div className="d-flex justify-content-center mt-4">
             </div>
-        </section> */}
+        </section>
 
                 <ServiceHome />
                 <Testimonials />
