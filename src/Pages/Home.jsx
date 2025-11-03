@@ -141,7 +141,7 @@ function Home() {
         </section>
 
         {/* Portfolio Section */}
-        <section id="portfolio" className="py-5 text-primary">
+        {/* <section id="portfolio" className="py-5 text-primary">
             <div className="container py-5">
             <div className="row justify-content-center text-center mb-5">
                 <div className="col-md-8">
@@ -169,7 +169,6 @@ function Home() {
                 { src: "/tea7.webp", alt: "Internaton tea festival 7" },
                 { src: "/portraitsessions.jpg", alt: "Portrait Sessions Gallery" },
                 { src: "/VIB_4400.webp", alt: "Studio Portrait VIB 4400" },
-                // { src: "/x7pfvyv5.webp", alt: "Creative Portrait x7pfvyv5" },
                 { src: "/CORPORATEHEADSHOTS/VIB_1140.webp", alt: "Corporate Headshot VIB 1140" },
                 { src: "/CORPORATEHEADSHOTS/DIMGBAH-JOY-PORTRAIT-3A-4cb7dada-2500.webp", alt: "Corporate Headshot Dimgbah Joy" },
                 { src: "/CORPORATEHEADSHOTS/16-3ae66cc0-2500.webp", alt: "Corporate headshot" },
@@ -197,11 +196,8 @@ function Home() {
             </div>
 
             <div className="d-flex justify-content-center mt-4">
-            {/* <Link to="/gallery" className="button">
-                View Full Portfolio
-            </Link> */}
             </div>
-        </section>
+        </section> */}
 
                 <ServiceHome />
                 <Testimonials />
