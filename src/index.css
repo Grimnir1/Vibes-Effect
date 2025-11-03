@@ -1,6 +1,9 @@
 /* You can add global styles to this file, and also import other style files */
 /* Custom styling */
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100..900;1,100..900&display=swap');
 /* @import './css/loader.css'; */
 /* @import "tailwindcss"; */
 :root {
@@ -14,7 +17,9 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Playfair Display', serif;
+    font-family: 'Inter', sans-serif;
+    font-family: 'poppins', sans-serif;
+    /* font-family: 'Playfair Display', serif; */
     /* font-family: Georgia, 'Times New Roman', Times, serif; */
 }
 @media (max-width: 768px) {

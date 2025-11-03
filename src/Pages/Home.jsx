@@ -167,7 +167,7 @@ function Home() {
                 {[
                 { src: "/MISS-GLORY-PORTAIT-3.jpg", alt: "Portrait Gallery - Miss Glory 3" },
                 { src: "/abot.webp", alt: "About Studio Gallery Image" },
-                { src: "/tea7.webp", alt: "Internaton tea festival 7" },
+                // { src: "/tea7.webp", alt: "Internaton tea festival 7" },
                 { src: "/portraitsessions.jpg", alt: "Portrait Sessions Gallery" },
                 { src: "/VIB_4400.webp", alt: "Studio Portrait VIB 4400" },
                 { src: "/CORPORATEHEADSHOTS/VIB_1140.webp", alt: "Corporate Headshot VIB 1140" },

@@ -61,15 +61,15 @@ function About() {
                 <div className="container text-primary column-direction d-flex">
                     <div className="p-2">
                         <img className="left-image" src="/Edward.jpg" alt="" />
-                        <p className="text-center">Edward Atunlese, Owner & Lead Creative</p>
+                        <p className="text-center mt-2">Edward Atunlese, Founder</p>
                     </div>
                     <div className="p-2 who-we-are">
                         {/* <h2>Who We Are</h2> */}
-                        <p className="py-2">Edward Atunlese is a professional corporate visual storyteller with over 5 years of experience in the industry. He has worked with some of the biggest companies in Nigeria and has a passion for capturing the essence of corporate events and training programs.</p>
-                        <p>He is a certified corporate photographer and has a keen eye for detail and a talent for storytelling. He is also a skilled editor and has a passion for creating visually stunning content that tells your story.</p>
-                        <p>If you are interested in booking with Vibes Effect Media, have any questions about pricing or deliverables, or would like to grab coffee, I’m available by phone or email.</p>
+                        <p className="py-2 lead2">Edward Atunlese is a professional corporate visual storyteller with over 5 years of experience in the industry. He has worked with some of the biggest companies in Nigeria and has a passion for capturing the essence of corporate events and training programs.</p>
+                        <p className="py-2 lead2">He is a certified corporate photographer and has a keen eye for detail and a talent for storytelling. He is also a skilled editor and has a passion for creating visually stunning content that tells your story.</p>
+                        <p className="py-2 lead2">If you are interested in booking with Vibes Effect Media, have any questions about pricing or deliverables, I’m available by phone or email.</p>
 
-                        <div className="py-5 text-center">
+                        <div className="py-5 text-center ">
                             <p><a href="tel:+2348123456789">+234 812 345 6789</a> | <a href="mailto:edward@vibeseffectmedia.com">edward@vibeseffectmedia.com</a></p>
 
                             <button className="button-transparent">Book Now</button>
