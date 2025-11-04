@@ -41,7 +41,7 @@ function About() {
         <>
             <SEO
                 title="About Us - Corporate Visual Storytellers"
-                description="Vibes Effect Media is Nigeria's premier corporate visual documentation partner, specializing in professional coverage of corporate events, training programs, and CSR initiatives. We transform business narratives into compelling visual stories."
+                description="Vibes Effect Media is Nigeria's premier media consultancy company, specializing in professional coverage of corporate events, training programs, and CSR initiatives. We transform business narratives into compelling visual stories."
                 keywords="corporate events Nigeria, business event coverage, corporate photography, executive portraits, training documentation, CSR storytelling, brand communication, project documentation, corporate visual content, Nigeria business photography"
                 url="/about"
                 structuredData={structuredData}

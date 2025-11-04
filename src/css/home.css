@@ -16,6 +16,7 @@ body {
     background-color: var(--light-color);
     background:linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(/tea2.webp);
     background-size: cover;
+    background-position: center;
     overflow: hidden;
     height: 100vh;
     display: flex;
