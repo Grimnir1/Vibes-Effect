@@ -17,9 +17,9 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Inter', sans-serif;
-    font-family: 'poppins', sans-serif;
-    /* font-family: 'Playfair Display', serif; */
+    /* font-family: 'Inter', sans-serif; */
+    /* font-family: 'poppins', sans-serif; */
+    font-family: 'Playfair Display', serif;
     /* font-family: Georgia, 'Times New Roman', Times, serif; */
 }
 @media (max-width: 768px) {
