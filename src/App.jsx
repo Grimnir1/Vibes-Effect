@@ -57,8 +57,8 @@ function App() {
         //     <Footer />
         // </>
         
-        <section className="coming bg1 d-flex text-light container align-items-center justify-content-center">
-            <div className="text-center">
+        <section className="coming bg1 d-flex text-light align-items-center justify-content-center">
+            <div className="text-center container">
                 <h1>Site Under Maintenance</h1>
                 <p>We are currently working on improving our website. Please check back soon!</p>
             </div>
