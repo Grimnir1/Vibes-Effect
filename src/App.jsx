@@ -38,31 +38,31 @@ function App() {
     }, [location.pathname]);
 
     return (
-        // <>
-        //     {loading && (
-        //         <PageLoader />
-        //     )}
-        //     <Navbar />
-        //     <Routes>
-        //         <Route path="/" element={<Home />} title="Home" />
-        //         <Route path="/about" element={<About />} title="About" />
-        //         <Route path="/gallery/corporateheadshots" element={<CorporateHeadshots />} title="Corporate Headshots" />
-        //         <Route path="/corporate-photography" element={<CorporatePhotography />} title="Corporate Photography" />
-        //         <Route path="/gallery/portrait" element={<Portraits />} title="Portraits"/>
-        //         <Route path="/contact" element={<Contact />} title="Contact"/>
-        //         <Route path="/video-production" element={<VideoProduction />} title="Video Production" />
-        //         <Route path="/why-choose-us" element={<WhyChooseUs />} title="Why Choose Us" />
-        //         <Route path="/blog" element={<Blog />} title="Blog" />
-        //     </Routes>
-        //     <Footer />
-        // </>
+        <>
+            {loading && (
+                <PageLoader />
+            )}
+            <Navbar />
+            <Routes>
+                <Route path="/" element={<Home />} title="Home" />
+                <Route path="/about" element={<About />} title="About" />
+                <Route path="/gallery/corporateheadshots" element={<CorporateHeadshots />} title="Corporate Headshots" />
+                <Route path="/corporate-photography" element={<CorporatePhotography />} title="Corporate Photography" />
+                <Route path="/gallery/portrait" element={<Portraits />} title="Portraits"/>
+                <Route path="/contact" element={<Contact />} title="Contact"/>
+                <Route path="/video-production" element={<VideoProduction />} title="Video Production" />
+                <Route path="/why-choose-us" element={<WhyChooseUs />} title="Why Choose Us" />
+                <Route path="/blog" element={<Blog />} title="Blog" />
+            </Routes>
+            <Footer />
+        </>
         
-        <section className="coming bg1 d-flex text-light align-items-center justify-content-center">
-            <div className="text-center container">
-                <h1>Site Under Maintenance</h1>
-                <p>We are currently working on improving our website. Please check back soon!</p>
-            </div>
-        </section>
+        // <section className="coming bg1 d-flex text-light align-items-center justify-content-center">
+        //     <div className="text-center container">
+        //         <h1>Site Under Maintenance</h1>
+        //         <p>We are currently working on improving our website. Please check back soon!</p>
+        //     </div>
+        // </section>
     );
 }
 

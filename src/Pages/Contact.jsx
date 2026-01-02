@@ -143,10 +143,7 @@ function Contact() {
         <div className="container py-5">
           <div className="row justify-content-center text-center mb-5">
             <h2 className="display-5 section-header">Our Contact</h2>
-            {/* <p className="lead">
-              Need to reach us? Contact us at any time via any of the means
-              provided below
-            </p> */}
+            
           </div>
         </div>
       </section>
