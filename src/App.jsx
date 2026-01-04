@@ -29,30 +29,70 @@ function App() {
     useEffect(() => {
         // Show loader on route change
         setLoading(true);
-        const startTime = Date.now();
-        const minDisplayTime = 300; // Minimum time to show loader (prevents flickering)
 
-        const handleLoad = () => {
-            const elapsedTime = Date.now() - startTime;
-            const remainingTime = Math.max(0, minDisplayTime - elapsedTime);
+        // Function to check if all images are loaded
+        const waitForImages = () => {
+            return new Promise((resolve) => {
+                // Get all images on the page
+                const images = document.querySelectorAll('img');
 
+                if (images.length === 0) {
+                    // No images, resolve immediately
+                    resolve();
+                    return;
+                }
+
+                let loadedCount = 0;
+                const totalImages = images.length;
+
+                const imageLoaded = () => {
+                    loadedCount++;
+                    if (loadedCount === totalImages) {
+                        resolve();
+                    }
+                };
+
+                images.forEach((img) => {
+                    if (img.complete && img.naturalHeight !== 0) {
+                        // Image already loaded
+                        imageLoaded();
+                    } else {
+                        // Wait for image to load
+                        img.addEventListener('load', imageLoaded);
+                        img.addEventListener('error', imageLoaded); // Count errors as loaded to prevent hanging
+                    }
+                });
+            });
+        };
+
+        // Wait for both window load and images
+        const handlePageLoad = async () => {
+            // Wait for all images to load
+            await waitForImages();
+
+            // Small delay for smooth transition
             setTimeout(() => {
                 setLoading(false);
                 window.scrollTo(0, 0);
-            }, remainingTime);
+            }, 300);
         };
 
-        // Wait for all resources to load
+        // Check if document is already loaded
         if (document.readyState === 'complete') {
-            // Page already loaded
-            handleLoad();
+            handlePageLoad();
         } else {
-            // Wait for page to load
-            window.addEventListener('load', handleLoad);
+            window.addEventListener('load', handlePageLoad);
         }
 
+        // Fallback timeout to prevent infinite loading (max 10 seconds)
+        const fallbackTimer = setTimeout(() => {
+            setLoading(false);
+            window.scrollTo(0, 0);
+        }, 10000);
+
         return () => {
-            window.removeEventListener('load', handleLoad);
+            window.removeEventListener('load', handlePageLoad);
+            clearTimeout(fallbackTimer);
         };
     }, [location.pathname]);
 
