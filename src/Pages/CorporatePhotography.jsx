@@ -54,47 +54,73 @@ function CorporatePhotography() {
 
 
             <section className="images-display">
-                <div className="layout-container container-fluid py-5">
+                <div className="layout-container/ container-fluid py-5">
                     {[
-                        "/EVENT/IWD/IMG-20250313-WA0024.webp",
-                        "/tea8.webp",
-                        "/EVENT/PRADO/VIB_1253.webp",
-                        "/tea11.webp",
-                        "/EVENT/IWD/VIB_8844.webp",
-                        "/EVENT/PRADO/new1.jpg",
-                        "/EVENT/IWD/IMG-20250313-WA0012.webp",
-                        "/tea6.webp",
-                        "/EVENT/PRADO/new3.jpg",
-                        "/tea10.webp",
-                        "/EVENT/IWD/VIB_8870.webp",
-                        "/EVENT/PRADO/new5.jpg",
-                        "/EVENT/PRADO/VIB_0839.webp",
-                        "/EVENT/IWD/IMG-20250313-WA0007.webp",
-                        "/EVENT/PRADO/VIB_0916.webp",
-                        "/EVENT/PRADO/VIB_1242.webp",
-                        "/EVENT/IWD/IMG-20250313-WA0006.webp",
-                        "/tea2.webp",
-                        "/tea12.webp",
-                        "/EVENT/PRADO/new.jpg",
-                        "/tea2.webp",
-                        "/EVENT/IWD/IMG-20250313-WA0029.webp",
-                        "/EVENT/PRADO/VIB_0844.webp",
-                        "/tea9.webp",
-                        "/EVENT/IWD/IMG-20250313-WA0021.webp",
-                        "/EVENT/PRADO/new2.jpg",
-                        "/tea7.webp",
-                        "/tea4.webp",
-                        "/tea5.webp",
-                        "/EVENT/PRADO/VIB_1103.webp",
-                        "/EVENT/PRADO/new4.jpg",
-                        "/tea3.webp"
+                        // "/EVENT/IWD/IMG-20250313-WA0024.webp",
+                        // "/tea8.webp",
+                        // "/EVENT/PRADO/VIB_1253.webp",
+                        // "/tea11.webp",
+                        // "/EVENT/IWD/VIB_8844.webp",
+                        // "/EVENT/PRADO/new1.jpg",
+                        // "/EVENT/IWD/IMG-20250313-WA0012.webp",
+                        // "/tea6.webp",
+                        // "/EVENT/PRADO/new3.jpg",
+                        // "/tea10.webp",
+                        // "/EVENT/IWD/VIB_8870.webp",
+                        // "/EVENT/PRADO/new5.jpg",
+                        // "/EVENT/PRADO/VIB_0839.webp",
+                        // "/EVENT/IWD/IMG-20250313-WA0007.webp",
+                        // "/EVENT/PRADO/VIB_0916.webp",
+                        // "/EVENT/PRADO/VIB_1242.webp",
+                        // "/EVENT/IWD/IMG-20250313-WA0006.webp",
+                        // "/tea2.webp",
+                        // "/tea12.webp",
+                        // "/EVENT/PRADO/new.jpg",
+                        // "/tea2.webp",
+                        // "/EVENT/IWD/IMG-20250313-WA0029.webp",
+                        // "/EVENT/PRADO/VIB_0844.webp",
+                        // "/tea9.webp",
+                        // "/EVENT/IWD/IMG-20250313-WA0021.webp",
+                        // "/EVENT/PRADO/new2.jpg",
+                        // "/tea7.webp",
+                        // "/tea4.webp",
+                        // "/tea5.webp",
+                        // "/EVENT/PRADO/VIB_1103.webp",
+                        // "/EVENT/PRADO/new4.jpg",
+                        // "/tea3.webp"
+                        
+                        "OUR PORTFILIO (20).jpg",
+                        "OUR PORTFILIO (21).jpg",
+                        "OUR PORTFILIO (22).jpg",
+                        "OUR PORTFILIO (23).jpg",
+                        "OUR PORTFILIO (24).jpg",
+                        "OUR PORTFILIO (25).jpg",
+                        "OUR PORTFILIO (1).jpg",
+                        "OUR PORTFILIO (2).jpg",
+                        "OUR PORTFILIO (3).jpg",
+                        "OUR PORTFILIO (4).jpg",
+                        "OUR PORTFILIO (5).jpg",
+                        "OUR PORTFILIO (6).jpg",
+                        "OUR PORTFILIO (7).jpg",
+                        "OUR PORTFILIO (8).jpg",
+                        "OUR PORTFILIO (9).jpg",
+                        "OUR PORTFILIO (10).jpg",
+                        "OUR PORTFILIO (11).jpg",
+                        "OUR PORTFILIO (12).jpg",
+                        "OUR PORTFILIO (13).jpg",
+                        "OUR PORTFILIO (14).jpg",
+                        "OUR PORTFILIO (15).jpg",
+                        "OUR PORTFILIO (16).jpg",
+                        "OUR PORTFILIO (17).jpg",
+                        "OUR PORTFILIO (18).jpg",
+                        "OUR PORTFILIO (19).jpg",
                     ]
 
                         .map((src, i) => (
                             <LazyLoadImage
                                 key={i}
                                 src={src}
-                                alt={`Prado Power Retreat 2025 ${i + 1}`}
+                                alt={`Corporate Photography ${i + 1}`}
                                 className="img-fluid"
                                 effect="blur"
                             />
