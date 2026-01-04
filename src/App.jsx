@@ -29,12 +29,31 @@ function App() {
     useEffect(() => {
         // Show loader on route change
         setLoading(true);
-        const timer = setTimeout(() => {
-            setLoading(false);
-            window.scrollTo(0, 0);
-        }, 600);
+        const startTime = Date.now();
+        const minDisplayTime = 300; // Minimum time to show loader (prevents flickering)
 
-        return () => clearTimeout(timer);
+        const handleLoad = () => {
+            const elapsedTime = Date.now() - startTime;
+            const remainingTime = Math.max(0, minDisplayTime - elapsedTime);
+
+            setTimeout(() => {
+                setLoading(false);
+                window.scrollTo(0, 0);
+            }, remainingTime);
+        };
+
+        // Wait for all resources to load
+        if (document.readyState === 'complete') {
+            // Page already loaded
+            handleLoad();
+        } else {
+            // Wait for page to load
+            window.addEventListener('load', handleLoad);
+        }
+
+        return () => {
+            window.removeEventListener('load', handleLoad);
+        };
     }, [location.pathname]);
 
     return (
@@ -48,15 +67,15 @@ function App() {
                 <Route path="/about" element={<About />} title="About" />
                 <Route path="/gallery/corporateheadshots" element={<CorporateHeadshots />} title="Corporate Headshots" />
                 <Route path="/corporate-photography" element={<CorporatePhotography />} title="Corporate Photography" />
-                <Route path="/gallery/portrait" element={<Portraits />} title="Portraits"/>
-                <Route path="/contact" element={<Contact />} title="Contact"/>
+                <Route path="/gallery/portrait" element={<Portraits />} title="Portraits" />
+                <Route path="/contact" element={<Contact />} title="Contact" />
                 <Route path="/video-production" element={<VideoProduction />} title="Video Production" />
                 <Route path="/why-choose-us" element={<WhyChooseUs />} title="Why Choose Us" />
                 <Route path="/blog" element={<Blog />} title="Blog" />
             </Routes>
             <Footer />
         </>
-        
+
         // <section className="coming bg1 d-flex text-light align-items-center justify-content-center">
         //     <div className="text-center container">
         //         <h1>Site Under Maintenance</h1>
