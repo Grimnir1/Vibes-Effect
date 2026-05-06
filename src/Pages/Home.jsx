@@ -133,7 +133,7 @@ function Home() {
             <div className="right-section">
                 <div className="image-container">
                 <img
-                    src="/CORPORATEHEADSHOTS/MR-ONIFADE-PORTRAIT-3a-6ef9cb71-2500.webp"
+                    src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778064137/OUR_PORTFILIO_25_b5ces2.jpg"
                     alt="Corporate Headshot Mr. Onifade"
                     className="model-image"
                 />

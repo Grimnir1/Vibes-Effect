@@ -14,7 +14,7 @@ body {
   .hero-section {
     position: relative;
     background-color: var(--light-color);
-    background:linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(/tea2.webp);
+    background:linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778064137/OUR_PORTFILIO_25_b5ces2.jpg);
     background-size: cover;
     background-position: center;
     overflow: hidden;
