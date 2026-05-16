@@ -60,7 +60,7 @@ export default function AboutUs() {
                         <span className="font-medium text-sm text-secondary uppercase tracking-[0.2em] block mb-4">The Narrative</span>
                         <h1 className="font-bold text-5xl md:text-7xl mb-8 ">Our Story</h1>
                         <div className="font-body-lg text-body-lg text-on-surface-variant max-w-xl space-y-6">
-                            <p>Vibes Effect Media is a storytelling photography company dedicated to documenting meaningful moments with depth, emotion, and intentionality. We believe photography is more than taking beautiful pictures. It is about preserving memories, communicating identity, and creating visual stories that remain valuable long after the moment has passed.</p>
+                            <p>Vibes Effect Media is a storytelling photography brand dedicated to documenting meaningful moments with depth, emotion, and intentionality. We believe photography is more than taking beautiful pictures. It is about preserving memories, communicating identity, and creating visual stories that remain valuable long after the moment has passed.</p>
                             <p>In a fast-moving world where experiences are easily forgotten, we help individuals, couples, and organizations hold on to moments that deserve to be remembered for years to come. Every session, event, and story we document is approached with creativity, professionalism, and purpose.</p>
                             <p className="playfair italic">We are not just photographers. We are storytellers with cameras.</p>
                         </div>
