@@ -1,0 +1,7 @@
+.hero {
+    background-color: #f8f9fa;
+    height: 100dvh;
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778081241/tea2_arvxno.webp);
+    background-size: cover;
+    background-position: center;
+}

@@ -1,9 +1,0 @@
-main {
-    display: flex;
-    flex-direction: column;
-    background-color: var(--primary-color);
-    color: white;
-    height: 100dvh;
-    align-items: center;
-    justify-content: center;
-}
