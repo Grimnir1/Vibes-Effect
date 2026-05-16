@@ -1,5 +1,10 @@
 import { useState, useEffect, useRef } from 'react';
 
+type CountUpProps = {
+    value: string;
+    duration?: number;
+};
+
 /**
  * CountUp component for animated number counting
  * 
@@ -11,13 +16,13 @@ import { useState, useEffect, useRef } from 'react';
  * <CountUp value="100%" />
  * <CountUp value="126.9M" duration={3000} />
  */
-function CountUp({ value, duration = 2000 }) {
+function CountUp({ value, duration = 2000 }: CountUpProps) {
     const [displayCount, setDisplayCount] = useState(0);
     const [hasAnimated, setHasAnimated] = useState(false);
-    const elementRef = useRef(null);
+    const elementRef = useRef<HTMLSpanElement | null>(null);
 
     // Parse the value to extract numeric part and formatting
-    const parseValue = (val) => {
+    const parseValue = (val: string) => {
         const hasCurrency = val.includes('$');
         const hasPercent = val.includes('%');
         const hasPlus = val.includes('+');
@@ -54,7 +59,7 @@ function CountUp({ value, duration = 2000 }) {
                         setHasAnimated(true);
 
                         const startTime = performance.now();
-                        const animate = (currentTime) => {
+                        const animate = (currentTime: number) => {
                             const elapsed = currentTime - startTime;
                             const progress = Math.min(elapsed / duration, 1);
 

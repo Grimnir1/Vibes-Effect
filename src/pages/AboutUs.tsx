@@ -1,7 +1,6 @@
 import SEO from '../components/SEO';
 import Hero from "../components/Hero";
 import CTA from '../components/CTA';
-import Typewriter from '../assets/Typewriter';
 
 // import { LinkButton, LinkButton2 } from '../assets/Button';
 
@@ -66,7 +65,7 @@ export default function AboutUs() {
                         </div>
                     </div>
                     <div className="col-span-12 md:col-span-6 relative">
-                        <div className="aspect-[4/5] bg-surface-container overflow-hidden">
+                        <div className="aspect-4/5 bg-surface-container overflow-hidden">
                             <img className="w-full h-full object-cover" alt="Wedding Pic" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790493/COUPLES_PORTRAITS_50_yo8fou.jpg" />
                         </div>
                         <div className="absolute -bottom-10 -left-10 w-48 h-48 bg-secondary-fixed opacity-10 -z-10"></div>

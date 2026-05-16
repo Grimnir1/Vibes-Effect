@@ -1,5 +1,6 @@
+import type { ReactNode } from 'react';
 
-const SocialIcon = ({ href, label, children }) => (
+const SocialIcon = ({ href, label, children }: { href: string; label: string; children: ReactNode }) => (
   <a
     href={href}
     aria-label={label}
@@ -27,8 +28,6 @@ const LinkedInIcon = () => (
   </svg>
 );
 
-
-
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
@@ -36,15 +35,13 @@ export default function Footer() {
     <footer className="bg-blue-500 text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-7 py-12 sm:py-16">
         <span className="mx-auto mb-8 block w-max">
-              <img
-                src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778875579/Gemini_Generated_Image_fazl6dfazl6dfazl-removebg-preview_ww03ui.png"
-                alt="Vibes Effect Media"
-                className="h-20 w-auto"
-              />
+          <img
+            src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778875579/Gemini_Generated_Image_fazl6dfazl6dfazl-removebg-preview_ww03ui.png"
+            alt="Vibes Effect Media"
+            className="h-20 w-auto"
+          />
         </span>
-        {/* Main Footer Content */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12 mb-12">
-          {/* Brand Section */}
           <div className="md:col-span-1">
             <p className="text-[14px] text-white/70 mb-6 leading-relaxed">
               Capturing the unique frequency of your story through high-end media production.
@@ -59,111 +56,44 @@ export default function Footer() {
               <SocialIcon href="https://www.linkedin.com/company/vibes-effect-media/" label="LinkedIn">
                 <LinkedInIcon />
               </SocialIcon>
-              {/* <SocialIcon href="#" label="YouTube">
-                <YouTubeIcon />
-              </SocialIcon> */}
             </div>
           </div>
 
-          {/* Quick Links */}
           <div>
-            <h3 className="text-[13px] font-medium tracking-widest uppercase text-white mb-4">
-              Quick Links
-            </h3>
+            <h3 className="text-[13px] font-medium tracking-widest uppercase text-white mb-4">Quick Links</h3>
             <ul className="space-y-3">
-              <li>
-                <a
-                  href="#"
-                  className="text-[14px] text-white/70 hover:text-white transition-colors duration-150"
-                >
-                  About Us
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#"
-                  className="text-[14px] text-white/70 hover:text-white transition-colors duration-150"
-                >
-                  Why Chose Us
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#"
-                  className="text-[14px] text-white/70 hover:text-white transition-colors duration-150"
-                >
-                  Contact
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#"
-                  className="text-[14px] text-white/70 hover:text-white transition-colors duration-150"
-                >
-                  FAQ
-                </a>
-              </li>
+              <li><a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors duration-150">About Us</a></li>
+              <li><a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors duration-150">Why Chose Us</a></li>
+              <li><a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors duration-150">Contact</a></li>
+              <li><a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors duration-150">FAQ</a></li>
             </ul>
           </div>
 
-          {/* Services */}
           <div>
-            <h3 className="text-[13px] font-medium tracking-widest uppercase text-white mb-4">
-              Services
-            </h3>
+            <h3 className="text-[13px] font-medium tracking-widest uppercase text-white mb-4">Services</h3>
             <ul className="space-y-3">
-              <li>
-                <a
-                  href="/portfolio#portraits"
-                  className="text-[14px] text-white/70 hover:text-white transition-colors duration-150"
-                >
-                  Portrait Photography
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/portfolio#weddings"
-                  className="text-[14px] text-white/70 hover:text-white transition-colors duration-150"
-                >
-                  Wedding Photography
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/portfolio#events"
-                  className="text-[14px] text-white/70 hover:text-white transition-colors duration-150"
-                >
-                  Event Photography
-                </a>
-              </li>
+              <li><a href="/portfolio#portraits" className="text-[14px] text-white/70 hover:text-white transition-colors duration-150">Portrait Photography</a></li>
+              <li><a href="/portfolio#weddings" className="text-[14px] text-white/70 hover:text-white transition-colors duration-150">Wedding Photography</a></li>
+              <li><a href="/portfolio#events" className="text-[14px] text-white/70 hover:text-white transition-colors duration-150">Event Photography</a></li>
             </ul>
           </div>
 
-          {/* Contact Info */}
           <div>
-            <h3 className="text-[13px] font-medium tracking-widest uppercase text-white mb-4">
-              Get in Touch
-            </h3>
+            <h3 className="text-[13px] font-medium tracking-widest uppercase text-white mb-4">Get in Touch</h3>
             <ul className="space-y-3">
               <li className="text-[14px] text-white/70">
                 <span className="block">Email</span>
-                <a href="mailto:edward@vibeseffectmedia.com" className="text-white hover:text-white/80 transition-colors duration-150">
-                  edward@vibeseffectmedia.com
-                </a>
+                <a href="mailto:edward@vibeseffectmedia.com" className="text-white hover:text-white/80 transition-colors duration-150">edward@vibeseffectmedia.com</a>
               </li>
               <li className="text-[14px] text-white/70">
                 <span className="block">Phone</span>
-                <a href="tel:+2348123456789" className="text-white hover:text-white/80 transition-colors duration-150">
-                  +234 812 345 6789
-                </a>
+                <a href="tel:+2348123456789" className="text-white hover:text-white/80 transition-colors duration-150">+234 812 345 6789</a>
               </li>
             </ul>
           </div>
         </div>
 
-        {/* Divider */}
         <div className="border-t border-white/10 pt-8">
-          {/* Copyright */}
           <div className="text-center text-[13px] text-white/60">
             <p>&copy; {currentYear} Vibes Effect Media. All rights reserved.</p>
           </div>

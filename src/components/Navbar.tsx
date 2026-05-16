@@ -34,25 +34,8 @@ const Icon = ({ d, ...props }: { d: string | string[];[k: string]: unknown }) =>
     </svg>
 );
 
-const HeadshotIcon = () => (
-    <Icon d={["M12 3a5 5 0 1 0 0 10 5 5 0 0 0 0-10z", "M3 21a9 9 0 0 1 18 0"]} />
-);
-const CameraIcon = () => (
-    <svg viewBox="0 0 24 24" width={18} height={18} fill="none" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round">
-        <rect x="3" y="3" width="18" height="18" rx="2" />
-        <circle cx="12" cy="12" r="4" />
-        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-    </svg>
-);
-const VideoIcon = () => (
-    <svg viewBox="0 0 24 24" width={18} height={18} fill="none" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round">
-        <polygon points="23 7 16 12 23 17 23 7" />
-        <rect x="1" y="5" width="15" height="14" rx="2" />
-    </svg>
-);
 const HomeIcon = () => <Icon d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />;
 const StarIcon = () => <Icon d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />;
-const EditIcon = () => <Icon d={["M12 20h9", "M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"]} />;
 const ArrowUpRight = () => (
     <svg width={12} height={12} viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round">
         <path d="M2 10L10 2M10 2H5M10 2v5" />
@@ -74,7 +57,7 @@ const ChevronDown = ({ open }: { open: boolean }) => (
         height={12}
         viewBox="0 0 12 12"
         fill="none"
-        className={`transition-transform duration-200 opacity-60 ${open ? "rotate-180 !opacity-100" : ""}`}
+        className={`transition-transform duration-200 opacity-60 ${open ? "rotate-180 opacity-100!" : ""}`}
     >
         <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round" />
     </svg>
@@ -194,9 +177,9 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
         <div
             aria-hidden={!open}
             className={`
-        fixed inset-0 z-[99] flex flex-col
+        fixed inset-0 z-99 flex flex-col
         bg-white backdrop-blur-xl
-        px-8 mt-0 pt-[100px] pb-12
+        px-8 mt-0 pt-25 pb-12
         transition-opacity duration-250
         ${open ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"}
       `}
@@ -263,16 +246,16 @@ export default function Navbar() {
           fixed top-0 left-0 right-0 mx-auto z-100
           transition-all duration-350
           ${scrolled
-                        ? "bg-white/45 mt-3 rounded-4xl w-full/ sm:w-7xl backdrop-blur-3xl border-b border-blue-400/[0.18]"
+                            ? "bg-white/45 mt-3 rounded-4xl w-full sm:w-7xl backdrop-blur-3xl border-b border-blue-400/18"
                         : "bg-transparent "
                     }
         `}
             >
-                <div className="max-w-[1160px] mx-auto px-4 sm:px-7">
-                    <div className="flex items-center justify-between h-[68px]">
+                <div className="max-w-290 mx-auto px-4 sm:px-7">
+                    <div className="flex items-center justify-between h-17">
 
                         {/* Logo */}
-                        <a href="/" className="flex items-center gap-2.5 no-underline flex-shrink-0">
+                        <a href="/" className="flex items-center gap-2.5 no-underline shrink-0">
                             <img
                                 src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778103002/logo_vnnvmo.png"
                                 alt="Vibes Effect Media"
@@ -297,7 +280,7 @@ export default function Navbar() {
 
                         {/* Hamburger */}
                         <button
-                            className="md:hidden flex items-center justify-center w-[38px] h-[38px] border border-white/12 bg-white/6 rounded-[9px] text-white/80 transition-colors hover:bg-white/10"
+                            className="md:hidden flex items-center justify-center w-9.5 h-9.5 border border-white/12 bg-white/6 rounded-[9px] text-white/80 transition-colors hover:bg-white/10"
                             onClick={() => setMobileOpen((v) => !v)}
                             aria-label={mobileOpen ? "Close menu" : "Open menu"}
                             aria-expanded={mobileOpen}
