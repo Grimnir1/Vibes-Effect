@@ -8,7 +8,7 @@ const testimonials = [
     {
         quote: "They didn't just take photos; they captured the invisible threads of emotion that connected us that day. Looking back at the gallery feels like reliving the soul of the moment.",
         name: "Elena & Marc",
-        description: "Private Estate Wedding"
+        description: "Wedding Clients"
     },
     
 ]

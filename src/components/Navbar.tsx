@@ -179,7 +179,7 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
             className={`
         fixed inset-0 z-99 flex flex-col
         bg-white backdrop-blur-xl
-        px-8 mt-0 pt-25 pb-12
+        px-8 mt-0 py-20 pb-12
         transition-opacity duration-250
         ${open ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"}
       `}
