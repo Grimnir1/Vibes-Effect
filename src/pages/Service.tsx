@@ -83,7 +83,7 @@ export default function Service() {
                 title="Service - Professional Photography Services"
                 description="Vibes Effect Media offers professional photography services in Nigeria. Specializing in wedding photography, portrait sessions, corporate headshots, and event coverage. Where Stories Find Their Vibe."
                 keywords="photography Nigeria, wedding photographer, portrait photography, corporate headshots, event photography, professional photographer Nigeria, Vibes Effect Media"
-                url="/service"
+                url="/services"
                 structuredData={structuredData}
             />
 

@@ -65,7 +65,7 @@ const ChevronDown = ({ open }: { open: boolean }) => (
 
 // ── Nav Data ───────────────────────────────────────────────────────────────────
 const NAV_ITEMS: NavItem[] = [
-    { label: "Services", href: "/service" },
+    { label: "Services", href: "/services" },
     { label: "Portfolio", href: "/portfolio" },
     {
         label: "About",
