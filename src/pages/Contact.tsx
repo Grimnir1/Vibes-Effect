@@ -1,9 +1,9 @@
 import Hero from "../components/Hero";
 import SEO from "../components/SEO";
-import { Mail, MapPin, Phone } from "lucide-react";
+// import { Mail, MapPin, Phone } fromfix "lucide-react";
 // import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
-import Service from "./Service";
+// import Service from "./Service";
 
 const structuredData = {
     "@context": "https://schema.org",
