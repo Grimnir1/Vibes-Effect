@@ -99,10 +99,10 @@ export default function Service() {
                         <p className="mb-10 text-xl">
                             We document weddings, prewedding sessions, anniversaries, and love stories with authenticity, elegance, and emotion, preserving moments couples can relive forever.
                         </p>
-                        <div className="flex items-center gap-4 text-deep-navy font-label-md text-label-md tracking-wider uppercase border-b border-outline-variant pb-2 w-fit cursor-pointer hover:border-secondary transition-colors group">
+                        <a href="/portfolio#weddings" className="flex items-center gap-4 text-deep-navy font-label-md text-label-md tracking-wider uppercase border-b border-outline-variant pb-2 w-fit cursor-pointer hover:border-secondary transition-colors group">
                             View Love Stories
                             <span className="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
-                        </div>
+                        </a>
                     </div>
                     <div className="md:col-span-7 order-1 md:order-2">
                         <div className="aspect-[4/5] md:aspect-[16/10] overflow-hidden">
@@ -125,10 +125,10 @@ export default function Service() {
                         <p className="mb-10 text-xl">
                             We capture corporate events, birthdays, celebrations, conferences, launches, and special gatherings with clean, professional, and story-driven visuals.
                         </p>
-                        <div className="flex items-center gap-4 text-deep-navy font-label-md text-label-md tracking-wider uppercase border-b border-outline-variant pb-2 w-fit cursor-pointer hover:border-secondary transition-colors group">
+                        <a href="/portfolio#events" className="flex items-center gap-4 text-deep-navy font-label-md text-label-md tracking-wider uppercase border-b border-outline-variant pb-2 w-fit cursor-pointer hover:border-secondary transition-colors group">
                             Event Portfolio
                             <span className="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
-                        </div>
+                        </a>
                     </div>
                 </div>
             </section>
@@ -141,14 +141,14 @@ export default function Service() {
                         <p className="mb-10 text-xl">
                             From professional headshots to personal and creative portraits, we create timeless images that reflect confidence, personality, identity, and professionalism.
                         </p>
-                        <div className="flex items-center gap-4 text-deep-navy font-label-md text-label-md tracking-wider uppercase border-b border-outline-variant pb-2 w-fit cursor-pointer hover:border-secondary transition-colors group">
-                            Book Your Portrait
+                        <a href="/portfolio#portraits" className="flex items-center gap-4 text-deep-navy font-label-md text-label-md tracking-wider uppercase border-b border-outline-variant pb-2 w-fit cursor-pointer hover:border-secondary transition-colors group">
+                            View Portrait Gallery
                             <span className="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
-                        </div>
+                        </a>
                     </div>
                     <div className="md:col-span-7 order-1 md:order-2">
                         <div className="aspect-[4/5] md:aspect-[16/10] overflow-hidden">
-                            <img className="w-full h-full object-cover" data-alt="Portrait" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778806998/VIBES-4_h6xku1.jpg" />
+                            <img className="w-full h-full object-cover object-center" data-alt="Portrait" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778881161/PP_2026_RETREAT_DAY_2_25_zcjsvd.jpg" />
                         </div>
                     </div>
                 </div>

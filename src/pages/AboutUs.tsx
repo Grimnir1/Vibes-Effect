@@ -1,6 +1,8 @@
 import SEO from '../components/SEO';
 import Hero from "../components/Hero";
 import CTA from '../components/CTA';
+import {Quote2} from '../components/Quote';
+
 
 // import { LinkButton, LinkButton2 } from '../assets/Button';
 
@@ -101,7 +103,7 @@ export default function AboutUs() {
 
                     <div className="group">
                         <div className="mb-8 overflow-hidden aspect-video bg-surface-container">
-                            <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Vibes Images" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790592/VIB_4492_yd6lla.jpg" />
+                            <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Vibes Images" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834104/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-19_nv9oek.jpg" />
                         </div>
                         <div className="p-4 md:p-0">
                             <div className="flex items-baseline gap-4 mb-4">
@@ -127,7 +129,7 @@ export default function AboutUs() {
 
                     <div className="group">
                         <div className="mb-4 overflow-hidden aspect-video bg-surface-container">
-                            <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Vibes4" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790601/VIB_4366_vlagqq.jpg" />
+                            <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Vibes4" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834112/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-74_bsjjtu.jpg" />
                         </div>
                         <div className='p-4 md:p-0'>
 
@@ -159,15 +161,13 @@ export default function AboutUs() {
                 </div>
             </section>
 
-            <section className="h-[70dvh] mx-auto bg-gray-100 flex items-center text-center">
+            {/* <section className="h-[70dvh] mx-auto bg-gray-100 flex items-center text-center">
                 <div className="max-w-4xl mx-auto">
                     <p className="font-headline text-4xl md:text-7xl text-blue-500 italic mt-12 mb-12">"Every frame we create is intentional. Every image carries meaning. Every story matters."</p>
-                    {/* <button className="border-b-2 border-deep-navy font-label-md uppercase tracking-widest text-deep-navy pb-2 hover:text-secondary hover:border-secondary transition-all">
-                        Start Your Story
-                    </button> */}
                 </div>
-            </section>
+            </section> */}
 
+            <Quote2 />
 
             <CTA />
         </>

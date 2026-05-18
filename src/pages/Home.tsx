@@ -6,6 +6,8 @@ import Hero1 from '../components/Hero1';
 import { LinkButtonBlue } from '../assets/Button';
 import HomeServices from '../components/HomeServices';
 import WhyChoseUs from '../components/WhyChoseUs';
+import Stats from '../components/Stats';
+import {Quote} from '../components/Quote';
 
 
 
@@ -93,29 +95,35 @@ export default function Home() {
             />
             <Hero1 />
 
-            <section className="py-16 text-blue-700 bg-white h-dvh/ flex items-center justify-center">
-                <div className="max-w-7xl p-3 mx-auto flex flex-col md:flex-row items-center gap-10">
-                    <div className="md:w-[50%] p-5 items-center flex flex-col justify-center">
-                        <p className="text-center text-xl md:text-3xl">Vibes Effect Media is an intentional storytelling photography company creating timeless visual experiences for weddings, events, and portraits through emotion, creativity, and purpose.</p>
-                        <div className='mt-10'>
-                            <LinkButtonBlue text="View Portfolio" href='/portfolio' />   
+            <section id="about" className="py-28 md:py-40 px-6 md:px-10">
+                <div className="max-w-7xl mx-auto text-blue-700">
+                    <div className="grid grid-cols-1 md:grid-cols-12 gap-12">
+                        <div className="md:col-start-5 md:col-span-8">
+                            <p className="text-accent-warm uppercase text-[10px] font-semibold tracking-[0.3em] mb-8">
+                                — Our Philosophy
+                            </p>
+                            <h2 className="font-serif text-3xl md:text-5xl leading-[1.1] mb-12 text-pretty max-w-[28ch]">
+                                We believe a single image is a legacy of identity, captured in the
+                                quietest moments <span className="italic font-light">between the breaths</span>.
+                            </h2>
+                            <p className="text-paper/60 text-base md:text-lg leading-relaxed max-w-[52ch] text-pretty">
+                                Vibes Effect Media is an intentional storytelling studio. We move
+                                away from the loud and the manufactured, seeking instead the
+                                authentic elegance of emotion, creativity, and purpose, for
+                                weddings, portraits, and the cultural moments that matter.
+                            </p>
                         </div>
-                    </div>
-                    <div className="md:w-[50%]">
-                        <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778799453/DAY_1_PRADO_POWER_2026_RETREAT_6_ghfhvr.jpg" alt="" className="mx-auto rounded-lg shadow-lg w-full object-cover" />
                     </div>
                 </div>
             </section>
-            
-            <section className="py-16 text-blue-500 bg-gray-100 h-[80dvh] flex items-center justify-center">
-                <span className="max-w-4xl p-3 text-center">
-                    <h2 className="text-4xl sm:text-6xl font-bold mb-4 font-noto">"Memories may pass, but stories live forever."</h2>
-                    <p className="text-sm text-gray-700/ italic font-manrope">A single image can preserve a moment and bring it to life again and again, strengthening our memories, communicate an identity and become a part of a legacy.</p>
-                </span>
 
-            </section>
+
             <HomeServices />
+
+            <Stats />
+
             <WhyChoseUs />
+            <Quote />
             <CTA />
 
 

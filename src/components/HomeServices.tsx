@@ -4,7 +4,7 @@ export default function HomeServices() {
         <div className="flex justify-between items-end mb-stack-lg">
             <div>
                 <span className="font-label-md text-label-md text-secondary uppercase tracking-widest block mb-4">Our Expertise</span>
-                <h2 className="font-display-lg text-headline-lg text-deep-navy">What We Do</h2>
+                <h2 className="text-3xl md:text-4xl font-bold text-deep-navy">What We Do</h2>
             </div>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
@@ -13,17 +13,17 @@ export default function HomeServices() {
                     <img className="w-full h-full md:mb-10 object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Wedding" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790485/WISEST_WEDDING_RECEPTION_PICTURE_161_m4hon7.jpg" />
                 </div>
                 <h3 className="font-display-lg text-headline-md text-deep-navy font-serif mb-2">Weddings</h3>
-                <p className="font-body-md text-body-md text-on-surface-variant max-w-xl">
+                <p className="text-xl max-w-xl">
                     We document weddings, prewedding sessions, anniversaries, and love stories with authenticity, elegance, and emotion, preserving moments couples can relive forever.
                 </p>
             </div>
 
             <div className="md:col-span-4 group cursor-pointer overflow-hidden">
                 <div className="aspect-3/4 overflow-hidden mb-stack-md">
-                    <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Portraits" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778806998/VIBES-4_h6xku1.jpg" />
+                    <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Portraits" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778806996/ANABELLE-OKWONG-PORTRAIT-2_xt14n5.jpg" />
                 </div>
                 <h3 className="font-display-lg text-headline-md text-deep-navy mb-2 font-serif">Portraits</h3>
-                <p className="font-body-md text-body-md text-on-surface-variant">
+                <p className="text-xl">
                     Timeless images that reflect confidence, personality, identity, and professionalism.
                 </p>
             </div>
@@ -32,7 +32,7 @@ export default function HomeServices() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
                     <div className="order-2 md:order-1">
                         <h3 className="font-display-lg text-headline-md text-deep-navy font-serif mb-2">Events</h3>
-                        <p className="font-body-md text-body-md text-on-surface-variant max-w-lg mb-6">
+                        <p className="text-xl max-w-lg mb-6">
                             We capture corporate events, birthdays, celebrations, conferences, launches, and special gatherings with clean, professional, and story-driven visuals.
                         </p>
                         <a className="font-label-md text-label-md text-deep-navy uppercase tracking-widest border-b border-deep-navy pb-1 hover:text-secondary hover:border-secondary transition-all" href="/portfolio#events">Explore Event Gallery</a>

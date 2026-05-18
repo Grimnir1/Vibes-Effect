@@ -115,6 +115,12 @@ const eventThumbnails = [
 ];
 
 const portraitImages = [
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1779101887/VIB_4400_mmucta.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1779101888/MRS-FOLUKE-OLAJIDE-PORTRAIT-4-35b74d58-1000_oksspw.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1779101901/MISS-GLORY-PORTAIT-1_qyttvm.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1779101902/MISS-ADUN-PORTRAIT-3_atx24f.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1779101906/VIB_4383_ha8r0c.jpg",
+
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778835968/MR-ONIFADE-PORTRAIT-3a-6ef9cb71-2500_bymwbr.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778835969/VIB_0816_z6luxl.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778881161/PP_2026_RETREAT_DAY_2_25_zcjsvd.jpg",
@@ -124,7 +130,7 @@ const portraitImages = [
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778806996/ANABELLE-OKWONG-PORTRAIT-2_xt14n5.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778835968/hh_1_a6xjgu.jpg",
     // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778835970/VIBES-4_o0t192.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778835970/VIBES-4_o0t192.jpg"
+    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778835970/VIBES-4_o0t192.jpg"
     
     
 ];

@@ -2,12 +2,14 @@
 import Hero from "../components/Hero"
 import SEO from "../components/SEO"
 import CTA from "../components/CTA";
+import { Quote2 } from "../components/Quote";
+
 
 
 const testimonials = [
     {
         quote: "They didn't just take photos; they captured the invisible threads of emotion that connected us that day. Looking back at the gallery feels like reliving the soul of the moment.",
-        name: "Elena & Marc",
+        name: "Wisdom & Esther",
         description: "Wedding Clients"
     },
     
@@ -89,7 +91,7 @@ const structuredData = {
 
 export default function PageWCU() {
     return (
-        <main className="bg-white text-slate-900">
+        <main className="bg-white text-blue-700">
             <SEO
                 title="Why Chose Us - Professional Photography Services"
                 description="Vibes Effect Media offers professional photography services in Nigeria. Specializing in wedding photography, portrait sessions, corporate headshots, and event coverage. Where Stories Find Their Vibe."
@@ -105,12 +107,12 @@ export default function PageWCU() {
                     <img
                         className="w-full aspect-4/5 object-cover"
                         alt="Tea festival moment"
-                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834100/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-17_ayruvj.jpg"
+                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834091/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-10_dvzava.jpg"
                     />
                 </div>
                 <div className="md:col-span-5 md:pl-12">
                     <span className="block mb-3 text-xs font-medium uppercase tracking-[0.22em] text-blue-700">01 / Intentionality</span>
-                    <h2 className="mb-5 text-3xl font-semibold leading-tight tracking-tight text-slate-900 md:text-5xl">We Focus on Meaning</h2>
+                    <h2 className="mb-5 text-3xl font-semibold leading-tight tracking-tight text-blue-700 md:text-5xl">We Focus on Meaning</h2>
                     <p className="border-l-2 border-slate-300 pl-6 text-base italic leading-8 text-slate-600 md:text-lg">
                         "We do not simply take photographs. We capture emotions, connections, and moments that truly matter."
                     </p>
@@ -125,7 +127,7 @@ export default function PageWCU() {
                     <div className="md:col-span-8 flex min-h-125 flex-col justify-between bg-slate-50 p-8 md:p-12">
                         <div>
                             <span className="block mb-3 text-xs font-medium uppercase tracking-[0.22em] text-blue-700">02 / Longevity</span>
-                            <h2 className="mb-5 text-3xl font-semibold leading-tight tracking-tight text-slate-900 md:text-5xl">We Create Timeless Visual Assets</h2>
+                            <h2 className="mb-5 text-3xl font-semibold leading-tight tracking-tight text-blue-700 md:text-5xl">We Create Timeless Visual Assets</h2>
                             <p className="max-w-md text-base leading-8 text-slate-600 md:text-lg">Our photographs go beyond social media. They become memories, brand assets, legacy pieces, and stories that continue to speak over time.</p>
                         </div>
                         <div className="mt-10">
@@ -151,7 +153,7 @@ export default function PageWCU() {
                             src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834103/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-18_hj4crh.jpg"
                         />
                         <span className="block mb-3 text-xs font-medium uppercase tracking-[0.22em] text-blue-700">04 / Precision</span>
-                        <h2 className="mb-3 text-2xl font-semibold leading-tight tracking-tight text-slate-900 md:text-3xl">Attention to Details</h2>
+                        <h2 className="mb-3 text-2xl font-semibold leading-tight tracking-tight text-blue-700 md:text-3xl">Attention to Details</h2>
                         <p className="text-sm leading-7 text-slate-600 md:text-base">We understand that the most meaningful moments are often the smallest and quietest ones.</p>
                     </div>
                     {/* Pillar 5: Professional Delivery */}
@@ -170,27 +172,29 @@ export default function PageWCU() {
                 </div>
             </section>
 
-            <section className="bg-slate-50 px-6 py-24 md:px-20">
+            <section className="bg-slate-50 px-6 text-blue-700 py-24 md:px-20">
                 <div className="max-w-6xl mx-auto">
                     <div className="mb-12 text-center">
                         <span className="block mb-3 text-xs font-medium uppercase tracking-[0.2em] text-blue-700">Testimonials</span>
-                        <h2 className="text-3xl font-semibold tracking-tight text-slate-900 md:text-5xl">What Our Clients Say</h2>
+                        <h2 className="text-3xl font-semibold tracking-tight text-blue-700 md:text-5xl">What Our Clients Say</h2>
                     </div>
                     <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
                         {testimonials.map((testimonial, index) => (
                             <div className="flex flex-col justify-between border-l border-slate-300/60 p-10" key={index}>
-                                <p className="mb-8 text-sm md:text-2xl italic leading-9 text-slate-900 md:text-2xl">
+                                <p className="mb-8 text-sm md:text-2xl italic leading-9 text-blue-700 md:text-2xl">
                                     "{testimonial.quote}"
                                 </p>
                                 <div>
-                                    <p className="text-xs font-medium uppercase tracking-[0.22em] text-slate-900">{testimonial.name}</p>
-                                    <p className="text-sm text-slate-600">{testimonial.description}</p>
+                                    <p className="text-xs font-medium uppercase tracking-[0.22em] text-blue-700">{testimonial.name}</p>
+                                    <p className="text-sm text-blue-600">{testimonial.description}</p>
                                 </div>
                             </div>
                         ))}
                     </div>
                 </div>
             </section>
+
+            <Quote2 />
 
             <CTA />
         </main >

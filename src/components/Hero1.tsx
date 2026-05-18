@@ -11,12 +11,14 @@ import Typewriter from "../assets/Typewriter";
 // });
 
 const slides = [
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790604/VIB_4340_mgydxq.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790472/WISEST_COUPLE_PORTRAITS_17_wlpmoq.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778081241/tea2_arvxno.webp",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790507/VIB_3002_shyfyj.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790511/OUR_PORTFILIO_30_epgpav.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790600/VIB_4373_yichav.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778799433/DAY_1_PRADO_POWER_2026_RETREAT_12_gdxf4b.jpg"
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1779103444/VIB_7741_srlxj1.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834091/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-10_dvzava.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790474/VIB_7408_qyarep.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778799433/DAY_1_PRADO_POWER_2026_RETREAT_12_gdxf4b.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1779103443/WISEST1_smcww1.jpg"
 
 ];
 

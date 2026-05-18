@@ -145,7 +145,7 @@ function DesktopNavItem({ item }: { item: NavItem }) {
     useClickOutside(ref as React.RefObject<HTMLElement>, close);
 
     const baseClass =
-        "flex items-center gap-1.5 px-3.5 py-2 text-[15px] font-bold tracking-wide rounded-lg transition-all duration-150 hover:text-blue-500 text-white hover:bg-white whitespace-nowrap";
+        "flex items-center gap-1.5 px-3.5 py-2 text-[15px] font-bold tracking-wide rounded-lg transition-all duration-150 hover:text-blue-500  hover:bg-white whitespace-nowrap";
 
     if (!item.columns) {
         return (
@@ -179,7 +179,7 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
             className={`
         fixed inset-0 z-99 flex flex-col
         bg-white backdrop-blur-xl
-        px-8 mt-0 py-20 pb-12
+        px-8 mt-0 py-28 pb-12
         transition-opacity duration-250
         ${open ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"}
       `}
@@ -244,10 +244,10 @@ export default function Navbar() {
             <nav
                 className={`
           fixed top-0 left-0 right-0 mx-auto z-100
-          transition-all duration-350
+          transition-all duration-350 
           ${scrolled
-                            ? "bg-white/45 mt-3 rounded-4xl w-full sm:w-7xl backdrop-blur-3xl border-b border-blue-400/18"
-                        : "bg-transparent "
+                            ? "bg-white/90  mt-3 text-blue-500 rounded-4xl w-[95%] sm:max-w-7xl backdrop-blur-3xl border-b border-blue-400/18"
+                        : "bg-transparent text-white"
                     }
         `}
             >
@@ -280,7 +280,7 @@ export default function Navbar() {
 
                         {/* Hamburger */}
                         <button
-                            className="md:hidden flex items-center justify-center w-9.5 h-9.5 border border-white/12 bg-white/6 rounded-[9px] text-white/80 transition-colors hover:bg-white/10"
+                            className={`md:hidden flex items-center justify-center w-9.5 h-9.5 border border-white/12 bg-white/6 rounded-[9px] ${scrolled ? "text-blue-700/80" : "text-white/80"} transition-colors hover:bg-white/10`}
                             onClick={() => setMobileOpen((v) => !v)}
                             aria-label={mobileOpen ? "Close menu" : "Open menu"}
                             aria-expanded={mobileOpen}
