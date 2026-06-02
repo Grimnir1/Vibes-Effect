@@ -98,7 +98,7 @@ export default function Contact() {
             />
 
             <Hero
-                title="Contact Us" 
+                title="Contact Us"
                 description="Get in touch with Vibes Effect Media for all your photography needs in Nigeria." backgroundUrl="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834099/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-151_rvuwcg.jpg" />
 
             {/* <section className="bg-blue-500 py-20 text-white">
@@ -213,64 +213,64 @@ export default function Contact() {
             </section> */}
 
             <section className="px-6 md:px-10 text-blue-700 py-7 pb-24 md:pb-32">
-        <div className="max-w-7xl mx-auto grid md:grid-cols-12 gap-16">
-          <aside className="md:col-span-4 space-y-10">
-            <div>
-              <p className="text-[10px] uppercase tracking-[0.3em] text-paper/45 mb-3">Write To us</p>
-              <a href="mailto:hello@vibeseffectmedia.com" className="font-serif italic text-md md:text-3xl hover:text-accent-warm transition-colors break-words">
-                business.vibeseffectmedia@gmail.com
-              </a>
-            </div>
-            <div>
-              <p className="text-[10px] uppercase tracking-[0.3em] text-paper/45 mb-3">Studio</p>
-              <p className="font-serif text-xl leading-relaxed">
-                VIP HOMES, <br />GADUWA,  ABUJA
-              </p>
-            </div>
-            <div>
-              <p className="text-[10px] uppercase tracking-[0.3em] text-paper/45 mb-3">Hours</p>
-              <p className="font-serif text-xl">Mon — Fri, 09:00 — 18:00 WAT</p>
-            </div>
-            <div>
-              <p className="text-[10px] uppercase tracking-[0.3em] text-paper/45 mb-3">Elsewhere</p>
-              <div className="flex flex-col gap-2 text-[11px] uppercase tracking-[0.25em]">
-                <a href="https://www.instagram.com/vibeseffectstudio/profilecard/" className="text-paper/70 hover:text-paper transition-colors">Instagram →</a>
-                <a href="https://x.com/vibes_effects" className="text-paper/70 hover:text-paper transition-colors">Twitter →</a>
-                <a href="https://www.linkedin.com/company/vibes-effect-media/" className="text-paper/70 hover:text-paper transition-colors">LinkedIn →</a>
-              </div>
-            </div>
-          </aside>
+                <div className="max-w-7xl mx-auto grid md:grid-cols-12 gap-16">
+                    <aside className="md:col-span-4 space-y-10">
+                        <div>
+                            <p className="header-subtitle">Write To us</p>
+                            <a href="mailto:hello@vibeseffectmedia.com" className="font-serif italic text-md md:text-3xl hover:text-accent-warm transition-colors break-words">
+                                business.vibeseffectmedia@gmail.com
+                            </a>
+                        </div>
+                        <div>
+                            <p className="header-subtitle">Studio</p>
+                            <p className="font-serif text-xl leading-relaxed">
+                                VIP HOMES, <br />GADUWA,  ABUJA
+                            </p>
+                        </div>
+                        <div>
+                            <p className="header-subtitle">Hours</p>
+                            <p className="font-serif text-xl">Mon — Fri, 09:00 — 18:00 WAT</p>
+                        </div>
+                        <div>
+                            <p className="header-subtitle">Elsewhere</p>
+                            <div className="flex flex-col gap-2 text-[11px] uppercase tracking-[0.25em]">
+                                <a href="https://www.instagram.com/vibeseffectstudio/profilecard/" className="text-paper/70 hover:text-paper transition-colors">Instagram →</a>
+                                <a href="https://x.com/vibes_effects" className="text-paper/70 hover:text-paper transition-colors">Twitter →</a>
+                                <a href="https://www.linkedin.com/company/vibes-effect-media/" className="text-paper/70 hover:text-paper transition-colors">LinkedIn →</a>
+                            </div>
+                        </div>
+                    </aside>
 
-          <div className="md:col-span-8 md:pl-12 md:border-l border-paper/10">
-            {sent ? (
-              <div className="py-20 text-center">
-                <p className="font-serif italic text-3xl text-accent-warm">Message received.</p>
-                <p className="mt-4 text-paper/60">We'll respond within 48 hours.</p>
-              </div>
-            ) : (
-              <form
-                onSubmit={(e) => { e.preventDefault(); setSent(true); }}
-                className="space-y-10"
-              >
-                <Field label="Your name" name="name" required />
-                <Field label="Email" name="email" type="email" required />
-                <Field label="Phone (optional)" name="phone" />
+                    <div className="md:col-span-8 md:pl-12 md:border-l border-paper/10">
+                        {sent ? (
+                            <div className="py-20 text-center">
+                                <p className="font-serif italic text-3xl text-accent-warm">Message received.</p>
+                                <p className="mt-4 text-paper/60">We'll respond within 48 hours.</p>
+                            </div>
+                        ) : (
+                            <form
+                                onSubmit={(e) => { e.preventDefault(); setSent(true); }}
+                                className="space-y-10"
+                            >
+                                <Field label="Your name" name="name" required />
+                                <Field label="Email" name="email" type="email" required />
+                                <Field label="Phone (optional)" name="phone" />
 
-                <div>
-                  <label className="block text-[10px] uppercase tracking-[0.3em] text-paper/55 mb-4">
-                    What kind of project?
+                                <div>
+                                    <label className="block header-subtitle">
+                                        What kind of project?
 
-                    
-                  </label>
-                  <div className="flex flex-wrap gap-2">
-                    <select name="Services" id="">
-                        {services.map((s) => (
-                            <option value={s}>{s}</option>
-                        ))}
-                    </select>
-                    
-                    
-                    {/* {services.map((s) => (
+
+                                    </label>
+                                    <div className="flex flex-wrap gap-2">
+                                        <select name="Services" id="">
+                                            {services.map((s) => (
+                                                <option value={s}>{s}</option>
+                                            ))}
+                                        </select>
+
+
+                                        {/* {services.map((s) => (
                     //   <label key={s} className="cursor-pointer">
                     //     <input type="radio" name="service" value={s} className="peer sr-only" />
                     //     <span className="inline-block px-4 py-2 text-[11px] uppercase tracking-[0.18em] border border-paper/20 rounded-sm hover:border-paper/60 peer-checked:bg-paper peer-checked:text-canvas peer-checked:border-paper transition-colors">
@@ -278,58 +278,58 @@ export default function Contact() {
                     //     </span>
                     //   </label>
                     ))} */}
-                  </div>
+                                    </div>
+                                </div>
+
+                                <Field label="Date / window" name="date" placeholder="e.g. October 2026" />
+                                <Field label="Location" name="location" placeholder="e.g. Lagos, or destination" />
+
+                                <div>
+                                    <label className="block header-subtitle">
+                                        Tell us about it
+                                    </label>
+                                    <textarea
+                                        name="message"
+                                        rows={5}
+                                        required
+                                        placeholder="A few sentences about the people, the day, the feeling you want kept."
+                                        className="w-full bg-transparent border-b border-paper/20 focus:border-accent-warm outline-none py-3 font-serif text-lg placeholder:text-paper/30 resize-none transition-colors"
+                                    />
+                                </div>
+
+                                <button
+                                    type="submit"
+                                    className="group inline-flex items-center gap-4 bg-paper text-canvas px-8 py-4 rounded-sm hover:bg-accent-warm transition-colors"
+                                >
+                                    <span className="text-[11px] font-semibold underline  uppercase tracking-[0.18em]">Send enquiry</span>
+                                    <span className="transition-transform group-hover:translate-x-1">→</span>
+                                </button>
+                                <p className="text-[10px] uppercase tracking-[0.3em] text-paper/40">
+                                    We respond within 48 hours
+                                </p>
+                            </form>
+                        )}
+                    </div>
                 </div>
-
-                <Field label="Date / window" name="date" placeholder="e.g. October 2026" />
-                <Field label="Location" name="location" placeholder="e.g. Lagos, or destination" />
-
-                <div>
-                  <label className="block text-[10px] uppercase tracking-[0.3em] text-paper/55 mb-3">
-                    Tell us about it
-                  </label>
-                  <textarea
-                    name="message"
-                    rows={5}
-                    required
-                    placeholder="A few sentences about the people, the day, the feeling you want kept."
-                    className="w-full bg-transparent border-b border-paper/20 focus:border-accent-warm outline-none py-3 font-serif text-lg placeholder:text-paper/30 resize-none transition-colors"
-                  />
-                </div>
-
-                <button
-                  type="submit"
-                  className="group inline-flex items-center gap-4 bg-paper text-canvas px-8 py-4 rounded-sm hover:bg-accent-warm transition-colors"
-                >
-                  <span className="text-[11px] font-semibold uppercase tracking-[0.18em]">Send enquiry</span>
-                  <span className="transition-transform group-hover:translate-x-1">→</span>
-                </button>
-                <p className="text-[10px] uppercase tracking-[0.3em] text-paper/40">
-                  We respond within 48 hours
-                </p>
-              </form>
-            )}
-          </div>
-        </div>
-      </section>
+            </section>
         </main>
     )
 }
 
 
 function Field({ label, name, type = "text", required, placeholder }: {
-  label: string; name: string; type?: string; required?: boolean; placeholder?: string;
+    label: string; name: string; type?: string; required?: boolean; placeholder?: string;
 }) {
-  return (
-    <div>
-      <label className="block text-[10px] uppercase tracking-[0.3em] text-paper/55 mb-3">{label}</label>
-      <input
-        type={type}
-        name={name}
-        required={required}
-        placeholder={placeholder}
-        className="w-full bg-transparent border-b border-paper/20 focus:border-accent-warm outline-none py-3 font-serif text-lg placeholder:text-paper/30 transition-colors"
-      />
-    </div>
-  );
+    return (
+        <div>
+            <label className="block header-subtitle">{label}</label>
+            <input
+                type={type}
+                name={name}
+                required={required}
+                placeholder={placeholder}
+                className="w-full bg-transparent border-b border-paper/20 focus:border-accent-warm outline-none py-3 font-serif text-lg placeholder:text-paper/30 transition-colors"
+            />
+        </div>
+    );
 }

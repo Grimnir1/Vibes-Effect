@@ -3,6 +3,10 @@ import Hero from "../components/Hero"
 import SEO from "../components/SEO"
 import CountUp from "../components/CountUp";
 import CTA from "../components/CTA";
+import Portraits from "../components/Portraits";
+import Events from "../components/Events";
+
+
 
 
 
@@ -79,11 +83,18 @@ const structuredData = {
 
 const weddingImages = [
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790487/WISEST_WEDDING_RECEPTION_PICTURE_20_iwn14p.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780443209/WISEST_COUPLE_PORTRAITS_40_djccvw.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780443215/COUPLES_PORTRAITS_33_esqadl.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780443214/COUPLES_PORTRAITS_41_nzcjkf.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780443212/COUPLES_PORTRAITS_52_uc8b0i.jpg",
+    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780443212/COUPLES_PORTRAITS_52_uc8b0i.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780443219/COUPLES_PORTRAITS_27_er4bfs.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780443222/WISEST_COUPLE_PORTRAITS_13.jpg_knmhwl.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790489/WISEST_WEDDING_RECEPTION_PICTURE_150_pgju49.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790491/WISEST_WEDDING_CHURCH_PICTURES_54_qon5ic.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790492/COUPLES-PORTRAITS-_65_ndtl0z.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790484/WISEST_WEDDING_RECEPTION_PICTURE_160_xotj84.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790489/WISEST_WEDDING_RECEPTION_PICTURE_150_pgju49.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790491/WISEST_WEDDING_CHURCH_PICTURES_54_qon5ic.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790483/WISEST_WEDDING_RECEPTION_PICTURE_156_xbjznk.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790484/WISEST_WEDDING_RECEPTION_PICTURE_160_xotj84.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790485/WISEST_WEDDING_RECEPTION_PICTURE_161_m4hon7.jpg",
@@ -95,45 +106,9 @@ const weddingImages = [
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790497/COUPLES_PORTRAITS_26_tinrs7.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790499/COUPLES_PORTRAITS_10_kh7fw8.jpg",
 ];
-const eventImages = [
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778880922/BOVI-NO-STRINGS-ATTACHED-EVENT-_57_xxu9fp.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778880921/BOVI-NO-STRINGS-ATTACHED-EVENT-_103_gnkiym.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790575/VIB_4625_vhazst.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778799449/DAY_1_PRADO_POWER_2026_RETREAT_4_xzv55n.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834109/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-36_wktopl.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834091/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-10_dvzava.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834098/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-15_kxoomm.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834102/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-172_rpj6le.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834106/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-2_kfejtp.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778881161/PP_2026_RETREAT_DAY_2_25_zcjsvd.jpg"
 
-];
 
-const eventThumbnails = [
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790606/ATUNLESE_EDWARD_PORTFOLIO_01_s1wzh6.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790612/ATUNLESE_EDWARD_PORTFOLIO_14_wcl8aw.jpg",
-];
 
-const portraitImages = [
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1779101887/VIB_4400_mmucta.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1779101888/MRS-FOLUKE-OLAJIDE-PORTRAIT-4-35b74d58-1000_oksspw.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1779101901/MISS-GLORY-PORTAIT-1_qyttvm.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1779101902/MISS-ADUN-PORTRAIT-3_atx24f.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1779101906/VIB_4383_ha8r0c.jpg",
-
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778835968/MR-ONIFADE-PORTRAIT-3a-6ef9cb71-2500_bymwbr.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778835969/VIB_0816_z6luxl.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778881161/PP_2026_RETREAT_DAY_2_25_zcjsvd.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778835970/VIB_1140_wbw3dk.jpg",
-    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778835970/VIB_1140_wbw3dk.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778835968/hh4-cc8c4b99-2500_kvf16j.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778806996/ANABELLE-OKWONG-PORTRAIT-2_xt14n5.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778835968/hh_1_a6xjgu.jpg",
-    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778835970/VIBES-4_o0t192.jpg",
-    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778835970/VIBES-4_o0t192.jpg"
-    
-    
-];
 
 export default function Portfolio() {
     const [activeFilter, setActiveFilter] = useState<"all" | "weddings" | "events" | "portraits">("all");
@@ -163,7 +138,7 @@ export default function Portfolio() {
                 structuredData={structuredData}
             />
 
-            <Hero title="Our Portfolio" description="Explore our diverse portfolio" backgroundUrl="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778081241/tea2_arvxno.webp" />
+            <Hero title="Our Portfolio" description="Explore our diverse portfolio" />
 
             <div className="flex justify-center text-blue-700 px-margin p-6/ mb-section-gap overflow-x-auto pt-4 pb-4 gap-3">
                 <button
@@ -321,71 +296,11 @@ export default function Portfolio() {
             )}
 
             {(activeFilter === "events") && (
-                <section className="max-w-7xl mx-auto text-blue-700">
-                    <div className="max-w-container-max p-5 mx-auto">
-                        <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-stack-md mb-stack-lg">
-                            <div className="max-w-2xl mb-3">
-                                    <h2 className="font-serif text-header-lg">Events</h2>
-                                    <p className="font-mono/ text-accent-dark text-xl">
-                                        We capture corporate events, birthdays, celebrations, conferences, launches, and special gatherings with clean, professional, and story-driven visuals.
-                                    </p>
-                                </div>
-                        </div>
-                        <div className="layout-container">
-                            {eventImages.map((src, index) => (
-                                <div key={index} className="md:col-span-2 group cursor-pointer">
-                                    {/* <div className="aspect-video overflow-hidden mb-stack-sm"> */}
-                                    <img src={src} alt={`Event ${index + 1}`} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-                                </div>
-                                // </div>
-                            ))}
-                        </div>
-                        <div>
-                            {eventThumbnails.map((src, index) => (
-                                <div key={index} className="md:col-span-2 group cursor-pointer">
-                                    {/* <div className="aspect-video overflow-hidden mb-stack-sm"> */}
-                                    <img src={src} alt={`Event ${index + 1}`} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-                                </div>
-                                // </div>
-                            ))}
-                        </div>
-                    </div>
-                </section>
+                <Events />
             )}
 
             {(activeFilter === "portraits") && (
-                <section className="max-w-7xl mx-auto text-blue-700">
-                    <div className="flex flex-col /md:flex-row gap-section-gap items-center">
-
-                        <div className="w-full p-5 md:p-20 md:w-1/2">
-                                <span className="header-subtitle">Personal <span className="font-family-hola">&</span> Professional</span>
-                                <h2 className="text-header-lg">Portraits</h2>
-                                <p className="font-mono/ text-accent-dark text-xl mb-5">
-                                    From professional and corporate headshots to personal and creative portraits, we create timeless images that reflect confidence, personality, identity, and professionalism.
-                                </p>
-                                <div className="grid grid-cols-2 gap-stack-md">
-                                    <div className="border-l-2 border-accent-gold pl-stack-md p-5 ">
-                                        <h4 className="font-mono text-3xl"><CountUp value="100+" duration={4000} /></h4>
-                                        <p className="text-accent-gold uppercase tracking-widest">Faces Captured</p>
-                                    </div>
-                                    <div className="border-l-2  border-accent-gold p-5">
-                                        <h4 className="font-mono text-3xl"><CountUp value="100%" duration={4000} /></h4>
-                                        <p className="text-accent-gold uppercase tracking-widest">Authentic Stories</p>
-                                    </div>
-                                </div>
-                            </div>
-
-                        <div className="layout-container">
-                            {portraitImages.map((src, index) => (
-                                <div key={index} className="md:col-span-2 group cursor-pointer">
-                                    {/* <div className="aspect-video overflow-hidden mb-stack-sm"> */}
-                                        <img src={src} alt={`Portrait ${index + 1}`} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-                                     </div>
-                                // </div>
-                            ))}
-                        </div>
-                    </div>
-                </section>
+                <Portraits />
             )}
 
             <CTA></CTA>

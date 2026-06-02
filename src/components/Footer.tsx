@@ -43,7 +43,7 @@ export default function Footer() {
         </span>
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12 mb-12">
           <div className="md:col-span-1">
-            <p className="text-[14px] text-white/70 mb-6 leading-relaxed">
+            <p className="text-[14px] text-white mb-6 leading-relaxed">
               Capturing the unique frequency of your story through high-end media production.
             </p>
             <div className="flex gap-3">
@@ -60,32 +60,32 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="text-[13px] font-medium tracking-widest uppercase text-white mb-4">Quick Links</h3>
+            <h3 className="text-[13px] font-bold tracking-widest uppercase text-accent-gold2 mb-4">Quick Links</h3>
             <ul className="space-y-3">
-              <li><a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors duration-150">About Us</a></li>
-              <li><a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors duration-150">Why Chose Us</a></li>
-              <li><a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors duration-150">Contact</a></li>
-              <li><a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors duration-150">FAQ</a></li>
+              <li><a href="#" className="text-[14px] text-white hover:text-white transition-colors duration-150">About Us</a></li>
+              <li><a href="#" className="text-[14px] text-white hover:text-white transition-colors duration-150">Why Chose Us</a></li>
+              <li><a href="#" className="text-[14px] text-white hover:text-white transition-colors duration-150">Contact</a></li>
+              <li><a href="#" className="text-[14px] text-white hover:text-white transition-colors duration-150">FAQ</a></li>
             </ul>
           </div>
 
           <div>
-            <h3 className="text-[13px] font-medium tracking-widest uppercase text-white mb-4">Services</h3>
+            <h3 className="text-[13px] font-bold tracking-widest uppercase text-accent-gold2 mb-4">Services</h3>
             <ul className="space-y-3">
-              <li><a href="/portfolio#portraits" className="text-[14px] text-white/70 hover:text-white transition-colors duration-150">Portrait Photography</a></li>
-              <li><a href="/portfolio#weddings" className="text-[14px] text-white/70 hover:text-white transition-colors duration-150">Wedding Photography</a></li>
-              <li><a href="/portfolio#events" className="text-[14px] text-white/70 hover:text-white transition-colors duration-150">Event Photography</a></li>
+              <li><a href="/portfolio#portraits" className="text-[14px] text-white hover:text-white transition-colors duration-150">Portrait Photography</a></li>
+              <li><a href="/portfolio#weddings" className="text-[14px] text-white hover:text-white transition-colors duration-150">Wedding Photography</a></li>
+              <li><a href="/portfolio#events" className="text-[14px] text-white hover:text-white transition-colors duration-150">Event Photography</a></li>
             </ul>
           </div>
 
           <div>
-            <h3 className="text-[13px] font-medium tracking-widest uppercase text-white mb-4">Get in Touch</h3>
+            <h3 className="text-[13px] font-bold tracking-widest uppercase text-accent-gold2 mb-4">Get in Touch</h3>
             <ul className="space-y-3">
-              <li className="text-[14px] text-white/70">
+              <li className="text-[14px] text-white">
                 <span className="block">Email</span>
                 <a href="mailto:edward@vibeseffectmedia.com" className="text-white hover:text-white/80 transition-colors duration-150">edward@vibeseffectmedia.com</a>
               </li>
-              <li className="text-[14px] text-white/70">
+              <li className="text-[14px] text-white">
                 <span className="block">Phone</span>
                 <a href="tel:+2348123456789" className="text-white hover:text-white/80 transition-colors duration-150">+234 812 345 6789</a>
               </li>
@@ -94,7 +94,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-white/10 pt-8">
-          <div className="text-center text-[13px] text-white/60">
+          <div className="text-center text-[13px] text-white">
             <p>&copy; {currentYear} Vibes Effect Media. All rights reserved.</p>
           </div>
         </div>

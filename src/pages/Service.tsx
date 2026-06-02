@@ -88,7 +88,7 @@ export default function Service() {
             />
 
 
-            <Hero title="Our Services" description="Preserving Stories that matter" backgroundUrl="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778799454/DAY_1_PRADO_POWER_2026_RETREAT_77_thuzja.jpg" />
+            <Hero title="Our Services" description="Preserving Stories that matter" />
 
 
             <section className="max-w-7xl text-blue-700 mx-auto px-4 sm:px-7 py-16">
