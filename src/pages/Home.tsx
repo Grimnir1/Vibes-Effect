@@ -99,7 +99,7 @@ export default function Home() {
                 <div className="max-w-7xl mx-auto text-blue-700">
                     <div className="grid grid-cols-1 md:grid-cols-12 gap-12">
                         <div className="md:col-start-5 md:col-span-8">
-                            <p className="text-accent-warm uppercase text-[10px] font-semibold tracking-[0.3em] mb-8">
+                            <p className="header-subtitle  mb-8">
                                 — Our Philosophy
                             </p>
                             <h2 className="font-serif text-3xl md:text-5xl leading-[1.1] mb-12 text-pretty max-w-[28ch]">

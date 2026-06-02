@@ -58,12 +58,12 @@ export default function AboutUs() {
             <section className="text-blue-500">
                 <div className="grid grid-cols-12   items-center">
                     <div className="col-span-12 md:col-span-6 mb-stack-lg p-8 md:p-40 md:mb-0">
-                        <span className="font-medium text-sm text-secondary uppercase tracking-[0.2em] block mb-4">The Narrative</span>
-                        <h1 className="font-bold text-5xl md:text-7xl mb-8 ">Our Story</h1>
+                        <span className="header-subtitle">The Narrative</span>
+                        <h1 className="text-header-lg ">Our Story</h1>
                         <div className="font-body-lg text-body-lg text-on-surface-variant max-w-xl space-y-6">
                             <p>Vibes Effect Media is a storytelling photography brand dedicated to documenting meaningful moments with depth, emotion, and intentionality. We believe photography is more than taking beautiful pictures. It is about preserving memories, communicating identity, and creating visual stories that remain valuable long after the moment has passed.</p>
                             <p>In a fast-moving world where experiences are easily forgotten, we help individuals, couples, and organizations hold on to moments that deserve to be remembered for years to come. Every session, event, and story we document is approached with creativity, professionalism, and purpose.</p>
-                            <p className="playfair italic">We are not just photographers. We are storytellers with cameras.</p>
+                            <p className="playfair text-accent-dark italic">We are not just photographers. We are storytellers with cameras.</p>
                         </div>
                     </div>
                     <div className="col-span-12 md:col-span-6 relative">
@@ -78,14 +78,14 @@ export default function AboutUs() {
             <section className="max-w-7xl mt-12 mb-12 mx-auto">
                 <div className="grid grid-cols-1 md:grid-cols-2">
                     <div className="bg-blue-500 text-white p-9 md:p-16 flex flex-col justify-center text-paper-white">
-                        <span className="font-label-md uppercase tracking-[0.2em] text-secondary-container mb-6/">Direction</span>
-                        <h2 className="font-headline-lg text-headline-lg mb-8">Mission</h2>
+                        <span className="header-subtitle">Direction</span>
+                        <h2 className="section-header">Mission</h2>
                         <p className="font-body-lg text-body-lg opacity-90 leading-relaxed">
                             To help individuals, couples, and organizations preserve meaningful moments through intentional storytelling photography that communicates emotion, value, and impact.
                         </p>
                     </div>
                     <div className="bg-gray-100 text-blue-500 p-9 md:p-16 flex flex-col justify-center md:border-l">
-                        <h2 className="font-headline-lg text-headline-lg mb-8">Vision</h2>
+                        <h2 className="section-header">Vision</h2>
                         <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
                             To become one of Africa’s leading storytelling photography brands, known for creating timeless visual stories that preserve memory, identity, and culture.
                         </p>
@@ -95,8 +95,8 @@ export default function AboutUs() {
 
             <section className="max-w-7xl mx-auto text-blue-500">
                 <div className="text-center mt-16 mb-16 md:mt-24">
-                    <span className="font-label-md text-secondary uppercase tracking-[0.3em] block mb-4">Our Foundation</span>
-                    <h2 className="font-noto font-bold text-4xl md:text-7xl">Core Values</h2>
+                    <span className="header-subtitle">Our Foundation</span>
+                    <h2 className="text-header-lg">Core Values</h2>
                     <div className="h-1 w-20 bg-deep-navy mx-auto mt-8"></div>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-24">
@@ -107,10 +107,10 @@ export default function AboutUs() {
                         </div>
                         <div className="p-4 md:p-0">
                             <div className="flex items-baseline gap-4 mb-4">
-                                <span className="font-display-lg text-headline-lg text-gray-200">01</span>
-                                <h3 className="font-headline-md text-headline-md text-deep-navy">Intentionality</h3>
+                                <span className="text-header-lg text-accent-gold/50">01</span>
+                                <h3 className="section-header">Intentionality</h3>
                             </div>
-                            <p className="font-body-md text-body-md text-on-surface-variant">We approach every image with purpose, ensuring each frame communicates meaning, emotion, and story.</p>
+                            <p className=" font-family-noto text-accent-dark">We approach every image with purpose, ensuring each frame communicates meaning, emotion, and story.</p>
                         </div>
                     </div>
 
@@ -119,11 +119,11 @@ export default function AboutUs() {
                             <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Vibes3." src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778799431/DAY_1_PRADO_POWER_2026_RETREAT_11_v2gdnr.jpg" />
                         </div>
                         <div className="p-4 md:p-0">
-                            <div className="flex items-baseline gap-4 mb-4">
-                                <span className="font-display-lg text-headline-lg text-gray-200">02</span>
-                                <h3 className="font-headline-md text-headline-md text-deep-navy">Excellence</h3>
+                            <div className="flex items-baseline gap-4  mb-4">
+                                <span className="text-header-lg text-accent-gold/50">02</span>
+                                <h3 className="section-header">Excellence</h3>
                             </div>
-                            <p className="font-body-md text-body-md text-on-surface-variant">We are committed to delivering high-quality photography experiences through creativity, professionalism, and attention to detail.</p>
+                            <p className="font-family-noto text-accent-dark">We are committed to delivering high-quality photography experiences through creativity, professionalism, and attention to detail.</p>
                         </div>
                     </div>
 
@@ -134,10 +134,10 @@ export default function AboutUs() {
                         <div className='p-4 md:p-0'>
 
                         <div className="flex items-baseline gap-4 mb-4">
-                            <span className="font-display-lg text-headline-lg text-gray-200">03</span>
-                            <h3 className="font-headline-md text-headline-md text-deep-navy">Integrity</h3>
+                            <span className="text-header-lg text-accent-gold/50">03</span>
+                            <h3 className="section-header">Integrity</h3>
                         </div>
-                        <p className="font-body-md text-body-md text-on-surface-variant">We honour trust, communication, professionalism, and every story entrusted to us.</p>
+                        <p className="font-family-noto text-accent-dark">We honour trust, communication, professionalism, and every story entrusted to us.</p>
                         </div>
                     </div>
                 </div>
@@ -145,18 +145,18 @@ export default function AboutUs() {
 
                     <div className="group p-4 md:p-0">
                         <div className="flex items-baseline gap-4 mb-4">
-                            <span className="font-display-lg text-headline-lg text-gray-200">04</span>
-                            <h3 className="font-headline-md text-headline-md text-deep-navy">Emotion</h3>
+                            <span className="text-header-lg text-accent-gold/50">04</span>
+                            <h3 className="section-header">Emotion</h3>
                         </div>
-                        <p className="font-body-md text-body-md text-on-surface-variant">We believe the best photographs are the ones that make people feel something deeply and genuinely.</p>
+                        <p className="font-family-noto text-accent-dark">We believe the best photographs are the ones that make people feel something deeply and genuinely.</p>
                     </div>
 
                     <div className="group p-4 md:p-0 mb-10">
                         <div className="flex items-baseline gap-4 mb-4">
-                            <span className="font-display-lg text-headline-lg text-gray-200">05</span>
-                            <h3 className="font-headline-md text-headline-md text-deep-navy">Consistency</h3>
+                            <span className="text-header-lg text-accent-gold/50">05</span>
+                            <h3 className="section-header">Consistency</h3>
                         </div>
-                        <p className="font-body-md text-body-md text-on-surface-variant">We are committed to showing up with the same passion, professionalism, and quality every single time.</p>
+                        <p className="font-family-noto text-accent-dark">We are committed to showing up with the same passion, professionalism, and quality every single time.</p>
                     </div>
                 </div>
             </section>

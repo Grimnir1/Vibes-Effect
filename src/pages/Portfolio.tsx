@@ -205,8 +205,8 @@ export default function Portfolio() {
                     <section className="max-w-7xl mx-auto text-blue-700">
                         <div className="grid grid-cols-1 p-5 md:grid-cols-12 gap-gutter items-end mb-stack-lg">
                             <div className="md:col-span-7">
-                                <h2 className="font-serif text-4xl md:text-6xl">Weddings</h2>
-                                <p className="font-mono text-xl">
+                                <h2 className="font-family-noto text-header-lg">Weddings</h2>
+                                <p className="text-accent-dark text-xl">
                                     We document weddings, prewedding sessions, anniversaries, and love stories with authenticity, elegance, and emotion, preserving moments couples can relive forever.
                                 </p>
                             </div>
@@ -227,8 +227,8 @@ export default function Portfolio() {
                         <div className="max-w-container-max p-5 mx-auto">
                             <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-stack-md mb-stack-lg">
                                 <div className="max-w-2xl mb-3">
-                                    <h2 className="font-serif text-4xl md:text-6xl">Events</h2>
-                                    <p className="font-mono text-xl">
+                                    <h2 className="font-serif text-header-lg">Events</h2>
+                                    <p className="font-mono/ text-accent-dark text-xl">
                                         We capture corporate events, birthdays, celebrations, conferences, launches, and special gatherings with clean, professional, and story-driven visuals.
                                     </p>
                                 </div>
@@ -246,21 +246,21 @@ export default function Portfolio() {
                                     <div className="aspect-video overflow-hidden mb-stack-sm">
                                         <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Walk For inclusion" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790575/VIB_4625_vhazst.jpg" />
                                     </div>
-                                    <h3 className="font-headline-md text-headline-md text-primary font-serif">Walk for Inclusion</h3>
+                                    <h3 className="section-header text-accent-gold">Walk for Inclusion</h3>
                                     <p className="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">Social Event</p>
                                 </div>
                                 <div className="group cursor-pointer">
                                     <div className="aspect-[3/4]/ overflow-hidden mb-stack-sm">
                                         <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Prado Power" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778799449/DAY_1_PRADO_POWER_2026_RETREAT_4_xzv55n.jpg" />
                                     </div>
-                                    <h3 className="font-headline-md text-headline-md text-primary font-serif">Prado Power Retreat</h3>
+                                    <h3 className="section-header text-accent-gold">Prado Power Retreat</h3>
                                     <p className="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">Corporate Retreat</p>
                                 </div>
                                 <div className="group cursor-pointer">
                                     <div className="aspect-[3/4] overflow-hidden mb-stack-sm">
                                         <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="International Tea Fest" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834110/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-37_hznzhr.jpg" />
                                     </div>
-                                    <h3 className="font-headline-md text-headline-md text-primary font-serif">International Tea Fest</h3>
+                                    <h3 className="section-header text-accent-gold">International Tea Fest</h3>
                                     <p className="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">Social Event</p>
                                 </div>
                             </div>
@@ -276,19 +276,19 @@ export default function Portfolio() {
                                 </div>
                             </div>
                             <div className="w-full p-5 md:p-20 md:w-1/2">
-                                <span className="font-label-md text-label-md uppercase tracking-widest text-secondary mb-stack-sm block">Personal <span className="font-serif">&</span> Professional</span>
-                                <h2 className="font-serif text-4xl md:text-6xl">Portraits</h2>
-                                <p className="font-mono text-xl mb-5">
+                                <span className="header-subtitle">Personal <span className="font-family-hola">&</span> Professional</span>
+                                <h2 className="text-header-lg">Portraits</h2>
+                                <p className="font-mono/ text-accent-dark text-xl mb-5">
                                     From professional and corporate headshots to personal and creative portraits, we create timeless images that reflect confidence, personality, identity, and professionalism.
                                 </p>
                                 <div className="grid grid-cols-2 gap-stack-md">
-                                    <div className="border-l-2 border-primary pl-stack-md p-5 ">
+                                    <div className="border-l-2 border-accent-gold pl-stack-md p-5 ">
                                         <h4 className="font-mono text-3xl"><CountUp value="100+" duration={4000} /></h4>
-                                        <p className="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant">Faces Captured</p>
+                                        <p className="text-accent-gold uppercase tracking-widest">Faces Captured</p>
                                     </div>
-                                    <div className="border-l-2 p-5">
+                                    <div className="border-l-2  border-accent-gold p-5">
                                         <h4 className="font-mono text-3xl"><CountUp value="100%" duration={4000} /></h4>
-                                        <p className="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant">Authentic Stories</p>
+                                        <p className="text-accent-gold uppercase tracking-widest">Authentic Stories</p>
                                     </div>
                                 </div>
                             </div>
@@ -301,11 +301,11 @@ export default function Portfolio() {
                 <section className="max-w-7xl mx-auto text-blue-700">
                     <div className="grid grid-cols-1 p-5 md:grid-cols-12 gap-gutter items-end mb-stack-lg">
                         <div className="md:col-span-7">
-                            <h2 className="font-serif text-4xl md:text-6xl">Weddings</h2>
-                            <p className="font-mono text-xl">
-                                We document weddings, prewedding sessions, anniversaries, and love stories with authenticity, elegance, and emotion, preserving moments couples can relive forever.
-                            </p>
-                        </div>
+                                <h2 className="font-family-noto text-header-lg">Weddings</h2>
+                                <p className="text-accent-dark text-xl">
+                                    We document weddings, prewedding sessions, anniversaries, and love stories with authenticity, elegance, and emotion, preserving moments couples can relive forever.
+                                </p>
+                            </div>
                         <div className="md:col-span-7 h-px bg-outline-variant/30 mb-4 hidden md:block"></div>
                     </div>
                     <div className="layout-container">
@@ -324,12 +324,12 @@ export default function Portfolio() {
                 <section className="max-w-7xl mx-auto text-blue-700">
                     <div className="max-w-container-max p-5 mx-auto">
                         <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-stack-md mb-stack-lg">
-                            <div className="max-w-2xl">
-                                <h2 className="font-serif text-4xl md:text-6xl">Events</h2>
-                                <p className="font-mono text-xl">
-                                    We capture corporate events, birthdays, celebrations, conferences, launches, and special gatherings with clean, professional, and story-driven visuals.
-                                </p>
-                            </div>
+                            <div className="max-w-2xl mb-3">
+                                    <h2 className="font-serif text-header-lg">Events</h2>
+                                    <p className="font-mono/ text-accent-dark text-xl">
+                                        We capture corporate events, birthdays, celebrations, conferences, launches, and special gatherings with clean, professional, and story-driven visuals.
+                                    </p>
+                                </div>
                         </div>
                         <div className="layout-container">
                             {eventImages.map((src, index) => (
@@ -358,22 +358,22 @@ export default function Portfolio() {
                     <div className="flex flex-col /md:flex-row gap-section-gap items-center">
 
                         <div className="w-full p-5 md:p-20 md:w-1/2">
-                            <span className="font-label-md text-label-md uppercase tracking-widest text-secondary mb-stack-sm block">Personal <span className="font-serif">&</span> Professional</span>
-                            <h2 className="font-serif text-4xl md:text-6xl">Portraits</h2>
-                            <p className="font-mono text-xl mb-5">
-                                From professional and corporate headshots to personal and creative portraits, we create timeless images that reflect confidence, personality, identity, and professionalism.
-                            </p>
-                            <div className="grid grid-cols-2 gap-stack-md">
-                                <div className="border-l-2 border-primary pl-stack-md p-5 ">
-                                    <h4 className="font-mono text-3xl"><CountUp value="100+" duration={4000} /></h4>
-                                    <p className="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant">Faces Captured</p>
-                                </div>
-                                <div className="border-l-2 p-5">
-                                    <h4 className="font-mono text-3xl"><CountUp value="100%" duration={4000} /></h4>
-                                    <p className="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant">Authentic Stories</p>
+                                <span className="header-subtitle">Personal <span className="font-family-hola">&</span> Professional</span>
+                                <h2 className="text-header-lg">Portraits</h2>
+                                <p className="font-mono/ text-accent-dark text-xl mb-5">
+                                    From professional and corporate headshots to personal and creative portraits, we create timeless images that reflect confidence, personality, identity, and professionalism.
+                                </p>
+                                <div className="grid grid-cols-2 gap-stack-md">
+                                    <div className="border-l-2 border-accent-gold pl-stack-md p-5 ">
+                                        <h4 className="font-mono text-3xl"><CountUp value="100+" duration={4000} /></h4>
+                                        <p className="text-accent-gold uppercase tracking-widest">Faces Captured</p>
+                                    </div>
+                                    <div className="border-l-2  border-accent-gold p-5">
+                                        <h4 className="font-mono text-3xl"><CountUp value="100%" duration={4000} /></h4>
+                                        <p className="text-accent-gold uppercase tracking-widest">Authentic Stories</p>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
 
                         <div className="layout-container">
                             {portraitImages.map((src, index) => (

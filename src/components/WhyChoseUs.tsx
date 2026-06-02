@@ -9,28 +9,28 @@ export default function WhyChoseUs() {
                     <div className="absolute -bottom-12 -right-12 w-64 h-64 bg-secondary/10 hidden md:block"></div>
                 </div>
                 <div className="p-7 md:pl-16">
-                    <span className="font-label-md text-label-md text-secondary uppercase tracking-widest block mb-4">The Vibes Effect</span>
-                    <h2 className="font-mono text-4xl md:text-6xl mb-12">Why Choose Us</h2>
+                    <span className="font-label-md text-label-md text-accent-gold uppercase tracking-widest block mb-4">The Vibes Effect</span>
+                    <h2 className="text-header-lg mb-12">Why Choose Us</h2>
                     <ul className="space-y-10">
                         <li className="flex gap-6 items-start">
-                            <span className="material-symbols-outlined text-secondary text-3xl">flare</span>
+                            <span className="material-symbols-outlined text-accent-gold text-3xl">flare</span>
                             <div>
-                                <h4 className="font-display-lg text-headline-md text-deep-navy mb-2">We Focus on Meaning</h4>
-                                <p className="font-body-md text-body-md text-on-surface-variant">We do not simply take photographs. We capture emotions, connections, and moments that truly matter.</p>
+                                <h4 className="text-header mb-2">We Focus on Meaning</h4>
+                                <p className="">We do not simply take photographs. We capture emotions, connections, and moments that truly matter.</p>
                             </div>
                         </li>
                         <li className="flex gap-6 items-start">
-                            <span className="material-symbols-outlined text-secondary text-3xl">auto_awesome</span>
+                            <span className="material-symbols-outlined text-accent-gold text-3xl">auto_awesome</span>
                             <div>
-                                <h4 className="font-display-lg text-headline-md text-deep-navy mb-2">We Create Timeless Visual Assets</h4>
-                                <p className="font-body-md text-body-md text-on-surface-variant">Our photographs go beyond social media. They become legacy pieces and stories that continue to speak over time.</p>
+                                <h4 className="text-header mb-2">We Create Timeless Visual Assets</h4>
+                                <p className="">Our photographs go beyond social media. They become legacy pieces and stories that continue to speak over time.</p>
                             </div>
                         </li>
                         <li className="flex gap-6 items-start">
-                            <span className="material-symbols-outlined text-secondary text-3xl">verified_user</span>
+                            <span className="material-symbols-outlined text-accent-gold text-3xl">verified_user</span>
                             <div>
-                                <h4 className="font-display-lg text-headline-md text-deep-navy mb-2">We Value Experience</h4>
-                                <p className="font-body-md text-body-md text-on-surface-variant">We create an enjoyable and comfortable experience that allows our clients to feel confident and relaxed.</p>
+                                <h4 className="text-header mb-2">We Value Experience</h4>
+                                <p className="">We create an enjoyable and comfortable experience that allows our clients to feel confident and relaxed.</p>
                             </div>
                         </li>
                     </ul>
