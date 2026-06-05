@@ -83,16 +83,24 @@ const structuredData = {
 
 const weddingImages = [
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790487/WISEST_WEDDING_RECEPTION_PICTURE_20_iwn14p.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790473/WISEST_COUPLE_PORTRAITS_5_eg66jo.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790468/VIB_0593_gvqzmu.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780443209/WISEST_COUPLE_PORTRAITS_40_djccvw.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780443215/COUPLES_PORTRAITS_33_esqadl.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780443214/COUPLES_PORTRAITS_41_nzcjkf.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780443212/COUPLES_PORTRAITS_52_uc8b0i.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780611583/VIB_0727_tulel2.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780611583/VIB_0593_etruxd.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780611581/G-_-D-WEDDING-PORTRAIT-34-_2_whzbyz.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780611584/VIB_1297_p7nrpt.jpg",
     // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780443212/COUPLES_PORTRAITS_52_uc8b0i.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780443219/COUPLES_PORTRAITS_27_er4bfs.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780443222/WISEST_COUPLE_PORTRAITS_13.jpg_knmhwl.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790489/WISEST_WEDDING_RECEPTION_PICTURE_150_pgju49.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790491/WISEST_WEDDING_CHURCH_PICTURES_54_qon5ic.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790492/COUPLES-PORTRAITS-_65_ndtl0z.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790466/G-_-D-PORTRAIT-7_tyoi13.jpg",
+    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790468/G-_-D-WEDDING-PORTRAIT-38_kl8rqj.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790484/WISEST_WEDDING_RECEPTION_PICTURE_160_xotj84.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790489/WISEST_WEDDING_RECEPTION_PICTURE_150_pgju49.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790483/WISEST_WEDDING_RECEPTION_PICTURE_156_xbjznk.jpg",
@@ -258,7 +266,7 @@ export default function Portfolio() {
                                 </p>
                                 <div className="grid grid-cols-2 gap-stack-md">
                                     <div className="border-l-2 border-accent-gold pl-stack-md p-5 ">
-                                        <h4 className="font-mono text-3xl"><CountUp value="100+" duration={4000} /></h4>
+                                        <h4 className="font-mono text-3xl"><CountUp value="500+" duration={4000} /></h4>
                                         <p className="text-accent-gold uppercase tracking-widest">Faces Captured</p>
                                     </div>
                                     <div className="border-l-2  border-accent-gold p-5">

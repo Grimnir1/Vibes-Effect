@@ -1,7 +1,7 @@
 import SEO from '../components/SEO';
 import Hero from "../components/Hero";
 import CTA from '../components/CTA';
-import {Quote2} from '../components/Quote';
+import { Quote2 } from '../components/Quote';
 
 
 // import { LinkButton, LinkButton2 } from '../assets/Button';
@@ -61,7 +61,7 @@ export default function AboutUs() {
                         <span className="header-subtitle">The Narrative</span>
                         <h1 className="text-header-lg ">Our Story</h1>
                         <div className="font-body-lg text-body-lg text-on-surface-variant max-w-xl space-y-6">
-                            <p>Vibes Effect Media is a storytelling photography brand dedicated to documenting meaningful moments with depth, emotion, and intentionality. We believe photography is more than taking beautiful pictures. It is about preserving memories, communicating identity, and creating visual stories that remain valuable long after the moment has passed.</p>
+                            <p>Vibes Effect Media is an intentional storytelling photography company dedicated to capturing moments that matter and turning them into lasting visual assets. We believe photography is more than images, it is communication, memory, identity, and legacy. From weddings to corporate events and brand storytelling, we document experiences with clarity, emotion, and purpose. Every frame we create is designed to speak long after the moment has passed.</p>
                             <p>In a fast-moving world where experiences are easily forgotten, we help individuals, couples, and organizations hold on to moments that deserve to be remembered for years to come. Every session, event, and story we document is approached with creativity, professionalism, and purpose.</p>
                             <p className="playfair text-accent-dark italic">We are not just photographers. We are storytellers with cameras.</p>
                         </div>
@@ -133,11 +133,11 @@ export default function AboutUs() {
                         </div>
                         <div className='p-4 md:p-0'>
 
-                        <div className="flex items-baseline gap-4 mb-4">
-                            <span className="text-header-lg text-accent-gold/50">03</span>
-                            <h3 className="section-header">Integrity</h3>
-                        </div>
-                        <p className="font-family-noto text-accent-dark">We honour trust, communication, professionalism, and every story entrusted to us.</p>
+                            <div className="flex items-baseline gap-4 mb-4">
+                                <span className="text-header-lg text-accent-gold/50">03</span>
+                                <h3 className="section-header">Integrity</h3>
+                            </div>
+                            <p className="font-family-noto text-accent-dark">We honour trust, communication, professionalism, and every story entrusted to us.</p>
                         </div>
                     </div>
                 </div>

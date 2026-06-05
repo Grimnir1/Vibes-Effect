@@ -42,7 +42,7 @@ export default function Hero() {
                     <img
                         src={src}
                         alt={`Slide ${index + 1}`}
-                        className="w-full h-full object-contain md:object-cover"
+                        className="w-full h-full object-cover object-center"
                     />
                 </div>
             ))}
