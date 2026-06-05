@@ -21,7 +21,7 @@ export default function HomeServices() {
 
                 <div className="md:col-span-4 group cursor-pointer overflow-hidden">
                     <div className="aspect-3/4 overflow-hidden mb-stack-md">
-                        <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Portraits" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834109/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-36_wktopl.jpg" />
+                        <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Portraits" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780442590/BOVI-NO-STRINGS-ATTACHED-EVENT-_8_a0csvu.jpg" />
                     </div>
                     <h3 className="section-header">Portraits</h3>
                     <p className="text-md md:text-xl">

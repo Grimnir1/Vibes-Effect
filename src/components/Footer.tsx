@@ -83,11 +83,11 @@ export default function Footer() {
             <ul className="space-y-3">
               <li className="text-[14px] text-white">
                 <span className="block">Email</span>
-                <a href="mailto:edward@vibeseffectmedia.com" className="text-white hover:text-white/80 transition-colors duration-150">edward@vibeseffectmedia.com</a>
+                <a href="mailto:edward@vibeseffectmedia.com" className="text-white hover:text-white/80 transition-colors duration-150">business.vibeseffectmedia@gmail.com</a>
               </li>
               <li className="text-[14px] text-white">
                 <span className="block">Phone</span>
-                <a href="tel:+2348123456789" className="text-white hover:text-white/80 transition-colors duration-150">+234 812 345 6789</a>
+                <a href="tel:+2348141984085" className="text-white hover:text-white/80 transition-colors duration-150">+234 814 198 4085</a>
               </li>
             </ul>
           </div>

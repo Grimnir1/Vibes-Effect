@@ -21,7 +21,7 @@ const portraitImages = [
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780611180/ABUBAKRE_ABDULQUDUS_PORTRAITS_2.jpg_compressed_mujnko.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780610494/DSC_8530a-30a41397-2500_otyp3p.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780610494/G-_-D-PORTRAIT-8_vnk4r3.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778881161/PP_2026_RETREAT_DAY_2_25_zcjsvd.jpg",
+    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778881161/PP_2026_RETREAT_DAY_2_25_zcjsvd.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778835970/VIB_1140_wbw3dk.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778835968/hh4-cc8c4b99-2500_kvf16j.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778806996/ANABELLE-OKWONG-PORTRAIT-2_xt14n5.jpg",

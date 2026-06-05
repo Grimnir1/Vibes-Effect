@@ -11,11 +11,11 @@ import Typewriter from "../assets/Typewriter";
 // });
 
 const slides = [
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780443211/COUPLES_PORTRAITS_48_i9h3zu.jpg",
+    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780443211/COUPLES_PORTRAITS_48_i9h3zu.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780437298/BOVI-NO-STRINGS-ATTACHED-EVENT-_103_1_gzxcqu.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790491/WISEST_WEDDING_CHURCH_PICTURES_54_qon5ic.jpg",
+    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790491/WISEST_WEDDING_CHURCH_PICTURES_54_qon5ic.jpg",
     // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778799433/DAY_1_PRADO_POWER_2026_RETREAT_12_gdxf4b.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1779103443/WISEST1_smcww1.jpg"
+    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1779103443/WISEST1_smcww1.jpg"
 
 ];
 
