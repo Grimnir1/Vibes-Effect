@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import { LinkButton2 } from "../assets/Button";
+import { EditIcon } from "lucide-react";
 
 // ── Types ──────────────────────────────────────────────────────────────────────
 type DropdownColumn = {
@@ -72,7 +73,7 @@ const NAV_ITEMS: NavItem[] = [
         columns: [
             { icon: <HomeIcon />, title: "About Us", description: "Our story and mission", href: "/about" },
             { icon: <StarIcon />, title: "Why Choose Us", description: "Why our clients choose us", href: "whychoseus" },
-            // { icon: <EditIcon />, title: "Blog", description: "Latest news and insights", href: "blog" },
+            { icon: <EditIcon />, title: "Testimonials", description: "What our clients say about us", href: "testimonials" },
         ],
     },
 ];

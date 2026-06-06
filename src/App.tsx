@@ -11,6 +11,7 @@ import Service from "./pages/Service";
 import Portfolio from "./pages/Portfolio";
 import PageWCU from "./pages/PageWCU";
 import Contact from "./pages/Contact";
+import Testimonials from "./pages/Testimonials";
 
 function App() {
   const location = useLocation();
@@ -32,6 +33,7 @@ function App() {
         <Route path="/portfolio" element={<Portfolio />} />
         <Route path="/whychoseus" element={<PageWCU />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/testimonials" element={<Testimonials />} />
       </Routes>
       <Footer />
     </>
