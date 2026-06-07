@@ -80,12 +80,12 @@ export default function AboutUs() {
                     <div className="bg-blue-500 text-white p-9 md:p-16 flex flex-col justify-center text-paper-white">
                         <span className="header-subtitle">Direction</span>
                         <h2 className="section-header">Mission</h2>
-                        <p className="font-body-lg text-body-lg opacity-90 leading-relaxed">Our mission is to provide individuals, families, and organizations with enjoyable photography experiences and high-quality images through excellent service, innovation, and storytelling</p>
+                        <p className="font-body-lg text-body-lg opacity-90 leading-relaxed">Our mission is to provide you with enjoyable photography experiences and high-quality images through excellent service, innovation, and storytelling.</p>
                     </div>
                     <div className="bg-gray-100 text-blue-500 p-9 md:p-16 flex flex-col justify-center md:border-l">
                         <h2 className="section-header">Vision</h2>
                         <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
-                            Our vision is to become a leading photography brand in Nigeria by 2030, known for creatively capturing and preserving special memories, while building a visual archive that celebrates individual, family and organization stories across generations
+                            Our vision is to become a leading media brand in Nigeria by 2030, known for creatively capturing and preserving special memories, while building a visual archive that celebrates individual, family and organization stories across generations
                         </p>
                     </div>
                 </div>
