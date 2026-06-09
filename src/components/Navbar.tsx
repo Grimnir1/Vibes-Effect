@@ -73,7 +73,7 @@ const NAV_ITEMS: NavItem[] = [
         columns: [
             { icon: <HomeIcon />, title: "About Us", description: "Our story and mission", href: "/about" },
             { icon: <StarIcon />, title: "Why Choose Us", description: "Why our clients choose us", href: "whychoseus" },
-            { icon: <EditIcon />, title: "Testimonials", description: "What our clients say about us", href: "testimonials" },
+            { icon: <EditIcon />, title: "Client Testimonials", description: "What our clients say about us", href: "testimonials" },
         ],
     },
 ];

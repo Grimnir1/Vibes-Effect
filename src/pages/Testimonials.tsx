@@ -31,7 +31,7 @@ const videoReviews = [
     },
     {
         videoPath: "/VibesReview2.mp4",
-        // name: "Tech Innovations Ltd",
+        name: "Blessing & Samuel",
         description: "Wedding Photography Client"
     },
     // {
@@ -124,7 +124,7 @@ export default function Testimonials() {
                 structuredData={structuredData}
             />
 
-            <Hero title="Why You Chose Us" description="Beyond the frame, Into the emotion" />
+            <Hero title="Client Testimonials" description="Hear what our clients have to say about their experience" />
 
 
             <section className="bg-slate-50 px-6 text-blue-700 py-24 md:px-20">
