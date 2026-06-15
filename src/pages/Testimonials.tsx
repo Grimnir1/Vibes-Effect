@@ -34,11 +34,11 @@ const videoReviews = [
         name: "Blessing & Samuel",
         description: "Wedding Photography Client"
     },
-    // {
-    //     videoPath: "/videos/review-3.mp4",
-    //     name: "James & Amanda",
-    //     description: "Engagement Session"
-    // },
+    {
+        videoPath: "/VibesReview3.mp4",
+        name: "Sessions Community",
+        description: "Retreat Session"
+    },
 ]
 
 const structuredData = {

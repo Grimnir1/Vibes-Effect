@@ -139,7 +139,7 @@ export default function AboutUs() {
                         </div>
                     </div>
                 </div>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-24 mt-24 max-w-5xl mx-auto">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 md:gap-y-24 md:mt-24 max-w-5xl mx-auto">
 
                     <div className="group p-4 md:p-0">
                         <div className="flex items-baseline gap-4 mb-4">
@@ -149,7 +149,7 @@ export default function AboutUs() {
                         <p className="font-family-noto text-accent-dark">We believe the best photographs are the ones that make people feel something deeply and genuinely.</p>
                     </div>
 
-                    <div className="group p-4 md:p-0 mb-10">
+                    <div className="group p-4 md:p-0 mb-10/">
                         <div className="flex items-baseline gap-4 mb-4">
                             <span className="text-header-lg text-accent-gold/50">05</span>
                             <h3 className="section-header">Consistency</h3>
@@ -164,6 +164,41 @@ export default function AboutUs() {
                     <p className="font-headline text-4xl md:text-7xl text-blue-500 italic mt-12 mb-12">"Every frame we create is intentional. Every image carries meaning. Every story matters."</p>
                 </div>
             </section> */}
+
+            <section className="max-w-7xl mx-auto my-24">
+                <div className="text-center mb-16 md:mb-24">
+                    <span className="header-subtitle">Recognition</span>
+                    <h2 className="text-header-lg text-blue-500">Awards & Recognition</h2>
+                    <div className="h-1 w-20 bg-deep-navy mx-auto mt-8"></div>
+                </div>
+                
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div className="flex justify-center md:justify-end">
+                        <div className="aspect-4/5 max-w-sm overflow-hidden rounded-lg shadow-2xl">
+                            <img 
+                                className="w-full h-full object-cover" 
+                                alt="Best Photographer Award - Nest GEN RESCO Program" 
+                                src="/Award.png" 
+                            />
+                        </div>
+                    </div>
+                    
+                    <div className="text-blue-500 p-5">
+                        <h3 className="section-header mb-6">Best Photographer Award</h3>
+                        <div className="space-y-4">
+                            <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                                We are honored to receive the <span className="font-semibold text-accent-gold">Best Photographer Award</span> from the Nest GEN RESCO Program. This recognition is a testament to our unwavering commitment to excellence, creativity, and professional storytelling.
+                            </p>
+                            <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                                This award reflects not just technical skill, but our passion for capturing authentic moments and transforming them into compelling visual narratives that resonate with audiences and stand the test of time.
+                            </p>
+                            <p className="text-sm text-accent-gold italic mt-6">
+                                September 2025
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
             <Quote2 />
 
