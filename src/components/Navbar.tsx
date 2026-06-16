@@ -100,6 +100,43 @@ function useScrolled(threshold = 20) {
     return scrolled;
 }
 
+function useScrollDirection() {
+    const [isVisible, setIsVisible] = useState(true);
+    const lastScrollY = useRef(0);
+    const scrollTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+    useEffect(() => {
+        const onScroll = () => {
+            const currentScrollY = window.scrollY;
+
+            // Show navbar when scrolling up
+            if (currentScrollY < lastScrollY.current) {
+                setIsVisible(true);
+            }
+            // Hide navbar when scrolling down (but keep it visible at the top)
+            else if (currentScrollY > lastScrollY.current && currentScrollY > 100) {
+                setIsVisible(false);
+            }
+
+            lastScrollY.current = currentScrollY;
+
+            // Reset timeout
+            if (scrollTimeout.current) clearTimeout(scrollTimeout.current);
+            scrollTimeout.current = setTimeout(() => {
+                setIsVisible(true);
+            }, 3000); // Show navbar after 3 seconds of inactivity
+        };
+
+        window.addEventListener("scroll", onScroll, { passive: true });
+        return () => {
+            window.removeEventListener("scroll", onScroll);
+            if (scrollTimeout.current) clearTimeout(scrollTimeout.current);
+        };
+    }, []);
+
+    return isVisible;
+}
+
 // ── Mega Dropdown ──────────────────────────────────────────────────────────────
 function MegaDropdown({ columns, open }: { columns: DropdownColumn[]; open: boolean }) {
     return (
@@ -233,6 +270,7 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
 export default function Navbar() {
     const [mobileOpen, setMobileOpen] = useState(false);
     const scrolled = useScrolled();
+    const isNavbarVisible = useScrollDirection();
 
     // Lock body scroll when mobile menu is open
     useEffect(() => {
@@ -251,6 +289,10 @@ export default function Navbar() {
                         : "bg-transparent text-white"
                     }
         `}
+                style={{
+                    transform: isNavbarVisible ? "translateY(0)" : "translateY(-110%)",
+                    transition: "transform 0.35s ease-out"
+                }}
             >
                 <div className="max-w-290 mx-auto px-4 sm:px-7">
                     <div className="flex items-center justify-between h-17">
