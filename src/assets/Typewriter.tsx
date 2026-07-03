@@ -20,24 +20,30 @@ export default function Typewriter({
   const [displayedText, setDisplayedText] = useState("");
 
   useEffect(() => {
-    setDisplayedText("");
-
+    let intervalId: ReturnType<typeof window.setInterval> | null = null;
     const delayId = window.setTimeout(() => {
+      setDisplayedText("");
       let i = 0;
 
-      const intervalId = window.setInterval(() => {
+      intervalId = window.setInterval(() => {
         i += 1;
         setDisplayedText(text.slice(0, i));
 
         if (i >= text.length) {
-          window.clearInterval(intervalId);
+          if (intervalId) {
+            window.clearInterval(intervalId);
+            intervalId = null;
+          }
         }
       }, speed);
-
-      return () => window.clearInterval(intervalId);
     }, delay);
 
-    return () => window.clearTimeout(delayId);
+    return () => {
+      window.clearTimeout(delayId);
+      if (intervalId) {
+        window.clearInterval(intervalId);
+      }
+    };
   }, [delay, speed, text]);
 
   return (

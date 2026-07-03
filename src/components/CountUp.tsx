@@ -20,6 +20,7 @@ function CountUp({ value, duration = 2000 }: CountUpProps) {
     const [displayCount, setDisplayCount] = useState(0);
     const [hasAnimated, setHasAnimated] = useState(false);
     const elementRef = useRef<HTMLSpanElement | null>(null);
+    const animationFrameRef = useRef<number | null>(null);
 
     // Parse the value to extract numeric part and formatting
     const parseValue = (val: string) => {
@@ -70,13 +71,13 @@ function CountUp({ value, duration = 2000 }: CountUpProps) {
                             setDisplayCount(currentCount);
 
                             if (progress < 1) {
-                                requestAnimationFrame(animate);
+                                animationFrameRef.current = requestAnimationFrame(animate);
                             } else {
                                 setDisplayCount(targetValue);
                             }
                         };
 
-                        requestAnimationFrame(animate);
+                        animationFrameRef.current = requestAnimationFrame(animate);
                     }
                 });
             },
@@ -86,7 +87,10 @@ function CountUp({ value, duration = 2000 }: CountUpProps) {
         observer.observe(element);
 
         return () => {
-            observer.unobserve(element);
+            observer.disconnect();
+            if (animationFrameRef.current !== null) {
+                cancelAnimationFrame(animationFrameRef.current);
+            }
         };
     }, [targetValue, duration, hasAnimated]);
 

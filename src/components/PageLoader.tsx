@@ -8,9 +8,10 @@ const PageLoader = () => {
   useEffect(() => {
     if (!isLoading) return;
 
-    // Wait for DOM to be fully ready
+    let cancelled = false;
+    const cleanupTasks: Array<() => void> = [];
+
     const handleLoadComplete = () => {
-      // Get all images on the page
       const images = Array.from(document.querySelectorAll('img'));
       
       if (images.length === 0) {
@@ -21,6 +22,7 @@ const PageLoader = () => {
       let loadedCount = 0;
 
       const checkAllLoaded = () => {
+        if (cancelled) return;
         loadedCount++;
         if (loadedCount === images.length) {
           stopLoading();
@@ -29,24 +31,32 @@ const PageLoader = () => {
 
       images.forEach((img) => {
         if (img.complete) {
-          // Image already loaded from cache
           checkAllLoaded();
         } else {
-          // Wait for image to load
+          const removeListeners = () => {
+            img.removeEventListener('load', checkAllLoaded);
+            img.removeEventListener('error', checkAllLoaded);
+          };
+
           img.addEventListener('load', checkAllLoaded);
-          img.addEventListener('error', checkAllLoaded); // Count failed images too
+          img.addEventListener('error', checkAllLoaded);
+          cleanupTasks.push(removeListeners);
         }
       });
     };
 
-    // Check when DOM is ready
     if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', handleLoadComplete);
-      return () => document.removeEventListener('DOMContentLoaded', handleLoadComplete);
+      cleanupTasks.push(() => document.removeEventListener('DOMContentLoaded', handleLoadComplete));
     } else {
-      // DOM already loaded, check immediately
-      setTimeout(handleLoadComplete, 0);
+      const timeoutId = window.setTimeout(handleLoadComplete, 0);
+      cleanupTasks.push(() => window.clearTimeout(timeoutId));
     }
+
+    return () => {
+      cancelled = true;
+      cleanupTasks.forEach((cleanup) => cleanup());
+    };
   }, [isLoading, stopLoading]);
 
   if (!isLoading) return null;

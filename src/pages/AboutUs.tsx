@@ -2,44 +2,12 @@ import SEO from '../components/SEO';
 import Hero from "../components/Hero";
 import CTA from '../components/CTA';
 import { Quote2 } from '../components/Quote';
+import { createAboutPageStructuredData } from '../lib/siteMeta';
 
 
 // import { LinkButton, LinkButton2 } from '../assets/Button';
 
 export default function AboutUs() {
-    const structuredData = {
-        "@context": "https://schema.org",
-        "@type": "AboutPage",
-        "mainEntity": {
-            "@type": "Organization",
-            "name": "Vibes Effect Media",
-            "description": "Professional corporate visual storytelling and documentation service provider, specializing in corporate events, training programs, CSR initiatives, brand storytelling, and project documentation across Nigeria.",
-            "foundingDate": "2020",
-            "address": {
-                "@type": "PostalAddress",
-                "addressCountry": "Nigeria"
-            },
-            "url": "https://vibeseffectmedia.com",
-            "logo": "https://vibeseffectmedia.com/logo.png",
-            "slogan": "Transforming Corporate Narratives Through Visual Excellence",
-            "makesOffer": [
-                "Corporate Events & Conferences Coverage",
-                "Training & Capacity-Building Documentation",
-                "CSR & Impact Storytelling",
-                "Corporate Branding & Communication",
-                "Project Documentation & Reporting"
-            ],
-            "areaServed": "Nigeria",
-            "knowsAbout": [
-                "Corporate Photography",
-                "Event Documentation",
-                "Brand Storytelling",
-                "Impact Documentation",
-                "Corporate Communication"
-            ]
-        }
-    };
-
     return (
         <>
             <SEO
@@ -47,7 +15,7 @@ export default function AboutUs() {
                 description="Vibes Effect Media is Nigeria's premier media consultancy company, specializing in professional coverage of corporate events, training programs, and CSR initiatives. We transform business narratives into compelling visual stories."
                 keywords="corporate events Nigeria, business event coverage, corporate photography, executive portraits, training documentation, CSR storytelling, brand communication, project documentation, corporate visual content, Nigeria business photography"
                 url="/about"
-                structuredData={structuredData}
+                structuredData={createAboutPageStructuredData()}
             />
             <Hero
                 title="About Vibes Effect Media"

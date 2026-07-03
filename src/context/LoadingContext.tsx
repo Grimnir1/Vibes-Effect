@@ -1,4 +1,5 @@
-import { createContext, useContext, useState, useCallback } from 'react';
+/* eslint-disable react-refresh/only-export-components */
+import { createContext, useContext, useEffect, useRef, useState, useCallback } from 'react';
 import type { ReactNode } from 'react';
 
 interface LoadingContextType {
@@ -12,15 +13,32 @@ const LoadingContext = createContext<LoadingContextType | undefined>(undefined);
 
 export const LoadingProvider = ({ children }: { children: ReactNode }) => {
   const [isLoading, setIsLoading] = useState(true);
+  const stopTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (stopTimerRef.current) {
+        clearTimeout(stopTimerRef.current);
+      }
+    };
+  }, []);
 
   const startLoading = useCallback(() => {
+    if (stopTimerRef.current) {
+      clearTimeout(stopTimerRef.current);
+      stopTimerRef.current = null;
+    }
     setIsLoading(true);
   }, []);
 
   const stopLoading = useCallback(() => {
-    // Ensure minimum loading time for visual feedback
-    setTimeout(() => {
+    if (stopTimerRef.current) {
+      clearTimeout(stopTimerRef.current);
+    }
+
+    stopTimerRef.current = setTimeout(() => {
       setIsLoading(false);
+      stopTimerRef.current = null;
     }, 500);
   }, []);
 

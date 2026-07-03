@@ -1,13 +1,14 @@
 import type { ReactNode } from 'react';
+import AppLink from './AppLink';
 
 const SocialIcon = ({ href, label, children }: { href: string; label: string; children: ReactNode }) => (
-  <a
+  <AppLink
     href={href}
     aria-label={label}
     className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-white/10 border border-white/15 text-white/80 transition-all duration-150 hover:bg-white/15 hover:text-white"
   >
     {children}
-  </a>
+  </AppLink>
 );
 
 const FacebookIcon = () => (
@@ -62,19 +63,19 @@ export default function Footer() {
           <div>
             <h3 className="text-[13px] font-bold tracking-widest uppercase text-accent-gold2 mb-4">Quick Links</h3>
             <ul className="space-y-3">
-              <li><a href="#" className="text-[14px] text-white hover:text-white transition-colors duration-150">About Us</a></li>
-              <li><a href="#" className="text-[14px] text-white hover:text-white transition-colors duration-150">Why Chose Us</a></li>
-              <li><a href="#" className="text-[14px] text-white hover:text-white transition-colors duration-150">Contact</a></li>
-              <li><a href="#" className="text-[14px] text-white hover:text-white transition-colors duration-150">FAQ</a></li>
+              <li><AppLink href="/about" className="text-[14px] text-white hover:text-white transition-colors duration-150">About Us</AppLink></li>
+              <li><AppLink href="/whychoseus" className="text-[14px] text-white hover:text-white transition-colors duration-150">Why Chose Us</AppLink></li>
+              <li><AppLink href="/contact" className="text-[14px] text-white hover:text-white transition-colors duration-150">Contact</AppLink></li>
+              <li><AppLink href="/contact" className="text-[14px] text-white hover:text-white transition-colors duration-150">FAQ</AppLink></li>
             </ul>
           </div>
 
           <div>
             <h3 className="text-[13px] font-bold tracking-widest uppercase text-accent-gold2 mb-4">Services</h3>
             <ul className="space-y-3">
-              <li><a href="/portfolio#portraits" className="text-[14px] text-white hover:text-white transition-colors duration-150">Portrait Photography</a></li>
-              <li><a href="/portfolio#weddings" className="text-[14px] text-white hover:text-white transition-colors duration-150">Wedding Photography</a></li>
-              <li><a href="/portfolio#events" className="text-[14px] text-white hover:text-white transition-colors duration-150">Event Photography</a></li>
+              <li><AppLink href="/portfolio#portraits" className="text-[14px] text-white hover:text-white transition-colors duration-150">Portrait Photography</AppLink></li>
+              <li><AppLink href="/portfolio#weddings" className="text-[14px] text-white hover:text-white transition-colors duration-150">Wedding Photography</AppLink></li>
+              <li><AppLink href="/portfolio#events" className="text-[14px] text-white hover:text-white transition-colors duration-150">Event Photography</AppLink></li>
             </ul>
           </div>
 
@@ -83,11 +84,11 @@ export default function Footer() {
             <ul className="space-y-3">
               <li className="text-[14px] text-white">
                 <span className="block">Email</span>
-                <a href="mailto:edward@vibeseffectmedia.com" className="text-white hover:text-white/80 transition-colors duration-150">business.vibeseffectmedia@gmail.com</a>
+                <AppLink href="mailto:edward@vibeseffectmedia.com" className="text-white hover:text-white/80 transition-colors duration-150">business.vibeseffectmedia@gmail.com</AppLink>
               </li>
               <li className="text-[14px] text-white">
                 <span className="block">Phone</span>
-                <a href="tel:+2348141984085" className="text-white hover:text-white/80 transition-colors duration-150">+234 814 198 4085</a>
+                <AppLink href="tel:+2348141984085" className="text-white hover:text-white/80 transition-colors duration-150">+234 814 198 4085</AppLink>
               </li>
             </ul>
           </div>

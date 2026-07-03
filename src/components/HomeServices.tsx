@@ -1,3 +1,5 @@
+import AppLink from './AppLink';
+
 export default function HomeServices() {
     return (
       <section className="px-4 py-10 bg-gray-100  text-blue-700 ">
@@ -36,7 +38,7 @@ export default function HomeServices() {
                             <p className="text-md md:text-xl max-w-lg mb-6">
                                 We capture corporate events, birthdays, celebrations, conferences, launches, and special gatherings with clean, professional, and story-driven visuals.
                             </p>
-                            <a className="uppercase tracking-widest border-b border-deep-navy pb-1 hover:text-secondary hover:border-secondary text-accent-gold transition-all" href="/portfolio#events">Explore Event Gallery</a>
+                            <AppLink className="uppercase tracking-widest border-b border-deep-navy pb-1 hover:text-secondary hover:border-secondary text-accent-gold transition-all" href="/portfolio#events">Explore Event Gallery</AppLink>
                         </div>
                         <div className="order-1 md:order-2 aspect-21/9 overflow-hidden">
                             <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Event" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790578/VIB_4613_aedwmt.jpg" />

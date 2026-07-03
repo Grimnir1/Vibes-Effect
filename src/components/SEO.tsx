@@ -1,4 +1,5 @@
 import { Helmet } from 'react-helmet-async';
+import { SITE } from '../lib/siteMeta';
 
 interface SEOProps {
   title?: string;
@@ -19,18 +20,18 @@ const SEO = ({
   type = 'website',
   structuredData 
 }: SEOProps) => {
-  const siteUrl = 'https://vibeseffectmedia.com';
-  const defaultImage = `${siteUrl}/logo.png`;
-  const defaultDescription = 'Vibes Effect Media specializes in professional corporate visual storytelling and documentation. We provide comprehensive coverage for corporate events, training programs, CSR initiatives, brand storytelling, and project documentation across Nigeria and beyond.';
+  const siteUrl = SITE.url;
+  const defaultImage = SITE.logoUrl;
+  const defaultDescription = SITE.defaultDescription;
   
-  const pageTitle = title 
-    ? `${title} | Vibes Effect Media` 
-    : 'Vibes Effect Media - Corporate Visual Storytelling & Professional Documentation';
+  const pageTitle = title
+    ? `${title} | ${SITE.name}`
+    : `${SITE.name} - Corporate Visual Storytelling & Professional Documentation`;
   
   const pageDescription = description || defaultDescription;
   const pageImage = image ? `${siteUrl}${image}` : defaultImage;
   const pageUrl = url ? `${siteUrl}${url}` : siteUrl;
-  const pageKeywords = keywords || 'corporate events Nigeria, training documentation, CSR storytelling, corporate branding, project documentation, business event coverage, corporate photography, executive portraits, impact documentation, corporate storytelling, board meetings, AGM coverage, product launches, capacity building, visual reporting, brand communication, workplace culture, project milestones, stakeholder engagement, corporate visual content';
+  const pageKeywords = keywords || SITE.defaultKeywords;
 
   return (
     <Helmet>

@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useCallback } from "react";
+import { Link } from "react-router-dom";
 import { LinkButton2 } from "../assets/Button";
 import { EditIcon } from "lucide-react";
 
@@ -72,8 +73,8 @@ const NAV_ITEMS: NavItem[] = [
         label: "About",
         columns: [
             { icon: <HomeIcon />, title: "About Us", description: "Our story and mission", href: "/about" },
-            { icon: <StarIcon />, title: "Why Choose Us", description: "Why our clients choose us", href: "whychoseus" },
-            { icon: <EditIcon />, title: "Client Testimonials", description: "What our clients say about us", href: "testimonials" },
+            { icon: <StarIcon />, title: "Why Choose Us", description: "Why our clients choose us", href: "/whychoseus" },
+            { icon: <EditIcon />, title: "Client Testimonials", description: "What our clients say about us", href: "/testimonials" },
         ],
     },
 ];
@@ -158,9 +159,9 @@ function MegaDropdown({ columns, open }: { columns: DropdownColumn[]; open: bool
       `}
         >
             {columns.map((col) => (
-                <a
+                <Link
                     key={col.title}
-                    href={col.href ?? "#"}
+                    to={col.href ?? "#"}
                     role="menuitem"
                     className="group flex-1 flex flex-col gap-1 p-3 rounded-xl no-underline hover:bg-white/5 transition-colors duration-150"
                 >
@@ -169,7 +170,7 @@ function MegaDropdown({ columns, open }: { columns: DropdownColumn[]; open: bool
                     </div>
                     <p className="text-[13px] font-medium text-white/90">{col.title}</p>
                     <p className="text-[12px] text-white/40 leading-snug">{col.description}</p>
-                </a>
+                </Link>
             ))}
         </div>
     );
@@ -187,9 +188,9 @@ function DesktopNavItem({ item }: { item: NavItem }) {
 
     if (!item.columns) {
         return (
-            <a href={item.href} className={baseClass}>
+            <Link to={item.href ?? "#"} className={baseClass}>
                 {item.label}
-            </a>
+            </Link>
         );
     }
 
@@ -241,13 +242,13 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
                             ))}
                         </>
                     ) : (
-                        <a
-                            href={item.href ?? "#"}
+                            <Link
+                            to={item.href ?? "#"}
                             onClick={onClose}
                             className="block py-3/ pl-1 font-['Cormorant_Garamond',serif] text-[26px] font-normal text-blue-500 border-b border-white/6 last:border-b-0 no-underline transition-all duration-150 hover:text-blue-200/90 hover:pl-2.5"
                         >
                             {item.label}
-                        </a>
+                        </Link>
                     )}
                 </div>
             ))}
@@ -298,13 +299,13 @@ export default function Navbar() {
                     <div className="flex items-center justify-between h-17">
 
                         {/* Logo */}
-                        <a href="/" className="flex items-center gap-2.5 no-underline shrink-0">
+                        <Link to="/" className="flex items-center gap-2.5 no-underline shrink-0">
                             <img
                                 src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778103002/logo_vnnvmo.png"
                                 alt="Vibes Effect Media"
                                 className="h-7 w-auto"
                             />
-                        </a>
+                        </Link>
 
                         {/* Desktop Links */}
                         <div className="hidden md:flex items-center gap-0.5 text-blue-500">
@@ -314,12 +315,12 @@ export default function Navbar() {
                         </div>
 
                         {/* Desktop CTA */}
-                        <a
-                            href="/contact"
+                        <Link
+                            to="/contact"
                             className="hidden md:flex items-center gap-1.5 px-5 py-2.5 text-[13px] font-medium text-white bg-blue-700/75 border border-blue-400/40 rounded-lg no-underline transition-all duration-150 hover:bg-blue-600/88 hover:-translate-y-px active:translate-y-0"
                         >
                             Get in Touch <ArrowUpRight />
-                        </a>
+                        </Link>
 
                         {/* Hamburger */}
                         <button
