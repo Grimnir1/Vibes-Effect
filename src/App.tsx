@@ -1,17 +1,19 @@
-import { Route, Routes, useLocation } from "react-router-dom";
+import { 
+  // Route, 
+  Routes, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import PageLoader from "./components/PageLoader";
 import { useLoading } from "./context/LoadingContext";
 
-import Home from "./pages/Home";
-import AboutUs from "./pages/AboutUs";
-import Service from "./pages/Service";
-import Portfolio from "./pages/Portfolio";
-import PageWCU from "./pages/PageWCU";
-import Contact from "./pages/Contact";
-import Testimonials from "./pages/Testimonials";
+// import Home from "./pages/Home";
+// import AboutUs from "./pages/AboutUs";
+// import Service from "./pages/Service";
+// import Portfolio from "./pages/Portfolio";
+// import PageWCU from "./pages/PageWCU";
+// import Contact from "./pages/Contact";
+// import Testimonials from "./pages/Testimonials";
 
 function App() {
   const location = useLocation();
@@ -26,6 +28,9 @@ function App() {
     <>
       <PageLoader />
       <Navbar />
+      <div>
+        This is sparta
+      </div>
       <Routes>
         {/* <Route path="/" element={<Home />} />
         <Route path="/about" element={<AboutUs />} />
