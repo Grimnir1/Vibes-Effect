@@ -27,13 +27,13 @@ function App() {
       <PageLoader />
       <Navbar />
       <Routes>
-        <Route path="/" element={<Home />} />
+        {/* <Route path="/" element={<Home />} />
         <Route path="/about" element={<AboutUs />} />
         <Route path="/services" element={<Service />} />
         <Route path="/portfolio" element={<Portfolio />} />
         <Route path="/whychoseus" element={<PageWCU />} />
         <Route path="/contact" element={<Contact />} />
-        <Route path="/testimonials" element={<Testimonials />} />
+        <Route path="/testimonials" element={<Testimonials />} /> */}
       </Routes>
       <Footer />
     </>
