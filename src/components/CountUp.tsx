@@ -16,6 +16,7 @@ type CountUpProps = {
  * <CountUp value="100%" />
  * <CountUp value="126.9M" duration={3000} />
  */
+
 function CountUp({ value, duration = 2000 }: CountUpProps) {
     const [displayCount, setDisplayCount] = useState(0);
     const [hasAnimated, setHasAnimated] = useState(false);

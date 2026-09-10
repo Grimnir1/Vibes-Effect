@@ -71,7 +71,7 @@ export default function Hero() {
             </div>
 
             {/* Dots */}
-            <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-3 bg-black/50 px-5 py-2.5 rounded-full z-30">
+            {/* <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-3 bg-black/50 px-5 py-2.5 rounded-full z-30">
                 {slides.map((_, index) => (
                     <button
                         key={index}
@@ -81,7 +81,7 @@ export default function Hero() {
                         aria-label={`Go to slide ${index + 1}`}
                     />
                 ))}
-            </div>
+            </div> */}
         </section>
     );
 } 
