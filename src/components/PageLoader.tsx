@@ -62,14 +62,21 @@ const PageLoader = () => {
   if (!isLoading) return null;
 
   return (
-    <div className="page-loader">
+    <div className="page-loader" role="status" aria-live="polite" aria-label="Loading Vibes Effect Media">
+      <div className="loader-glow" aria-hidden="true" />
       <div className="loader-container">
-        <div className="spinner-loader">
-          <div className="dot"></div>
-          <div className="dot"></div>
-          <div className="dot"></div>
+        <div className="loader-mark">
+          <span className="loader-orbit loader-orbit-one" />
+          <span className="loader-orbit loader-orbit-two" />
+          <img src="/logo.png" alt="Vibes Effect Media" className="loader-logo" />
         </div>
-        <p className="loader-text text-blue-700">Vibes Effect Media</p>
+        <div className="loader-copy">
+          <p className="loader-kicker">Vibes Effect Media</p>
+          <p className="loader-text">Preparing your visual experience</p>
+        </div>
+        <div className="loader-progress" aria-hidden="true">
+          <span />
+        </div>
       </div>
     </div>
   );
