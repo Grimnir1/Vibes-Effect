@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink, useLocation } from "react-router-dom";
 import {
   ArrowUpRight,
   BookOpen,
@@ -81,7 +81,7 @@ function MenuPanel({ links, onNavigate }: { links: MenuLink[]; onNavigate?: () =
   );
 }
 
-function DesktopDropdown({ item }: { item: NavigationItem }) {
+function DesktopDropdown({ item, overHero }: { item: NavigationItem; overHero: boolean }) {
   const [open, setOpen] = useState(false);
   const wrapperRef = useRef<HTMLDivElement>(null);
 
@@ -105,7 +105,7 @@ function DesktopDropdown({ item }: { item: NavigationItem }) {
       <NavLink
         to={item.to ?? "/"}
         className={({ isActive }) =>
-          `relative px-3 py-2 text-[11px] font-extrabold uppercase tracking-[0.12em] transition-colors hover:text-blue-500 ${isActive ? "text-blue-500" : "text-[#071422]"}`
+          `relative px-3 py-2 text-[11px] font-extrabold uppercase tracking-[0.12em] transition-colors hover:text-blue-500 ${isActive ? "text-blue-500" : overHero ? "text-white hover:text-white/75" : "text-[#071422]"}`
         }
       >
         {item.label}
@@ -120,7 +120,7 @@ function DesktopDropdown({ item }: { item: NavigationItem }) {
         aria-expanded={open}
         aria-haspopup="menu"
         onClick={() => setOpen((value) => !value)}
-        className={`flex items-center gap-1 px-3 py-2 text-[11px] font-extrabold uppercase tracking-[0.12em] transition-colors ${open ? "text-blue-500" : "text-[#071422] hover:text-blue-500"}`}
+        className={`flex items-center gap-1 px-3 py-2 text-[11px] font-extrabold uppercase tracking-[0.12em] transition-colors ${open ? "text-blue-500" : overHero ? "text-white hover:text-white/75" : "text-[#071422] hover:text-blue-500"}`}
       >
         {item.label}
         <ChevronDown size={14} strokeWidth={1.5} className={`transition-transform ${open ? "rotate-180" : ""}`} />
@@ -178,6 +178,8 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const scrolled = useScrolled();
+  const location = useLocation();
+  const overHero = location.pathname === "/" && !scrolled;
 
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? "hidden" : "";
@@ -190,7 +192,7 @@ export default function Navbar() {
     <>
       <nav
         aria-label="Primary navigation"
-        className={`fixed inset-x-0 top-0 z-[100] border-b bg-white transition-all duration-300 ${scrolled ? "border-[#071422]/10 shadow-[0_8px_28px_rgba(0,0,0,0.09)]" : "border-transparent"}`}
+        className={`fixed inset-x-0 top-0 z-[100] border-b transition-all duration-300 ${overHero ? "border-transparent bg-transparent" : "border-[#071422]/10 bg-white shadow-[0_8px_28px_rgba(0,0,0,0.09)]"}`}
       >
         <div className="mx-auto flex h-[76px] max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
           <Link to="/" className="flex shrink-0 items-center no-underline" aria-label="Vibes Effect Media home">
@@ -198,7 +200,7 @@ export default function Navbar() {
           </Link>
 
           <div className="hidden items-center gap-1 md:flex">
-            {navigation.map((item) => <DesktopDropdown key={item.label} item={item} />)}
+            {navigation.map((item) => <DesktopDropdown key={item.label} item={item} overHero={overHero} />)}
           </div>
 
           <Link
@@ -213,7 +215,7 @@ export default function Navbar() {
             onClick={() => setMobileOpen((value) => !value)}
             aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
             aria-expanded={mobileOpen}
-            className="relative z-[101] inline-flex h-10 w-10 items-center justify-center border border-[#071422]/20 text-[#071422] transition-colors hover:border-blue-500 hover:text-blue-500 md:hidden"
+            className={`relative z-[101] inline-flex h-10 w-10 items-center justify-center border transition-colors md:hidden ${mobileOpen || !overHero ? "border-[#071422]/20 text-[#071422] hover:border-blue-500 hover:text-blue-500" : "border-white/55 text-white hover:border-white hover:bg-white/10"}`}
           >
             {mobileOpen ? <X size={19} strokeWidth={1.5} /> : <Menu size={20} strokeWidth={1.5} />}
           </button>

@@ -1,87 +1,42 @@
-"use client";
+import { ArrowUpRight, Phone } from "lucide-react";
+import { Link } from "react-router-dom";
 
-import { useState, useEffect } from "react";
-import Typewriter from "../assets/Typewriter";
-// import { Orbitron } from "next/font/google";
-
-// const orbitron = Orbitron({ 
-//   subsets: ["latin"], 
-//   weight: ["700", "900"],
-//   display: "swap",
-// });
-
-const slides = [
-    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780443211/COUPLES_PORTRAITS_48_i9h3zu.jpg",
-    "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780437298/BOVI-NO-STRINGS-ATTACHED-EVENT-_103_1_gzxcqu.jpg",
-    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790491/WISEST_WEDDING_CHURCH_PICTURES_54_qon5ic.jpg",
-    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778799433/DAY_1_PRADO_POWER_2026_RETREAT_12_gdxf4b.jpg",
-    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1779103443/WISEST1_smcww1.jpg"
-
-];
+const heroImage = "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780437298/BOVI-NO-STRINGS-ATTACHED-EVENT-_103_1_gzxcqu.jpg";
 
 export default function Hero() {
-    const [current, setCurrent] = useState(0);
+  return (
+    <section className="relative isolate flex min-h-screen items-end overflow-hidden bg-[#071422] text-white">
+      <img
+        src={heroImage}
+        alt="Vibes Effect Media documenting a live event"
+        className="absolute inset-0 h-full w-full object-cover object-center"
+      />
+      <div className="absolute inset-0 bg-[#071422]/18" />
+      <div className="absolute inset-0 bg-gradient-to-b from-[#071422]/15 via-transparent to-[#071422]/72" />
 
-    useEffect(() => {
-        const interval = setInterval(() => {
-            setCurrent((prev) => (prev + 1) % slides.length);
-        }, 4000);
-        return () => clearInterval(interval);
-    }, []);
+      <div className="relative z-10 mx-auto flex w-full max-w-6xl flex-col items-center px-5 pb-20 pt-36 text-center sm:px-8 sm:pb-24 lg:pb-28">
+        <p className="mb-5 text-[10px] font-bold uppercase tracking-[0.28em] text-white/90 sm:text-[11px]">
+          Vibes Effect Media · Abuja, Nigeria
+        </p>
+        <h1 className="max-w-5xl text-4xl font-black leading-[1.03] tracking-[-0.045em] text-white sm:text-5xl md:text-6xl lg:text-7xl">
+          Video Production &amp;<br className="hidden sm:block" /> Event Photography
+        </h1>
 
-    return (
-        <section className="relative w-full h-[calc(100vh-80px)] md:h-screen overflow-hidden bg-black">
-            {/* Slides */}
-            {slides.map((src, index) => (
-                <div
-                    key={index}
-                    className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${index === current ? "opacity-100 z-10" : "opacity-0 z-0"
-                        }`}
-                >
-                    {/* Using standard img since these are placeholder URLs. Use next/image in production */}
-                    <img
-                        src={src}
-                        alt={`Slide ${index + 1}`}
-                        className="w-full h-full object-cover object-center"
-                    />
-                </div>
-            ))}
-
-            {/* Dark overlay */}
-            <div className="absolute inset-0 bg-black/30 z-20"></div>
-
-            {/* Hero Text */}
-            <div className="absolute inset-0 flex flex-col items-center justify-center z-70 mt-80 pointer-events-none">
-
-                <h1
-                    className={`text-white text-center text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-black leading-tight px-4 tracking-wide`}
-                >
-                    <Typewriter text={"Vibes Effect Media"} />
-                </h1>
-
-                <p className="text-white text-center text-lg sm:text-xl md:text-2xl lg:text-3xl font-light leading-relaxed px-4">
-                    <Typewriter delay={2000} text={"We Don’t Just Capture Moments."} />
-                </p>
-
-
-                <p className="text-white text-center text-lg sm:text-xl md:text-2xl lg:text-3xl font-light leading-relaxed px-4">
-                    <Typewriter delay={4000} text={"We Preserve Stories That Matter."} />
-                </p>
-
-            </div>
-
-            {/* Dots */}
-            {/* <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-3 bg-black/50 px-5 py-2.5 rounded-full z-30">
-                {slides.map((_, index) => (
-                    <button
-                        key={index}
-                        onClick={() => setCurrent(index)}
-                        className="w-3 h-3 rounded-full transition-all duration-300 hover:scale-110"
-                        style={{ backgroundColor: index === current ? "#DF9931" : "#DF993166" }}
-                        aria-label={`Go to slide ${index + 1}`}
-                    />
-                ))}
-            </div> */}
-        </section>
-    );
-} 
+        <div className="mt-8 flex w-full max-w-xl flex-col justify-center gap-3 sm:flex-row sm:gap-5">
+          <Link
+            to="/contact"
+            className="inline-flex min-w-56 items-center justify-center gap-3 rounded-full bg-blue-500 px-7 py-4 text-[11px] font-extrabold uppercase tracking-[0.3em] text-white no-underline transition-all hover:-translate-y-0.5 hover:bg-[#078fc5]"
+          >
+            Get a quote <ArrowUpRight size={16} strokeWidth={2} />
+          </Link>
+          <a
+            href="tel:+2348141984085"
+            className="inline-flex min-w-56 items-center justify-center gap-3 rounded-full bg-blue-500 px-7 py-4 text-[11px] font-extrabold uppercase tracking-[0.3em] text-white no-underline transition-all hover:-translate-y-0.5 hover:bg-[#078fc5]"
+          >
+            Book a call <Phone size={15} strokeWidth={2} />
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+}
