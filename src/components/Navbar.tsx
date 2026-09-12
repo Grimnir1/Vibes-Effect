@@ -64,6 +64,46 @@ function useScrolled() {
   return scrolled;
 }
 
+function useNavbarVisibility() {
+  const [visible, setVisible] = useState(true);
+  const lastScrollY = useRef(0);
+  const animationFrame = useRef<number | null>(null);
+
+  useEffect(() => {
+    lastScrollY.current = window.scrollY;
+
+    const updateVisibility = () => {
+      const currentScrollY = window.scrollY;
+      const scrollDistance = currentScrollY - lastScrollY.current;
+
+      if (currentScrollY < 80) {
+        setVisible(true);
+      } else if (scrollDistance > 8) {
+        setVisible(false);
+      } else if (scrollDistance < -8) {
+        setVisible(true);
+      }
+
+      lastScrollY.current = currentScrollY;
+      animationFrame.current = null;
+    };
+
+    const handleScroll = () => {
+      if (animationFrame.current === null) {
+        animationFrame.current = window.requestAnimationFrame(updateVisibility);
+      }
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      if (animationFrame.current !== null) window.cancelAnimationFrame(animationFrame.current);
+    };
+  }, []);
+
+  return visible;
+}
+
 function MenuPanel({ links, onNavigate }: { links: MenuLink[]; onNavigate?: () => void }) {
   return (
     <div className="p-2">
@@ -178,6 +218,7 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const scrolled = useScrolled();
+  const navbarVisible = useNavbarVisibility();
   const location = useLocation();
   const overHero = location.pathname === "/" && !scrolled;
 
@@ -192,7 +233,7 @@ export default function Navbar() {
     <>
       <nav
         aria-label="Primary navigation"
-        className={`fixed inset-x-0 top-0 z-[100] border-b transition-all duration-300 ${overHero ? "border-transparent bg-transparent" : "border-[#071422]/10 bg-white shadow-[0_8px_28px_rgba(0,0,0,0.09)]"}`}
+        className={`fixed inset-x-0 top-0 z-[100] border-b transition-[transform,background-color,border-color,box-shadow] duration-300 ease-out ${mobileOpen || navbarVisible ? "translate-y-0" : "-translate-y-full"} ${overHero ? "border-transparent bg-transparent" : "border-[#071422]/10 bg-white shadow-[0_8px_28px_rgba(0,0,0,0.09)]"}`}
       >
         <div className="mx-auto flex h-[76px] max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
           <Link to="/" className="flex shrink-0 items-center no-underline" aria-label="Vibes Effect Media home">

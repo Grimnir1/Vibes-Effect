@@ -15,10 +15,10 @@ export default function Hero() {
       <div className="absolute inset-0 bg-gradient-to-b from-[#071422]/15 via-transparent to-[#071422]/72" />
 
       <div className="relative z-10 mx-auto flex w-full max-w-6xl flex-col items-center px-5 pb-20 pt-36 text-center sm:px-8 sm:pb-24 lg:pb-28">
-        <p className="mb-5 text-[10px] font-bold uppercase tracking-[0.28em] text-white/90 sm:text-[11px]">
+        <p className="mb-5 hidden md:block text-[10px] font-bold uppercase tracking-[0.28em] text-white/90 sm:text-[11px]">
           Vibes Effect Media · Abuja, Nigeria
         </p>
-        <h1 className="max-w-5xl text-4xl font-black leading-[1.03] tracking-[-0.045em] text-white sm:text-5xl md:text-6xl lg:text-7xl">
+        <h1 className="max-w-5xl text-xl font-black leading-[1.03] tracking-[-0.045em] text-white sm:text-5xl md:text-6xl lg:text-7xl">
           Video Production &amp;<br className="hidden sm:block" /> Event Photography
         </h1>
 
