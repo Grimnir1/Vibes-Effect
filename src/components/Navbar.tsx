@@ -1,341 +1,225 @@
-import { useState, useEffect, useRef, useCallback } from "react";
-import { Link } from "react-router-dom";
-import { LinkButton2 } from "../assets/Button";
-import { EditIcon } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import { Link, NavLink } from "react-router-dom";
+import {
+  ArrowUpRight,
+  BookOpen,
+  Building2,
+  Camera,
+  ChevronDown,
+  CircleHelp,
+  Menu,
+  MessageCircle,
+  Sparkles,
+  UserRound,
+  Video,
+  X,
+} from "lucide-react";
 
-// ── Types ──────────────────────────────────────────────────────────────────────
-type DropdownColumn = {
-    icon: React.ReactNode;
-    title: string;
-    description: string;
-    href?: string;
+type MenuLink = {
+  title: string;
+  description: string;
+  to: string;
+  icon: React.ComponentType<{ size?: number; strokeWidth?: number }>;
 };
 
-type NavItem = {
-    label: string;
-    href?: string;
-    columns?: DropdownColumn[];
+type NavigationItem = {
+  label: string;
+  to?: string;
+  links?: MenuLink[];
 };
 
-// ── Icons ──────────────────────────────────────────────────────────────────────
-const Icon = ({ d, ...props }: { d: string | string[];[k: string]: unknown }) => (
-    <svg
-        viewBox="0 0 24 24"
-        width={18}
-        height={18}
-        fill="none"
-        stroke="currentColor"
-        strokeWidth={1.7}
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        {...props}
-    >
-        {(Array.isArray(d) ? d : [d]).map((path, i) => (
-            <path key={i} d={path} />
-        ))}
-    </svg>
-);
-
-const HomeIcon = () => <Icon d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />;
-const StarIcon = () => <Icon d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />;
-const ArrowUpRight = () => (
-    <svg width={12} height={12} viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round">
-        <path d="M2 10L10 2M10 2H5M10 2v5" />
-    </svg>
-);
-const HamburgerIcon = () => (
-    <svg width={18} height={18} viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round">
-        <path d="M2 4.5h14M2 9h14M2 13.5h14" />
-    </svg>
-);
-const CloseIcon = () => (
-    <svg width={18} height={18} viewBox="0 0 18 18" fill="none" stroke="currentColor" className="text-blue-500" strokeWidth={1.7} strokeLinecap="round">
-        <path d="M3 3l12 12M15 3L3 15" />
-    </svg>
-);
-const ChevronDown = ({ open }: { open: boolean }) => (
-    <svg
-        width={12}
-        height={12}
-        viewBox="0 0 12 12"
-        fill="none"
-        className={`transition-transform duration-200 opacity-60 ${open ? "rotate-180 opacity-100!" : ""}`}
-    >
-        <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-);
-
-// ── Nav Data ───────────────────────────────────────────────────────────────────
-const NAV_ITEMS: NavItem[] = [
-    { label: "Services", href: "/services" },
-    { label: "Portfolio", href: "/portfolio" },
-    {
-        label: "About",
-        columns: [
-            { icon: <HomeIcon />, title: "About Us", description: "Our story and mission", href: "/about" },
-            { icon: <StarIcon />, title: "Why Choose Us", description: "Why our clients choose us", href: "/whychoseus" },
-            { icon: <EditIcon />, title: "Client Testimonials", description: "What our clients say about us", href: "/testimonials" },
-        ],
-    },
+const navigation: NavigationItem[] = [
+  {
+    label: "Services",
+    links: [
+      { title: "Video Production", description: "Cinematic stories in motion", to: "/video-production", icon: Video },
+      { title: "Photography", description: "Portraits, weddings & events", to: "/photography", icon: Camera },
+      { title: "Headshots", description: "Confident, considered portraits", to: "/headshots", icon: UserRound },
+    ],
+  },
+  {
+    label: "Information",
+    links: [
+      { title: "About", description: "The people behind the frame", to: "/about", icon: Sparkles },
+      { title: "Reviews", description: "A few words from our clients", to: "/reviews", icon: MessageCircle },
+      { title: "Clients", description: "Brands and people we partner with", to: "/clients", icon: Building2 },
+      { title: "FAQ", description: "Answers before we begin", to: "/faq", icon: CircleHelp },
+      { title: "Blog", description: "Notes, ideas and recent work", to: "/blog", icon: BookOpen },
+    ],
+  },
+  { label: "Why Choose Us", to: "/about" },
+//   { label: "Workshops", to: "/contact" },
 ];
 
-// ── Hooks ──────────────────────────────────────────────────────────────────────
-function useClickOutside(ref: React.RefObject<HTMLElement>, handler: () => void) {
-    useEffect(() => {
-        const listener = (e: MouseEvent) => {
-            if (ref.current && !ref.current.contains(e.target as Node)) handler();
-        };
-        document.addEventListener("mousedown", listener);
-        return () => document.removeEventListener("mousedown", listener);
-    }, [ref, handler]);
+function useScrolled() {
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => setScrolled(window.scrollY > 24);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  return scrolled;
 }
 
-function useScrolled(threshold = 20) {
-    const [scrolled, setScrolled] = useState(false);
-    useEffect(() => {
-        const onScroll = () => setScrolled(window.scrollY > threshold);
-        onScroll();
-        window.addEventListener("scroll", onScroll, { passive: true });
-        return () => window.removeEventListener("scroll", onScroll);
-    }, [threshold]);
-    return scrolled;
-}
-
-function useScrollDirection() {
-    const [isVisible, setIsVisible] = useState(true);
-    const lastScrollY = useRef(0);
-    const scrollTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
-
-    useEffect(() => {
-        const onScroll = () => {
-            const currentScrollY = window.scrollY;
-
-            // Show navbar when scrolling up
-            if (currentScrollY < lastScrollY.current) {
-                setIsVisible(true);
-            }
-            // Hide navbar when scrolling down (but keep it visible at the top)
-            else if (currentScrollY > lastScrollY.current && currentScrollY > 100) {
-                setIsVisible(false);
-            }
-
-            lastScrollY.current = currentScrollY;
-
-            // Reset timeout
-            if (scrollTimeout.current) clearTimeout(scrollTimeout.current);
-            scrollTimeout.current = setTimeout(() => {
-                setIsVisible(true);
-            }, 3000); // Show navbar after 3 seconds of inactivity
-        };
-
-        window.addEventListener("scroll", onScroll, { passive: true });
-        return () => {
-            window.removeEventListener("scroll", onScroll);
-            if (scrollTimeout.current) clearTimeout(scrollTimeout.current);
-        };
-    }, []);
-
-    return isVisible;
-}
-
-// ── Mega Dropdown ──────────────────────────────────────────────────────────────
-function MegaDropdown({ columns, open }: { columns: DropdownColumn[]; open: boolean }) {
-    return (
-        <div
-            role="menu"
-            aria-hidden={!open}
-            className={`
-        absolute top-[calc(100%+14px)] left-11/12
-        bg-blue-500 backdrop-blur-2xl
-        border border-[rgba(80,120,220,0.22)] rounded-2xl
-        p-2 flex gap-0.5 min-w-105 z-50
-        shadow-[0_24px_60px_rgba(0,0,10,0.55)]
-        transition-all duration-180 ease-out origin-top
-        translate-x-[-30%]
-        ${open
-                    ? "opacity-100 translate-y-0 pointer-events-auto"
-                    : "opacity-0 -translate-y-2 pointer-events-none"
-                }
-      `}
+function MenuPanel({ links, onNavigate }: { links: MenuLink[]; onNavigate?: () => void }) {
+  return (
+    <div className="p-2">
+      {links.map(({ title, to }) => (
+        <Link
+          key={title}
+          to={to}
+          onClick={onNavigate}
+          className="block px-2 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.05em] text-white no-underline transition-colors hover:bg-white/15 focus-visible:bg-white/15 focus-visible:outline-none"
         >
-            {columns.map((col) => (
-                <Link
-                    key={col.title}
-                    to={col.href ?? "#"}
-                    role="menuitem"
-                    className="group flex-1 flex flex-col gap-1 p-3 rounded-xl no-underline hover:bg-white/5 transition-colors duration-150"
-                >
-                    <div className="w-8 h-8 rounded-lg bg-blue-900/30 border border-blue-400/20 flex items-center justify-center mb-1 text-blue-300/80 group-hover:bg-blue-900/50 transition-colors">
-                        {col.icon}
-                    </div>
-                    <p className="text-[13px] font-medium text-white/90">{col.title}</p>
-                    <p className="text-[12px] text-white/40 leading-snug">{col.description}</p>
-                </Link>
-            ))}
-        </div>
-    );
+          {title}
+        </Link>
+      ))}
+    </div>
+  );
 }
 
-// ── Desktop Nav Item ───────────────────────────────────────────────────────────
-function DesktopNavItem({ item }: { item: NavItem }) {
-    const [open, setOpen] = useState(false);
-    const ref = useRef<HTMLDivElement>(null);
-    const close = useCallback(() => setOpen(false), []);
-    useClickOutside(ref as React.RefObject<HTMLElement>, close);
+function DesktopDropdown({ item }: { item: NavigationItem }) {
+  const [open, setOpen] = useState(false);
+  const wrapperRef = useRef<HTMLDivElement>(null);
 
-    const baseClass =
-        "flex items-center gap-1.5 px-3.5 py-2 text-[15px] font-bold tracking-wide rounded-lg transition-all duration-150 hover:text-blue-500  hover:bg-white whitespace-nowrap";
+  useEffect(() => {
+    const closeOnOutsideClick = (event: MouseEvent) => {
+      if (wrapperRef.current && !wrapperRef.current.contains(event.target as Node)) setOpen(false);
+    };
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("mousedown", closeOnOutsideClick);
+    document.addEventListener("keydown", closeOnEscape);
+    return () => {
+      document.removeEventListener("mousedown", closeOnOutsideClick);
+      document.removeEventListener("keydown", closeOnEscape);
+    };
+  }, []);
 
-    if (!item.columns) {
-        return (
-            <Link to={item.href ?? "#"} className={baseClass}>
-                {item.label}
-            </Link>
-        );
-    }
-
+  if (!item.links) {
     return (
-        <div ref={ref} className="relative">
-            <button
-                onClick={() => setOpen((v) => !v)}
-                aria-expanded={open}
-                aria-haspopup="true"
-                className={`${baseClass} border-none bg-transparent cursor-pointer font-[inherit] ${open ? "text-white bg-white/7" : ""}`}
-            >
-                {item.label}
-                <ChevronDown open={open} />
-            </button>
-            <MegaDropdown columns={item.columns} open={open} />
-        </div>
+      <NavLink
+        to={item.to ?? "/"}
+        className={({ isActive }) =>
+          `relative px-3 py-2 text-[11px] font-extrabold uppercase tracking-[0.12em] transition-colors hover:text-blue-500 ${isActive ? "text-blue-500" : "text-[#071422]"}`
+        }
+      >
+        {item.label}
+      </NavLink>
     );
+  }
+
+  return (
+    <div ref={wrapperRef} className="relative" onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}>
+      <button
+        type="button"
+        aria-expanded={open}
+        aria-haspopup="menu"
+        onClick={() => setOpen((value) => !value)}
+        className={`flex items-center gap-1 px-3 py-2 text-[11px] font-extrabold uppercase tracking-[0.12em] transition-colors ${open ? "text-blue-500" : "text-[#071422] hover:text-blue-500"}`}
+      >
+        {item.label}
+        <ChevronDown size={14} strokeWidth={1.5} className={`transition-transform ${open ? "rotate-180" : ""}`} />
+      </button>
+      <div
+        className={`absolute left-0 top-full z-50 mt-0 w-[172px] border border-blue-500 bg-blue-500 p-0 shadow-[0_14px_30px_rgba(0,0,0,0.2)] transition-all duration-150 ${open ? "visible translate-y-0 opacity-100" : "invisible -translate-y-1 opacity-0"}`}
+      >
+        <MenuPanel links={item.links} onNavigate={() => setOpen(false)} />
+      </div>
+    </div>
+  );
 }
 
-// ── Mobile Menu ────────────────────────────────────────────────────────────────
 function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
-    return (
-        <div
-            aria-hidden={!open}
-            className={`
-        fixed inset-0 z-99 flex flex-col
-        bg-white backdrop-blur-xl
-        px-8 mt-0 py-28 pb-12
-        transition-opacity duration-250
-        ${open ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"}
-      `}
-        >
-            {NAV_ITEMS.map((item) => (
-                <div key={item.label} className="mb-9">
-                    {item.columns ? (
-                        <>
-                            <p className="text-[10px] font-medium tracking-[0.18em] uppercase text-blue-500 mb-3 pl-1">
-                                {item.label}
-                            </p>
-                            {item.columns.map((col) => (
-                                <a
-                                    key={col.title}
-                                    href={col.href ?? "#"}
-                                    onClick={onClose}
-                                    className="block py-3 pl-1 font-['Cormorant_Garamond',serif] text-[26px] font-normal text-blue-500 border-b border-white/6 last:border-b-0 no-underline transition-all duration-150 hover:text-blue-200/90 hover:pl-2.5"
-                                >
-                                    {col.title}
-                                </a>
-                            ))}
-                        </>
-                    ) : (
-                            <Link
-                            to={item.href ?? "#"}
-                            onClick={onClose}
-                            className="block py-3/ pl-1 font-['Cormorant_Garamond',serif] text-[26px] font-normal text-blue-500 border-b border-white/6 last:border-b-0 no-underline transition-all duration-150 hover:text-blue-200/90 hover:pl-2.5"
-                        >
-                            {item.label}
-                        </Link>
-                    )}
-                </div>
-            ))}
-            <div className="mt-auto">
-                {/* <a
-          href="#"
-          onClick={onClose}
-          className="flex items-center justify-center gap-2 w-full py-4 text-[14px] font-medium text-white/95 bg-blue-700/70 border border-blue-400/35 rounded-xl no-underline transition-colors duration-150 hover:bg-blue-600/80"
-        >
-          Get in Touch <ArrowUpRight />
-        </a> */}
-
-                <LinkButton2 text="Get in Touch" href="/contact" />
-            </div>
+  return (
+    <div
+      aria-hidden={!open}
+      className={`fixed inset-0 z-[90] overflow-y-auto bg-white px-6 pb-8 pt-28 transition-all duration-300 md:hidden ${open ? "visible opacity-100" : "invisible opacity-0"}`}
+    >
+      <div className={`mx-auto max-w-md transition-transform duration-300 ${open ? "translate-y-0" : "translate-y-4"}`}>
+        <div className="border-t border-[#071422]/10">
+          {navigation.map((item) => (
+            <section key={item.label} className="border-b border-[#071422]/10 py-5">
+              {item.links ? (
+                <>
+                  <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#071422]/45">{item.label}</p>
+                  <div className="space-y-1">
+                    {item.links.map(({ title, to }) => (
+                      <Link key={title} to={to} onClick={onClose} className="block py-1 font-serif text-[25px] text-[#071422] no-underline transition-colors hover:text-blue-500">
+                        {title}
+                      </Link>
+                    ))}
+                  </div>
+                </>
+              ) : (
+                <Link to={item.to ?? "/"} onClick={onClose} className="font-serif text-[25px] text-[#071422] no-underline transition-colors hover:text-blue-500">
+                  {item.label}
+                </Link>
+              )}
+            </section>
+          ))}
         </div>
-    );
+        <Link
+          to="/contact"
+          onClick={onClose}
+          className="mt-8 flex items-center justify-between bg-blue-500 px-5 py-4 text-[11px] font-bold uppercase tracking-[0.16em] text-white no-underline transition-transform hover:-translate-y-0.5"
+        >
+          Book Now! <ArrowUpRight size={16} />
+        </Link>
+      </div>
+    </div>
+  );
 }
 
-// ── Navbar ─────────────────────────────────────────────────────────────────────
 export default function Navbar() {
-    const [mobileOpen, setMobileOpen] = useState(false);
-    const scrolled = useScrolled();
-    const isNavbarVisible = useScrollDirection();
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const scrolled = useScrolled();
 
-    // Lock body scroll when mobile menu is open
-    useEffect(() => {
-        document.body.style.overflow = mobileOpen ? "hidden" : "";
-        return () => { document.body.style.overflow = ""; };
-    }, [mobileOpen]);
+  useEffect(() => {
+    document.body.style.overflow = mobileOpen ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [mobileOpen]);
 
-    return (
-        < >
-            <nav
-                className={`
-          fixed top-0 left-0 right-0 mx-auto z-100
-          transition-all duration-350 
-          ${scrolled
-                            ? "bg-white/90  mt-3 text-blue-500 rounded-4xl w-[95%] sm:max-w-7xl backdrop-blur-3xl border-b border-blue-400/18"
-                        : "bg-transparent text-white"
-                    }
-        `}
-                style={{
-                    transform: isNavbarVisible ? "translateY(0)" : "translateY(-110%)",
-                    transition: "transform 0.35s ease-out"
-                }}
-            >
-                <div className="max-w-290 mx-auto px-4 sm:px-7">
-                    <div className="flex items-center justify-between h-17">
+  return (
+    <>
+      <nav
+        aria-label="Primary navigation"
+        className={`fixed inset-x-0 top-0 z-[100] border-b bg-white transition-all duration-300 ${scrolled ? "border-[#071422]/10 shadow-[0_8px_28px_rgba(0,0,0,0.09)]" : "border-transparent"}`}
+      >
+        <div className="mx-auto flex h-[76px] max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
+          <Link to="/" className="flex shrink-0 items-center no-underline" aria-label="Vibes Effect Media home">
+            <img src="/logo.png" alt="Vibes Effect Media" className="h-9 w-auto sm:h-10" />
+          </Link>
 
-                        {/* Logo */}
-                        <Link to="/" className="flex items-center gap-2.5 no-underline shrink-0">
-                            <img
-                                src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778103002/logo_vnnvmo.png"
-                                alt="Vibes Effect Media"
-                                className="h-7 w-auto"
-                            />
-                        </Link>
+          <div className="hidden items-center gap-1 md:flex">
+            {navigation.map((item) => <DesktopDropdown key={item.label} item={item} />)}
+          </div>
 
-                        {/* Desktop Links */}
-                        <div className="hidden md:flex items-center gap-0.5 text-blue-500">
-                            {NAV_ITEMS.map((item) => (
-                                <DesktopNavItem key={item.label} item={item} />
-                            ))}
-                        </div>
+          <Link
+            to="/contact"
+            className="hidden items-center gap-2 bg-blue-500 px-5 py-3 text-[10px] font-extrabold uppercase tracking-[0.13em] text-white no-underline transition-all hover:-translate-y-0.5 hover:bg-[#078fc5] lg:flex"
+          >
+            Book now! <ArrowUpRight size={15} strokeWidth={2} />
+          </Link>
 
-                        {/* Desktop CTA */}
-                        <Link
-                            to="/contact"
-                            className="hidden md:flex items-center gap-1.5 px-5 py-2.5 text-[13px] font-medium text-white bg-blue-700/75 border border-blue-400/40 rounded-lg no-underline transition-all duration-150 hover:bg-blue-600/88 hover:-translate-y-px active:translate-y-0"
-                        >
-                            Get in Touch <ArrowUpRight />
-                        </Link>
-
-                        {/* Hamburger */}
-                        <button
-                            className={`md:hidden flex items-center justify-center w-9.5 h-9.5 border border-white/12 bg-white/6 rounded-[9px] ${scrolled ? "text-blue-700/80" : "text-white/80"} transition-colors hover:bg-white/10`}
-                            onClick={() => setMobileOpen((v) => !v)}
-                            aria-label={mobileOpen ? "Close menu" : "Open menu"}
-                            aria-expanded={mobileOpen}
-                        >
-                            {mobileOpen ? <CloseIcon /> : <HamburgerIcon />}
-                        </button>
-                    </div>
-                </div>
-            </nav>
-
-            <MobileMenu open={mobileOpen} onClose={() => setMobileOpen(false)} />
-        </>
-    );
+          <button
+            type="button"
+            onClick={() => setMobileOpen((value) => !value)}
+            aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-expanded={mobileOpen}
+            className="relative z-[101] inline-flex h-10 w-10 items-center justify-center border border-[#071422]/20 text-[#071422] transition-colors hover:border-blue-500 hover:text-blue-500 md:hidden"
+          >
+            {mobileOpen ? <X size={19} strokeWidth={1.5} /> : <Menu size={20} strokeWidth={1.5} />}
+          </button>
+        </div>
+      </nav>
+      <MobileMenu open={mobileOpen} onClose={() => setMobileOpen(false)} />
+    </>
+  );
 }
