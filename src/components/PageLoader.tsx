@@ -71,7 +71,7 @@ const PageLoader = () => {
           <img src="/logo.png" alt="Vibes Effect Media" className="loader-logo" />
         </div>
         <div className="loader-copy">
-          <p className="loader-kicker">Vibes Effect Media</p>
+          {/* <p className="loader-kicker">Vibes Effect Media</p> */}
           <p className="loader-text">Preparing your visual experience</p>
         </div>
         <div className="loader-progress" aria-hidden="true">

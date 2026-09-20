@@ -256,9 +256,9 @@ export default function Navbar() {
             onClick={() => setMobileOpen((value) => !value)}
             aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
             aria-expanded={mobileOpen}
-            className={`relative z-[101] inline-flex h-10 w-10 items-center justify-center border transition-colors md:hidden ${mobileOpen || !overHero ? "border-[#071422]/20 text-[#071422] hover:border-blue-500 hover:text-blue-500" : "border-white/55 text-white hover:border-white hover:bg-white/10"}`}
+            className={`relative z-[101] inline-flex h-10 w-10 items-center justify-center rounded-xl border transition-colors md:hidden ${mobileOpen || !overHero ? "border-[#071422]/20 text-[#071422] hover:border-blue-500 hover:text-blue-500" : "border-white/55 text-white hover:border-white hover:bg-white/10"}`}
           >
-            {mobileOpen ? <X size={19} strokeWidth={1.5} /> : <Menu size={20} strokeWidth={1.5} />}
+            {mobileOpen ? <X size={19} strokeWidth={1.5}  /> : <Menu size={20} strokeWidth={1.5} />}
           </button>
         </div>
       </nav>
