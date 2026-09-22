@@ -2,7 +2,7 @@ import { useState } from "react";
 import type { FormEvent } from "react";
 import { ArrowUpRight, CalendarDays, Check, Clock3, Mail, MapPin, Phone } from "lucide-react";
 import SEO from "../components/SEO";
-
+import ImageGallery from "../components/ImageGallery";
 const contactDetails = [
   { icon: Mail, label: "Email us", value: "business.vibeseffectmedia@gmail.com", href: "mailto:business.vibeseffectmedia@gmail.com" },
   { icon: Phone, label: "Call us", value: "+234 814 198 4085", href: "tel:+2348141984085" },
@@ -102,6 +102,8 @@ export default function ContactPage() {
           </div>
         </section>
       </main>
+      <ImageGallery />
+
     </>
   );
 }

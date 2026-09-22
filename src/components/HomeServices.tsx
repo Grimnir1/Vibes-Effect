@@ -1,52 +1,73 @@
+import { ArrowRight } from 'lucide-react';
 import AppLink from './AppLink';
+
 
 export default function HomeServices() {
     return (
-      <section className="px-4 py-10 bg-gray-100  text-blue-700 ">
-        <main className="max-w-7xl mx-auto">
-            <div className="flex justify-between items-end mb-stack-lg">
-                <div>
-                    <span className="block header-subtitle">Our Expertise</span>
-                    <h2 className="text-header-lg">What We Do</h2>
-                </div>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
-                <div className="md:col-span-8 mt-10 group cursor-pointer overflow-hidden">
-                    <div className="aspect-video overflow-hidden">
-                        <img className="w-full h-full md:mb-10 object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Wedding" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790485/WISEST_WEDDING_RECEPTION_PICTURE_161_m4hon7.jpg" />
-                    </div>
-                    <h3 className="section-header">Weddings</h3>
-                    <p className="text-md md:text-xl max-w-xl">
-                        We document weddings, prewedding sessions, anniversaries, and love stories with authenticity, elegance, and emotion, preserving moments couples can relive forever.
-                    </p>
-                </div>
+        <section className=" bg-gray-100 text-blue-700">
+            <p className='text-center py-10 md text-5xl'>Our Services</p>
+            <main className='mx-auto grid grid-cols-1 md:grid-cols-2'>
+                <a href="video-production"
 
-                <div className="md:col-span-4 group cursor-pointer overflow-hidden">
-                    <div className="aspect-3/4 overflow-hidden mb-stack-md">
-                        <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Portraits" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780442590/BOVI-NO-STRINGS-ATTACHED-EVENT-_8_a0csvu.jpg" />
-                    </div>
-                    <h3 className="section-header">Portraits</h3>
-                    <p className="text-md md:text-xl">
-                        Timeless images that reflect confidence, personality, identity, and professionalism.
-                    </p>
-                </div>
+                    className='relative isolate flex min-h-[24rem] md:min-h-screen items-end overflow-hidden bg-[#071422] text-white'
+                >
+                    <img
+                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834091/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-10_dvzava.jpg"
+                        alt="Vibes Effect Media documenting a live event"
+                        className="absolute inset-0 h-full w-full object-cover object-center"
+                    />
+                    {/* <div className="absolute inset-0 bg-[#071422]/18" /> */}
+                    <div className="absolute inset-0 bg-[#071422]/25" />
 
-                <div className="md:col-span-12 group cursor-pointer overflow-hidden mt-gutter">
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
-                        <div className="order-2 md:order-1">
-                            <h3 className="section-header">Events</h3>
-                            <p className="text-md md:text-xl max-w-lg mb-6">
-                                We capture corporate events, birthdays, celebrations, conferences, launches, and special gatherings with clean, professional, and story-driven visuals.
-                            </p>
-                            <AppLink className="uppercase tracking-widest border-b border-deep-navy pb-1 hover:text-secondary hover:border-secondary text-accent-gold transition-all" href="/portfolio#events">Explore Event Gallery</AppLink>
-                        </div>
-                        <div className="order-1 md:order-2 aspect-21/9 overflow-hidden">
-                            <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Event" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790578/VIB_4613_aedwmt.jpg" />
-                        </div>
+                    <div className="relative z-10  p-5 md:p-20  mb-50/ h-full items-start flex flex-col justify-center ">
+                        <h1 className="text-2xl md:text-3xl leading-[1.03] tracking-[-0.045em] text-white ">
+                            Corporate Video Production
+                        </h1>
+                        <p>Professional video production services including corporate videos, promotional content, and more.</p>
+                        <a href="/video-production" className="flex gap-1 justify-center">Learn more <ArrowRight /></a>
                     </div>
-                </div>
-            </div>
-        </main>
-      </section>
+                </a>
+                <a href="/headshots"
+                    className='relative isolate flex min-h-[24rem] md:min-h-screen  items-end overflow-hidden bg-[#071422] text-white'
+                >
+                    <img
+                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778835969/VIB_1133_qu5lvw.jpg"
+                        alt="Vibes Effect Media documenting a live event"
+                        className="absolute inset-0  w-full object-cover object-top"
+                    />
+                    {/* <div className="absolute inset-0 bg-[#071422]/18" /> */}
+                    <div className="absolute inset-0 bg-[#071422]/25" />
+
+                    <div className="relative z-10 p-5 md:p-20 h-full items-start flex flex-col justify-center">
+                        <h1 className="text-2xl md:text-3xl leading-[1.03] tracking-[-0.045em] text-white ">
+                            Corporate Headshots
+                        </h1>
+                        <p>Professional headshot photography for your team, events and marketing materials</p>
+                        <a href="/video-production" className="flex gap-1 justify-center">Learn more <ArrowRight /></a>
+                    </div>
+                </a>
+                <a href="/photography"
+                    className='relative isolate md:col-span-2 flex min-h-[24rem] md:min-h-screen items-end overflow-hidden bg-[#071422] text-white'
+                >
+                    <img
+                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778799448/DAY_1_PRADO_POWER_2026_RETREAT_38_a5sr2m.jpg"
+                        alt="Vibes Effect Media documenting a live event"
+                        className="absolute inset-0 h-full w-full object-cover object-center"
+                    />
+                    {/* <div className="absolute inset-0 bg-[#071422]/18" /> */}
+                    <div className="absolute inset-0 bg-[#071422]/25" />
+
+                    <div className="relative  z-10  p-5 md:p-20 mb-50/ h-full items-start flex flex-col justify-center">
+                        <h1 className="text-2xl md:text-3xl leading-[1.03] tracking-[-0.045em] text-white ">
+                            Corporate Event Photography
+                        </h1>
+                        
+                        <p>Professional event coverage for your conferences, product launches, and other special events.</p>
+                        <a href="/video-production" className="flex gap-1 justify-center">Learn more <ArrowRight /></a>
+
+                    </div>
+                </a>
+            </main>
+        </section>
     );
 }
