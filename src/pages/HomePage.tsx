@@ -32,15 +32,15 @@ export default function HomePage() {
                 </div>
                 <div>
                     <div className="grid grid-cols-1 md:grid-cols-2">
-                        <img className="" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790076281/new_ieqsvr.jpg" alt="" />
+                        <img className="" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778834103/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-18_hj4crh.jpg" alt="" />
                         <p className="flex p-4 items-center justify-center text-center  md:text-2xl">Video, photography, interviews, and headshots handled together</p>
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-2">
-                        <img className="md:order-2" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790076281/new_ieqsvr.jpg" alt="" />
+                        <img className="md:order-2" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778834104/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-19_nv9oek.jpg" alt="" />
                         <p className="flex p-4 md:order-1 items-center justify-center text-center md:text-2xl">One reliable point of contact from planning through delivery</p>
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-2">
-                        <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790076281/new_ieqsvr.jpg" alt="" />
+                        <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778799453/DAY_1_PRADO_POWER_2026_RETREAT_6_ghfhvr.jpg" alt="" />
                         <p className="flex p-4 items-center justify-center text-center md:text-2xl">A consistent, professional look across every deliverable</p>
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-2">
@@ -70,17 +70,17 @@ export default function HomePage() {
                 <h1 className="text-header text-center text-blue-700">How We Work</h1>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 p-5">
                     <span>
-                        <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778834107/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-248_qngv5o.jpg" alt="" />
+                        <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790156502/NBC_75-41-compressed_trsvpi.jpg" alt="" />
                         <h1 className="text-header text-blue-700">PLAN</h1>
                         <p>We discuss your goals, event schedule, priority moments, and final deliverables so everyone knows exactly what needs to be captured.</p>
                     </span>
                     <span>
-                        <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778833898/VIB_6401_q3sglf.jpg" alt="" />
+                        <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790156497/NBC_75-18-compressed_hdfnkg.jpg" alt="" />
                         <h1 className="text-header text-blue-700">CAPTURE</h1>
                         <p>Our team arrives prepared, works professionally with your staff, and adapts quickly when schedules, locations, or coverage needs change.</p>
                     </span>
                     <span>
-                        <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778834378/VIB_4586_qvkg1h.jpg" alt="" />
+                        <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790156507/NBC_75-compressed_mfm2xe.jpg" alt="" />
                         <h1 className="text-header text-blue-700">DELIVER</h1>
                         <p>Your final photos and videos are carefully edited, clearly organized, and delivered on time through an easy-to-access online gallery.</p>
                     </span>
@@ -92,15 +92,15 @@ export default function HomePage() {
                     <p className="text-center text-sm">Trusted by associations, nonprofits, and companies to professionally capture events across the country.</p>
                     <p className="text-center text-sm">Vibes Effect Media is fully insured for corporate photography, video production, conferences, and private events.</p>
 
-                    <div className="grid grid-cols-6 gap-2 items-center justify-center">
+                    <div className="grid grid-cols-7 gap-2 items-center justify-center">
                         <img src="/NBC.png" alt="" />
                         <img src="/Afenoid.png" alt="" />
                         <img src="/kindle.png" alt="" />
                         <img src="/teafEST.png" alt="" />
                         <img src="/pradoPower.png" alt="" />
                         <img src="/Recap.png" alt="" />
+                        <img src="/hh.jpg" alt="" />
                     </div>
-                    
                 </div>
             </section>
 
