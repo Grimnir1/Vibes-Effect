@@ -2,7 +2,57 @@ import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import VideoGallery from "../components/VideoGallery";
 import CTA from "../components/CTA";
+import ProcessAccordion from "../components/ProcessAccordion";
 
+const productionSteps = [
+    {
+        title: "Pre-production",
+        description: "We define your goals, develop the concept, plan the interviews, refine the script, and organize the schedule so everyone arrives prepared and the shoot stays on track.",
+    },
+    {
+        title: "Production",
+        description: "Our experienced crew captures polished footage, interviews, and supporting visuals with professional equipment and careful attention to your brand, people, and message.",
+    },
+    {
+        title: "Post-production",
+        description: "We edit the footage, refine the sound and colour, add titles or branded graphics where needed, and deliver a finished video that is ready for your audience.",
+    },
+];
+
+const Faq = [
+    {
+        title: "HOW MUCH DOES CORPORATE VIDEO PRODUCTION COST?",
+        description: "Corporate video production costs vary based on the concept, filming days, crew size, locations, equipment, editing, and final deliverables. Vibes Effect Media provides a customized proposal that clearly outlines what is included, allowing you to understand the full investment before production begins.",
+    },
+    {
+        title: "What is corporate video production?",
+        description: "Corporate video production is the process of planning, filming, and editing professional video content for a business or organization. It can include brand films, testimonials, product videos, interviews, training content, promotional campaigns, and other videos designed to support specific communication or marketing goals.",
+    },
+    {
+        title: "What types of corporate video can you produce?",
+        description: "We produce brand films, customer testimonials, executive interviews, product launches, promotional videos, training content, company profiles, recruitment videos, and social media assets. Each video is developed around your audience, message, business objective, and the platforms where the finished content will be used.",
+    },
+    {
+        title: "How long does it take to produce a corporate video?",
+        description: "Most corporate videos take approximately four to eight weeks from initial planning through final delivery. The exact timeline depends on the project’s complexity, filming schedule, number of locations, editing requirements, and how quickly feedback and approvals are provided during pre-production and revisions.",
+    },
+    {
+        title: "What does the corporate video production process involve?",
+        description: "The process includes pre-production, production, and post-production. We begin by defining your goals, audience, message, schedule, and creative direction; capture the footage with a professional crew; then handle editing, sound, color, motion graphics, revisions, and final delivery.",
+    },
+    {
+        title: "How much does a brand video cost?",
+        description: "The cost of a brand video depends on its creative scope, length, filming locations, crew requirements, interview needs, and post-production complexity. After learning about your goals and intended use, we provide a clear quote covering the recommended production plan and final deliverables.",
+    },
+    {
+        title: "Do you write scripts and handle pre-production?",
+        description: "Yes, we can manage scripting and the entire pre-production process. Depending on your project, this may include concept development, interview questions, story structure, location planning, scheduling, shot lists, production logistics, and preparing participants so the filming day runs efficiently.",
+    },
+    {
+        title: " How long should a corporate video be?",
+        description: "Most corporate videos should be between one and three minutes, although the ideal length depends on the message, audience, and platform. We can also create shorter social media edits, advertisements, and promotional clips from the main production to give you more usable content.",
+    },
+];
 
 export default function VideoProductionPage() {
     return (
@@ -59,6 +109,15 @@ export default function VideoProductionPage() {
                 </span>
             </section>
 
+            <section className="mx-auto max-w-5xl px-5 py-20">
+                <h1 className="text-header-lg mb-10">How We Make Your Video</h1>
+                <ProcessAccordion steps={productionSteps} />
+            </section>
+            <section className="mx-auto max-w-5xl px-5 py-20">
+                <h1 className="text-header-lg text-center mb-10">Frequently Asked Questions</h1>
+                <ProcessAccordion steps={Faq} />
+
+            </section>
             <CTA />
         </>
     );

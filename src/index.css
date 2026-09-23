@@ -23,7 +23,7 @@
    
     .text-header-lg {
         font-family: var(--font-family-mono);
-        @apply text-4xl md:text-6xl  py-3;
+        @apply text-4xl md:text-6xl  py-3 text-blue-700 leading-[1.03] tracking-[-0.045em];
     }
     .header-subtitle {
         font-family: var(--font-mono);

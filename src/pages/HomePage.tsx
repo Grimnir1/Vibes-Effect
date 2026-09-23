@@ -71,18 +71,18 @@ export default function HomePage() {
                 <h1 className="text-header-lg text-center text-blue-700">How We Work</h1>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 p-5">
                     <span>
-                        <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790156502/NBC_75-41-compressed_trsvpi.jpg" alt="" />
-                        <h1 className="text-header-lg text-blue-700">PLAN</h1>
+                        <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790199220/NBC_75-37_jjw6jj.jpg" alt="" />
+                        <h1 className="text-header text-blue-700">PLAN</h1>
                         <p>We discuss your goals, event schedule, priority moments, and final deliverables so everyone knows exactly what needs to be captured.</p>
                     </span>
                     <span>
                         <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790156497/NBC_75-18-compressed_hdfnkg.jpg" alt="" />
-                        <h1 className="text-header-lg text-blue-700">CAPTURE</h1>
+                        <h1 className="text-header text-blue-700">CAPTURE</h1>
                         <p>Our team arrives prepared, works professionally with your staff, and adapts quickly when schedules, locations, or coverage needs change.</p>
                     </span>
                     <span>
                         <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790156507/NBC_75-compressed_mfm2xe.jpg" alt="" />
-                        <h1 className="text-header-lg text-blue-700">DELIVER</h1>
+                        <h1 className="text-header text-blue-700">DELIVER</h1>
                         <p>Your final photos and videos are carefully edited, clearly organized, and delivered on time through an easy-to-access online gallery.</p>
                     </span>
                 </div>
