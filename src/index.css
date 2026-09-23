@@ -17,12 +17,12 @@
     @apply  py-2 text-3xl md:py-4;
   }
    .text-header {
-    /* font-family: var(--font-family-hola); */
+    font-family: var(--font-family-mono);
     @apply  text-2xl font-medium md:text-4xl py-3 leading-[1.03] tracking-[-0.045em];
   }
    
     .text-header-lg {
-        font-family: var(--font-family-hola);
+        font-family: var(--font-family-mono);
         @apply text-4xl md:text-6xl  py-3;
     }
     .header-subtitle {

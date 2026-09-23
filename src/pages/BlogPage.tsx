@@ -1,9 +1,12 @@
+import { Construction } from "lucide-react";
 
 export default function BlogPage() {
   return (
-    <div>
-      <h1>Blog Page</h1>
-      <p>This is the blog page of our application.</p>
-    </div>
+    <section>
+      <div className="mx-auto mt-14 md:mt-36 text-center max-w-6xl p-5">
+        <h1 className="text-header-lg max-w-5xl mx-auto mb-10">Our Blog</h1>
+        <span className="flex items-center justify-center text-center gap-2">Under Construction <Construction size={20} /></span>
+      </div>
+    </section>
   );
 }

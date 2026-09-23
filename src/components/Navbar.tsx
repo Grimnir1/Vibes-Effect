@@ -42,12 +42,12 @@ const navigation: NavigationItem[] = [
     links: [
       { title: "About", description: "The people behind the frame", to: "/about", icon: Sparkles },
       { title: "Reviews", description: "A few words from our clients", to: "/reviews", icon: MessageCircle },
-      { title: "Clients", description: "Brands and people we partner with", to: "/clients", icon: Building2 },
+      // { title: "Clients", description: "Brands and people we partner with", to: "/clients", icon: Building2 },
       { title: "FAQ", description: "Answers before we begin", to: "/faq", icon: CircleHelp },
       { title: "Blog", description: "Notes, ideas and recent work", to: "/blog", icon: BookOpen },
     ],
   },
-  { label: "Why Choose Us", to: "/about" },
+  { label: "Why Choose Us", to: "/why-chose-us" },
 //   { label: "Workshops", to: "/contact" },
 ];
 

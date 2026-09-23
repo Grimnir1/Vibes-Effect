@@ -16,7 +16,7 @@ export default function AboutPage() {
           <figure>
             <div className="aspect-[1.01/1]/ overflow-hidden bg-[#dce5e7]">
               <img
-                src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790072302/K.jpg-compressed_vlz8sm.jpg"
+                src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790072302/k2-compressed_ido4rg.jpg"
                 alt="Portrait of the Vibes Effect creative director"
                 className="h-full w-full object-cover object-center grayscale-12"
               />

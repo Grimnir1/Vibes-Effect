@@ -93,7 +93,7 @@ export default function HomePage() {
                     <p className="text-center text-sm">Trusted by associations, nonprofits, and companies to professionally capture events across the country.</p>
                     <p className="text-center text-sm">Vibes Effect Media is fully insured for corporate photography, video production, conferences, and private events.</p>
 
-                    <div className="grid grid-cols-7 gap-2 items-center justify-center">
+                    <div className="grid grid-cols-4 max-w-7xl mx-auto gap-2 items-center justify-center">
                         <img src="/NBC.png" alt="" />
                         <img src="/Afenoid.png" alt="" />
                         <img src="/kindle.png" alt="" />

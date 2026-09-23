@@ -19,8 +19,8 @@ export default function HomeServices() {
                     {/* <div className="absolute inset-0 bg-[#071422]/18" /> */}
                     <div className="absolute inset-0 bg-[#071422]/25" />
 
-                    <div className="relative z-10  p-5 md:p-20  mb-50/ h-full items-start flex flex-col justify-center ">
-                        <h1 className="text-header-lg text-white ">
+                    <div className="relative z-10 mt-10  p-5 md:p-20  mb-50/ h-full items-start flex flex-col justify-end md:justify-center">
+                        <h1 className="text-header text-white ">
                             Corporate Video Production
                         </h1>
                         <p>Professional video production services including corporate videos, promotional content, and more.</p>
@@ -38,7 +38,7 @@ export default function HomeServices() {
                     {/* <div className="absolute inset-0 bg-[#071422]/18" /> */}
                     <div className="absolute inset-0 bg-[#071422]/25" />
 
-                    <div className="relative  z-10  p-5 md:p-20 mb-50/ h-full items-start flex flex-col justify-center">
+                    <div className="relative  z-10  p-5 md:p-20 mb-50/ h-full items-start flex flex-col justify-end md:justify-center">
                         <h1 className="text-2xl md:text-3xl leading-[1.03] tracking-[-0.045em] text-white ">
                             Corporate Event Photography
                         </h1>
@@ -59,7 +59,7 @@ export default function HomeServices() {
                     {/* <div className="absolute inset-0 bg-[#071422]/18" /> */}
                     <div className="absolute inset-0 bg-[#071422]/25" />
 
-                    <div className="relative  z-10  p-5 md:p-20 mb-50/ h-full items-start flex flex-col justify-center">
+                    <div className="relative  z-10  p-5 md:p-20 mb-50/ h-full items-start flex flex-col justify-end md:justify-center">
                         <h1 className="text-2xl md:text-3xl leading-[1.03] tracking-[-0.045em] text-white ">
                             Event And Conference Videography
                         </h1>
@@ -80,7 +80,7 @@ export default function HomeServices() {
                     {/* <div className="absolute inset-0 bg-[#071422]/18" /> */}
                     <div className="absolute inset-0 bg-[#071422]/25" />
 
-                    <div className="relative z-10 p-5 md:p-20 h-full items-start flex flex-col justify-center">
+                    <div className="relative z-10 p-5 md:p-20 h-full items-start flex flex-col justify-end md:justify-center">
                         <h1 className="text-2xl md:text-3xl leading-[1.03] tracking-[-0.045em] text-white ">
                             Corporate Headshots And Event Headshot Booths
                         </h1>

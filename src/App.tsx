@@ -18,6 +18,8 @@ import HeadshotsPage from "./pages/HeadshotsPage";
 import PhotographyPage from "./pages/PhotographyPage";
 import ReviewsPage from "./pages/ReviewsPage";
 import VideoProductionPage from "./pages/VideoProductionPage";
+import WCUpagePage from "./pages/WCUpage";
+
 
 
 function App() {
@@ -44,6 +46,7 @@ function App() {
         <Route path="/photography" element={<PhotographyPage />} />
         <Route path="/reviews" element={<ReviewsPage />} />
         <Route path="/video-production" element={<VideoProductionPage />} />
+        <Route path="/why-chose-us" element={<WCUpagePage />} />
     
 
       </Routes>

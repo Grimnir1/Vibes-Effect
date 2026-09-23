@@ -73,9 +73,9 @@ export default function Footer() {
           <div>
             <h3 className="text-[13px] font-bold tracking-widest uppercase text-accent-gold2 mb-4">Services</h3>
             <ul className="space-y-3">
-              <li><AppLink href="/portfolio#portraits" className="text-[14px] text-white hover:text-white transition-colors duration-150">Portrait Photography</AppLink></li>
-              <li><AppLink href="/portfolio#weddings" className="text-[14px] text-white hover:text-white transition-colors duration-150">Wedding Photography</AppLink></li>
-              <li><AppLink href="/portfolio#events" className="text-[14px] text-white hover:text-white transition-colors duration-150">Event Photography</AppLink></li>
+              <li><AppLink href="/portfolio#portraits" className="text-[14px] text-white hover:text-white transition-colors duration-150">Photography</AppLink></li>
+              <li><AppLink href="/portfolio#weddings" className="text-[14px] text-white hover:text-white transition-colors duration-150">Videography</AppLink></li>
+              <li><AppLink href="/portfolio#events" className="text-[14px] text-white hover:text-white transition-colors duration-150">Headshots</AppLink></li>
             </ul>
           </div>
 
