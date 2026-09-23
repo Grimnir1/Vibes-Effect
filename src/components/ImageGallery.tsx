@@ -15,6 +15,30 @@ const galleryImages = [
     src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834102/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-172_rpj6le.jpg",
     alt: "Crowd at a tea festival",
   },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834091/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-10_dvzava.jpg",
+    alt: "Guests gathered at a tea festival",
+  },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778880922/BOVI-NO-STRINGS-ATTACHED-EVENT-_57_xxu9fp.jpg",
+    alt: "Guest speaking at an event",
+  },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834102/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-172_rpj6le.jpg",
+    alt: "Crowd at a tea festival",
+  },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834091/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-10_dvzava.jpg",
+    alt: "Guests gathered at a tea festival",
+  },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778880922/BOVI-NO-STRINGS-ATTACHED-EVENT-_57_xxu9fp.jpg",
+    alt: "Guest speaking at an event",
+  },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834102/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-172_rpj6le.jpg",
+    alt: "Crowd at a tea festival",
+  },
 
 ];
 
@@ -29,6 +53,27 @@ export default function ImageGallery() {
     }, 3000);
 
     return () => window.clearInterval(autoScroll);
+  }, [activeIndex]);
+
+  useEffect(() => {
+    const thumbnailStrip = thumbnailStripRef.current;
+    const activeThumbnail = thumbnailStrip?.querySelector<HTMLButtonElement>(
+      `[data-image-index="${activeIndex}"]`,
+    );
+
+    if (!thumbnailStrip || !activeThumbnail) {
+      return;
+    }
+
+    const centeredScrollPosition =
+      activeThumbnail.offsetLeft -
+      (thumbnailStrip.clientWidth - activeThumbnail.offsetWidth) / 2;
+    const maxScrollPosition = thumbnailStrip.scrollWidth - thumbnailStrip.clientWidth;
+
+    thumbnailStrip.scrollTo({
+      left: Math.max(0, Math.min(centeredScrollPosition, maxScrollPosition)),
+      behavior: "smooth",
+    });
   }, [activeIndex]);
 
   const showPrevious = () => {
@@ -71,7 +116,7 @@ export default function ImageGallery() {
 
       <div
         ref={thumbnailStripRef}
-        className="mt-5 flex snap-x overflow-x-auto overscroll-x-contain pb-2 scroll-smooth [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="mt-5 flex justify-center snap-x overflow-x-auto overscroll-x-contain pb-2 scroll-smooth [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
         {galleryImages.map((image, index) => {
           const isActive = index === activeIndex;

@@ -12,7 +12,7 @@ export default function HomeServices() {
                     className='relative isolate flex min-h-[24rem] md:min-h-screen items-end overflow-hidden bg-[#071422] text-white'
                 >
                     <img
-                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834091/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-10_dvzava.jpg"
+                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790072494/71Nn-iCZR7L._AC_SL1500__1-compressed_wnzm5z.jpg"
                         alt="Vibes Effect Media documenting a live event"
                         className="absolute inset-0 h-full w-full object-cover object-center"
                     />
@@ -20,11 +20,53 @@ export default function HomeServices() {
                     <div className="absolute inset-0 bg-[#071422]/25" />
 
                     <div className="relative z-10  p-5 md:p-20  mb-50/ h-full items-start flex flex-col justify-center ">
-                        <h1 className="text-2xl md:text-3xl leading-[1.03] tracking-[-0.045em] text-white ">
+                        <h1 className="text-header text-white ">
                             Corporate Video Production
                         </h1>
                         <p>Professional video production services including corporate videos, promotional content, and more.</p>
                         <a href="/video-production" className="flex gap-1 justify-center">Learn more <ArrowRight /></a>
+                    </div>
+                </a>
+                <a href="/photography"
+                    className='relative isolate  flex min-h-[24rem] md:min-h-screen items-end overflow-hidden bg-[#071422] text-white'
+                >
+                    <img
+                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778833889/VIB_6279_tn1tgo.jpg"
+                        alt="Vibes Effect Media documenting a live event"
+                        className="absolute inset-0 h-full w-full object-cover object-center"
+                    />
+                    {/* <div className="absolute inset-0 bg-[#071422]/18" /> */}
+                    <div className="absolute inset-0 bg-[#071422]/25" />
+
+                    <div className="relative  z-10  p-5 md:p-20 mb-50/ h-full items-start flex flex-col justify-center">
+                        <h1 className="text-2xl md:text-3xl leading-[1.03] tracking-[-0.045em] text-white ">
+                            Corporate Event Photography
+                        </h1>
+                        
+                        <p>Corporate event photography for your next conference, summit, symposium, private event or retreat.</p>
+                        <a href="/video-production" className="flex gap-1 justify-center">Learn more <ArrowRight /></a>
+
+                    </div>
+                </a>
+                <a href="/photography"
+                    className='relative isolate  flex min-h-[24rem] md:min-h-screen items-end overflow-hidden bg-[#071422] text-white'
+                >
+                    <img
+                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778834102/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-172_rpj6le.jpg"
+                        alt="Vibes Effect Media documenting a live event"
+                        className="absolute inset-0 h-full w-full object-cover object-center"
+                    />
+                    {/* <div className="absolute inset-0 bg-[#071422]/18" /> */}
+                    <div className="absolute inset-0 bg-[#071422]/25" />
+
+                    <div className="relative  z-10  p-5 md:p-20 mb-50/ h-full items-start flex flex-col justify-center">
+                        <h1 className="text-2xl md:text-3xl leading-[1.03] tracking-[-0.045em] text-white ">
+                            Event And Conference Videography
+                        </h1>
+                        
+                        <p>Sizzle reels and comprehensive video coverage for your next conference or corporate event.</p>
+                        <a href="/video-production" className="flex gap-1 justify-center">Learn more <ArrowRight /></a>
+
                     </div>
                 </a>
                 <a href="/headshots"
@@ -40,31 +82,10 @@ export default function HomeServices() {
 
                     <div className="relative z-10 p-5 md:p-20 h-full items-start flex flex-col justify-center">
                         <h1 className="text-2xl md:text-3xl leading-[1.03] tracking-[-0.045em] text-white ">
-                            Corporate Headshots
+                            Corporate Headshots And Event Headshot Booths
                         </h1>
                         <p>Professional headshot photography for your team, events and marketing materials</p>
                         <a href="/video-production" className="flex gap-1 justify-center">Learn more <ArrowRight /></a>
-                    </div>
-                </a>
-                <a href="/photography"
-                    className='relative isolate md:col-span-2 flex min-h-[24rem] md:min-h-screen items-end overflow-hidden bg-[#071422] text-white'
-                >
-                    <img
-                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778799448/DAY_1_PRADO_POWER_2026_RETREAT_38_a5sr2m.jpg"
-                        alt="Vibes Effect Media documenting a live event"
-                        className="absolute inset-0 h-full w-full object-cover object-center"
-                    />
-                    {/* <div className="absolute inset-0 bg-[#071422]/18" /> */}
-                    <div className="absolute inset-0 bg-[#071422]/25" />
-
-                    <div className="relative  z-10  p-5 md:p-20 mb-50/ h-full items-start flex flex-col justify-center">
-                        <h1 className="text-2xl md:text-3xl leading-[1.03] tracking-[-0.045em] text-white ">
-                            Corporate Event Photography
-                        </h1>
-                        
-                        <p>Professional event coverage for your conferences, product launches, and other special events.</p>
-                        <a href="/video-production" className="flex gap-1 justify-center">Learn more <ArrowRight /></a>
-
                     </div>
                 </a>
             </main>
