@@ -20,7 +20,7 @@ export default function HomeServices() {
                     <div className="absolute inset-0 bg-[#071422]/25" />
 
                     <div className="relative z-10  p-5 md:p-20  mb-50/ h-full items-start flex flex-col justify-center ">
-                        <h1 className="text-header text-white ">
+                        <h1 className="text-header-lg text-white ">
                             Corporate Video Production
                         </h1>
                         <p>Professional video production services including corporate videos, promotional content, and more.</p>
