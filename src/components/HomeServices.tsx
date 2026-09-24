@@ -12,7 +12,7 @@ export default function HomeServices() {
                     className='relative isolate flex min-h-[24rem] md:min-h-screen items-end overflow-hidden bg-[#071422] text-white'
                 >
                     <img
-                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790072494/71Nn-iCZR7L._AC_SL1500__1-compressed_wnzm5z.jpg"
+                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261589/71Nn-iCZR7L._AC_SL1500__1-compressed_wnzm5z-compressed_plhmpj.webp"
                         alt="Vibes Effect Media documenting a live event"
                         className="absolute inset-0 h-full w-full object-cover object-center"
                     />
@@ -73,7 +73,7 @@ export default function HomeServices() {
                     className='relative isolate flex min-h-[24rem] md:min-h-screen  items-end overflow-hidden bg-[#071422] text-white'
                 >
                     <img
-                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778835969/VIB_1133_qu5lvw.jpg"
+                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790262405/NNPC_IT_LEADERSHIP_RETREAT_2026_HEADSHOT_15_-compressed_of2cwt.webp"
                         alt="Vibes Effect Media documenting a live event"
                         className="absolute inset-0  w-full object-cover object-top"
                     />

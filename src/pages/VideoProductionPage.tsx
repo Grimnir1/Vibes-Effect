@@ -73,22 +73,22 @@ export default function VideoProductionPage() {
 
             <section>
                 <h1 className="text-header-lg text-center text-blue-700  m-10">The Videos We Produce</h1>
-                <div className="grid p-1 md:p-4 grid-cols-2">
+                <div className="grid p-1 md:p-4 gap-3 grid-cols-2">
                     <div className="text-center">
                         <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1780441884/BOVI-NO-STRINGS-ATTACHED-EVENT-_103_1_hyyukx.jpg" alt="Event and conference recap video" />
-                        <h2 className="text-xs md:text-lg font-bold mb-2">Event & Conference Recap Videos</h2>
+                        <h2 className="text-xs md:text-lg  mb-2">Event & Conference Recap Videos</h2>
                     </div>
                     <div className="text-center">
                         <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778834102/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-172_rpj6le.jpg" alt="Testimonial and explainer video" />
-                        <h2 className="text-xs md:text-lg font-bold mb-2">Testimonial & Explainer Videos</h2>
+                        <h2 className="text-xs md:text-lg  mb-2">Testimonial & Explainer Videos</h2>
                     </div>
                     <div className="text-center">
-                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790156497/NBC_75-18-compressed_hdfnkg.jpg" alt="Interview and announcement video" />
-                        <h2 className="text-xs md:text-lg font-bold mb-2">Interviews & Announcement Videos</h2>
+                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790240519/VIB_6256_tg7ho8-compressed_pjstv5.webp" alt="Interview and announcement video" />
+                        <h2 className="text-xs md:text-lg  mb-2">Interviews & Announcement Videos</h2>
                     </div>
                     <div className="text-center">
                         <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790199224/NBC_75-4_3_aw7vja.jpg" alt="Brand and milestone video" />
-                        <h2 className="text-xs md:text-lg font-bold mb-2">Brand & Milestone Videos</h2>
+                        <h2 className="text-xs md:text-lg  mb-2">Brand & Milestone Videos</h2>
                     </div>
                 </div>
             </section>
@@ -101,7 +101,7 @@ export default function VideoProductionPage() {
             <section className="mx-auto max-w-7xl">
                 <h1 className="text-header-lg text-center mb-10">Video That Does a Job</h1>
                 <span className="flex flex-col gap-4 max-w-3xl mx-auto">
-                    <h6 className="text-lg font-bold">Professional video should look great—but it should also produce a clear business result.</h6>
+                    <h6 className="text-lg ">Professional video should look great—but it should also produce a clear business result.</h6>
                     <p >Builds trust faster by letting people see and hear your story.</p>
                     <p>Creates reusable content for your website, social media, email, and sales campaigns</p>
                     <p>Explains your product, service, or mission clearly and effectively</p>

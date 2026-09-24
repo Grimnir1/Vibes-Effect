@@ -1,7 +1,7 @@
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import Hero from "../components/Hero";
-// import ImageGallery from "../components/ImageGallery";
+import ImageGallery2 from "../components/ImageGallery2";
 import ProcessAccordion from "../components/ProcessAccordion";
 import CTA from "../components/CTA";
 
@@ -23,7 +23,7 @@ const productionSteps = [
 const Faq = [
     {
         title: "How much do event headshots cost?",
-        description: "Event headshot pricing depends on the event length, expected attendance, number of headshot stations, staffing, branding, travel, and delivery method. Trulove Studios provides a customized proposal that clearly outlines the complete setup, coverage time, attendee experience, and final image delivery before booking.",
+        description: "Event headshot pricing depends on the event length, expected attendance, number of headshot stations, staffing, branding, travel, and delivery method. Vibes Effect Media provides a customized proposal that clearly outlines the complete setup, coverage time, attendee experience, and final image delivery before booking.",
     },
     {
         title: "What is an event headshot booth?",
@@ -47,7 +47,7 @@ const Faq = [
     },
     {
         title: "Do you travel for conference headshots?",
-        description: "Yes, Trulove Studios provides conference headshots in Houston and at events nationwide. Our team travels with the necessary photography, lighting, and delivery equipment to create a consistent professional experience, with transportation, lodging, and other travel expenses clearly included in your proposal.",
+        description: "Yes, Vibes Effect Media provides conference headshots in Houston and at events nationwide. Our team travels with the necessary photography, lighting, and delivery equipment to create a consistent professional experience, with transportation, lodging, and other travel expenses clearly included in your proposal.",
     },
     {
         title: "How do attendees receive and download their photos?",
@@ -90,7 +90,7 @@ export default function HeadshotsPage() {
                 <h1 className="text-header-lg text-center text-blue-700  m-10">A Fit for any event</h1>
                 <div className="grid p-1 gap-1 md:p-4 grid-cols-2 md:grid-cols-4">
                     <div className="text-center">
-                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790156497/NBC_75-18-compressed_hdfnkg.jpg" alt="Event and conference recap video" />
+                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261647/new_ieqsvr-compressed_bh4tmw.webp" alt="Event and conference recap video" />
                         <h2 className="text-xs md:text-lg  mb-2">Conferences and Conventions</h2>
                     </div>
                     <div className="text-center">
@@ -98,7 +98,7 @@ export default function HeadshotsPage() {
                         <h2 className="text-xs md:text-lg  mb-2">Association Annual Meetings</h2>
                     </div>
                     <div className="text-center">
-                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778834093/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-11_qo19v5.jpg" alt="Interview and announcement video" />
+                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239449/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-48_vtzdmj-compressed_anorre.webp" alt="Interview and announcement video" />
                         <h2 className="text-xs md:text-lg  mb-2">Trade Shows</h2>
                     </div>
                     <div className="text-center">
@@ -110,10 +110,10 @@ export default function HeadshotsPage() {
             </section>
 
 
-            {/* <section className="mx-auto /max-w-7xl">
+            <section className="mx-auto py-15 /max-w-7xl">
                 <h1 className="text-header-lg text-center mb-10">Recent Corporate Photography Work</h1>
-                <ImageGallery />
-            </section> */}
+                <ImageGallery2 />
+            </section>
             <section className="mx-auto py-20 p-5 max-w-7xl">
                 <h1 className="text-header-lg text-center mb-10">A Popular Perk For Attendees</h1>
                 <span className="flex flex-col gap-4 max-w-3xl mx-auto">

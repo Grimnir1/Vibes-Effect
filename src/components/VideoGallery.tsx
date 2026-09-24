@@ -7,38 +7,21 @@ const galleryVideos = [
     title: "Tea festival opener",
     src: "https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790074528/VID-20260919-WA0020_fqxhjf.mp4",
     poster:
-      "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790076281/new_ieqsvr.jpg",
+      "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261858/DJI_0306.JPG-compressed_dqz8jg.webp",
   },
   {
     title: "Tea festival opener",
     src: "https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790075114/IMG_1345_efcgug.mkv",
     poster:
-      "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790076281/new_ieqsvr.jpg",
+      "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261598/NBC_75-16_3_-compressed_jzz9lo-compressed_m68otr.webp",
   },
   {
     title: "Tea festival opener",
     src: "https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790075116/IMG_1377_maw9pu.mkv",
     poster:
-      "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790076281/new_ieqsvr.jpg",
+      "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261858/DJI_0306.JPG-compressed_dqz8jg.webp",
   },
-  {
-    title: "Tea festival opener",
-    src: "https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790074528/VID-20260919-WA0020_fqxhjf.mp4",
-    poster:
-      "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790076281/new_ieqsvr.jpg",
-  },
-  {
-    title: "Tea festival opener",
-    src: "https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790075114/IMG_1345_efcgug.mkv",
-    poster:
-      "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790076281/new_ieqsvr.jpg",
-  },
-  {
-    title: "Tea festival opener",
-    src: "https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790075116/IMG_1377_maw9pu.mkv",
-    poster:
-      "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790076281/new_ieqsvr.jpg",
-  },
+  
 ];
 
 export default function VideoGallery() {

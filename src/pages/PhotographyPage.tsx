@@ -84,7 +84,7 @@ export default function PhotographyPage() {
                         <h2 className="text-xs md:text-lg  mb-2">Retreats & Corporate Experiences</h2>
                     </div>
                     <div className="text-center">
-                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790156497/NBC_75-18-compressed_hdfnkg.jpg" alt="Interview and announcement video" />
+                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239448/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-37_hznzhr-compressed_it1kt1.webp" alt="Interview and announcement video" />
                         <h2 className="text-xs md:text-lg  mb-2">Product Launches & Grand Openings</h2>
                     </div>
                     <div className="text-center">
@@ -92,7 +92,7 @@ export default function PhotographyPage() {
                         <h2 className="text-xs md:text-lg  mb-2">Holiday & Celebration Parties</h2>
                     </div>
                     <div className="text-center">
-                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441740/VIB_4440_zni4sh.jpg" alt="Interview and announcement video" />
+                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790263377/VIB_4656_s2iyso-compressed_kald6k.webp" alt="Interview and announcement video" />
                         <h2 className="text-xs md:text-lg  mb-2">Charity & Fundraising Events</h2>
                     </div>
                     <div className="text-center">
