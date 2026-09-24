@@ -24,7 +24,7 @@ export default function WhyChoseUs() {
                 <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
                     <div className="relative">
                         <div className="aspect-[4/5] bg-deep-navy/10 relative overflow-hidden">
-                            <img className="w-full h-full object-cover mix-blend-multiply opacity-90" data-alt="Event Pic" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778799438/DAY_1_PRADO_POWER_2026_RETREAT_2_eqa8ci.jpg" />
+                            <img className="w-full h-full object-cover mix-blend-multiply opacity-90" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778799438/DAY_1_PRADO_POWER_2026_RETREAT_2_eqa8ci.jpg" alt="Prado Power retreat event" />
                         </div>
                         <div className="absolute -bottom-12 -right-12 w-64 h-64 bg-secondary/10 hidden md:block"></div>
                     </div>

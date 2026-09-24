@@ -2,97 +2,39 @@
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
-const galleryImages = [
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834091/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-10_dvzava.jpg",
-    alt: "Guests gathered at a tea festival",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778880922/BOVI-NO-STRINGS-ATTACHED-EVENT-_57_xxu9fp.jpg",
-    alt: "Guest speaking at an event",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790199223/NBC_75-40_lbxzdf.jpg",
-    alt: "Guests enjoying a corporate event",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834102/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-172_rpj6le.jpg",
-    alt: "Guest at a tea festival",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834109/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-36_wktopl.jpg",
-    alt: "Guest at a tea festival",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441748/VIB_6166_jyznvz.jpg",
-    alt: "Guest at an event",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441745/BOVI-NO-STRINGS-ATTACHED-EVENT-_28_ilqodi.jpg",
-    alt: "Guest at an event",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441745/VIB_6246_iih0ga.jpg",
-    alt: "Guest at an event",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441746/BOVI-NO-STRINGS-ATTACHED-EVENT-_77_zq3rlu.jpg",
-    alt: "Guest at an event",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441748/VIB_6394_xrfmfp.jpg",
-    alt: "Guest at an event",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441746/VIB_6323_krxeri.jpg",
-    alt: "Guest at an event",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441745/BOVI-NO-STRINGS-ATTACHED-EVENT-_34_a9kgyr.jpg",
-    alt: "Guest at an event",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441749/VIB_6389_luxhdl.jpg",
-    alt: "Guest at an event",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441747/VIB_6384_mpoual.jpg",
-    alt: "Guest at an event",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441740/VIB_4679_y1itry.jpg",
-    alt: "Guest at an event",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441740/VIB_4812_nfh5ev.jpg",
-    alt: "Guest at an event",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441740/VIB_4812_nfh5ev.jpg",
-    alt: "Guest at an event",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441738/BOVI-NO-STRINGS-ATTACHED-EVENT-_86_xgf6zs.jpg",
-    alt: "Guest at an event",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441737/BOVI-NO-STRINGS-ATTACHED-EVENT-_56_mrmga5.jpg",
-    alt: "Guest at an event",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441740/VIB_4440_zni4sh.jpg",
-    alt: "Guest at an event",
-  }
+export const galleryLinks = [
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239468/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-248_qngv5o-compressed_i8r0z5.webp",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239464/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-180_zlmra1-compressed_ivqjik.webp",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239462/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-172_rpj6le-compressed_tqvk3z.webp",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239462/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-172_rpj6le-compressed_tqvk3z.webp",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239461/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-171_h7qyvf-compressed_vfycpk.webp",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441748/VIB_6166_jyznvz.jpg",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441745/BOVI-NO-STRINGS-ATTACHED-EVENT-_28_ilqodi.jpg",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441745/VIB_6246_iih0ga.jpg",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441746/BOVI-NO-STRINGS-ATTACHED-EVENT-_77_zq3rlu.jpg",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441748/VIB_6394_xrfmfp.jpg",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441746/VIB_6323_krxeri.jpg",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441745/BOVI-NO-STRINGS-ATTACHED-EVENT-_34_a9kgyr.jpg",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441749/VIB_6389_luxhdl.jpg",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441747/VIB_6384_mpoual.jpg",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441740/VIB_4679_y1itry.jpg",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441740/VIB_4812_nfh5ev.jpg",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441740/VIB_4812_nfh5ev.jpg",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441738/BOVI-NO-STRINGS-ATTACHED-EVENT-_86_xgf6zs.jpg",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441737/BOVI-NO-STRINGS-ATTACHED-EVENT-_56_mrmga5.jpg",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441740/VIB_4440_zni4sh.jpg",
 ];
+
+
 
 export default function ImageGallery() {
   const [activeIndex, setActiveIndex] = useState(1);
   const thumbnailStripRef = useRef<HTMLDivElement>(null);
-  const activeImage = galleryImages[activeIndex];
+  const activeImage = galleryLinks[activeIndex];
 
   useEffect(() => {
     const autoScroll = window.setInterval(() => {
-      setActiveIndex((current) => (current + 1) % galleryImages.length);
+      setActiveIndex((current) => (current + 1) % galleryLinks.length);
     }, 3000);
 
     return () => window.clearInterval(autoScroll);
@@ -121,21 +63,21 @@ export default function ImageGallery() {
 
   const showPrevious = () => {
     setActiveIndex((current) =>
-      current === 0 ? galleryImages.length - 1 : current - 1,
+      current === 0 ? galleryLinks.length - 1 : current - 1,
     );
   };
 
   const showNext = () => {
-    setActiveIndex((current) => (current + 1) % galleryImages.length);
+    setActiveIndex((current) => (current + 1) % galleryLinks.length);
   };
 
   return (
     <section className="mx-auto h-full" aria-label="Image gallery">
       <div className="relative aspect-[16/10] overflow-hidden bg-neutral-100">
         <img
-          key={activeImage.src}
-          src={activeImage.src}
-          alt={activeImage.alt}
+          key={activeImage}
+          src={activeImage}
+          alt={`Gallery image ${activeIndex + 1}`}
           className="h-full w-full object-cover"
         />
 
@@ -161,12 +103,12 @@ export default function ImageGallery() {
         ref={thumbnailStripRef}
         className="mt-5 flex justify-center snap-x overflow-x-auto overscroll-x-contain pb-2 scroll-smooth [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
-        {galleryImages.map((image, index) => {
+        {galleryLinks.map((link, index) => {
           const isActive = index === activeIndex;
 
           return (
             <button
-              key={`${image.src}-${index}`}
+              key={`${link}-${index}`}
               type="button"
               data-image-index={index}
               onClick={() => setActiveIndex(index)}
@@ -176,7 +118,7 @@ export default function ImageGallery() {
                 isActive ? "ring-2 ring-neutral-900 ring-offset-2" : "opacity-55 hover:opacity-90"
               }`}
             >
-              <img src={image.src} alt="" className="h-full w-full object-cover" />
+              <img src={link} alt={`Gallery thumbnail ${index + 1}`} className="h-full w-full object-cover" />
             </button>
           );
         })}

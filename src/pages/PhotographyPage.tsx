@@ -39,7 +39,7 @@ const Faq = [
     },
     {
         title: "Do you travel for corporate events?",
-        description: "Yes, Trulove Studios provides corporate event photography in Houston and nationwide. Our team regularly travels to photograph multi-day conferences, leadership retreats, corporate celebrations, association events, and nonprofit gatherings, with all necessary travel expenses clearly outlined in your proposal before booking.",
+        description: "Yes, Vibes Effect Media provides corporate event photography in Houston and nationwide. Our team regularly travels to photograph multi-day conferences, leadership retreats, corporate celebrations, association events, and nonprofit gatherings, with all necessary travel expenses clearly outlined in your proposal before booking.",
     },
     {
         title: "How far in advance should we book a corporate event photographer?",
@@ -73,31 +73,31 @@ export default function PhotographyPage() {
                 </div>
             </section>
             <section>
-                <h1 className="text-header-lg text-center text-blue-700  m-10">The Videos We Produce</h1>
+                <h1 className="text-header-lg text-center text-blue-700  m-10">Events We Cover</h1>
                 <div className="grid p-1 md:p-4 grid-cols-3">
                     <div className="text-center">
                         <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1780441884/BOVI-NO-STRINGS-ATTACHED-EVENT-_103_1_hyyukx.jpg" alt="Event and conference recap video" />
-                        <h2 className="text-xs md:text-lg font-bold mb-2">Conferences & Events</h2>
+                        <h2 className="text-xs md:text-lg  mb-2">Conferences & Events</h2>
                     </div>
                     <div className="text-center">
                         <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778881159/PP_2026_RETREAT_DAY_2_102_ntlbjl.jpg" alt="Testimonial and explainer video" />
-                        <h2 className="text-xs md:text-lg font-bold mb-2">Retreats & Corporate Experiences</h2>
+                        <h2 className="text-xs md:text-lg  mb-2">Retreats & Corporate Experiences</h2>
                     </div>
                     <div className="text-center">
                         <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790156497/NBC_75-18-compressed_hdfnkg.jpg" alt="Interview and announcement video" />
-                        <h2 className="text-xs md:text-lg font-bold mb-2">Product Launches & Grand Openings</h2>
+                        <h2 className="text-xs md:text-lg  mb-2">Product Launches & Grand Openings</h2>
                     </div>
                     <div className="text-center">
                         <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778799433/DAY_1_PRADO_POWER_2026_RETREAT_12_gdxf4b.jpg" alt="Brand and milestone video" />
-                        <h2 className="text-xs md:text-lg font-bold mb-2">Holiday & Celebration Parties</h2>
+                        <h2 className="text-xs md:text-lg  mb-2">Holiday & Celebration Parties</h2>
                     </div>
                     <div className="text-center">
                         <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441740/VIB_4440_zni4sh.jpg" alt="Interview and announcement video" />
-                        <h2 className="text-xs md:text-lg font-bold mb-2">Charity & Fundraising Events</h2>
+                        <h2 className="text-xs md:text-lg  mb-2">Charity & Fundraising Events</h2>
                     </div>
                     <div className="text-center">
                         <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790199224/NBC_75-4_3_aw7vja.jpg" alt="Brand and milestone video" />
-                        <h2 className="text-xs md:text-lg font-bold mb-2">Awards Ceremonies & Galas</h2>
+                        <h2 className="text-xs md:text-lg  mb-2">Awards Ceremonies & Galas</h2>
                     </div>
                 </div>
             </section>
@@ -108,7 +108,7 @@ export default function PhotographyPage() {
             <section className="mx-auto max-w-7xl">
                             <h1 className="text-header-lg text-center mb-10">What You Can Expect</h1>
                             <span className="flex flex-col gap-4 max-w-3xl mx-auto">
-                                <h6 className="text-lg font-bold">Dependable corporate event coverage designed around your schedule, priorities, and final image needs.</h6>
+                                <h6 className="text-lg ">Dependable corporate event coverage designed around your schedule, priorities, and final image needs.</h6>
                                 <p >A professional team that works efficiently around your event schedule</p>
                                 <p>A balanced mix of authentic candid moments and planned photographs</p>
                                 <p>Clearly organized online galleries delivered on time</p>

@@ -31,7 +31,7 @@ export default function HomeServices() {
                     className='relative isolate  flex min-h-[24rem] md:min-h-screen items-end overflow-hidden bg-[#071422] text-white'
                 >
                     <img
-                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778833889/VIB_6279_tn1tgo.jpg"
+                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790240519/VIB_6279_tn1tgo-compressed_q0z3ne.webp"
                         alt="Vibes Effect Media documenting a live event"
                         className="absolute inset-0 h-full w-full object-cover object-center"
                     />
@@ -52,7 +52,7 @@ export default function HomeServices() {
                     className='relative isolate  flex min-h-[24rem] md:min-h-screen items-end overflow-hidden bg-[#071422] text-white'
                 >
                     <img
-                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778834102/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-172_rpj6le.jpg"
+                        src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239462/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-172_rpj6le-compressed_tqvk3z.webp"
                         alt="Vibes Effect Media documenting a live event"
                         className="absolute inset-0 h-full w-full object-cover object-center"
                     />

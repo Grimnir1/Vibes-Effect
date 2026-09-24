@@ -32,20 +32,20 @@ export default function HomePage() {
                 </div>
                 <div>
                     <div className="grid h-114 grid-cols-1 grid-rows-[360px_96px] md:h-105 md:grid-cols-2 md:grid-rows-1">
-                        <img className="h-full w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778834103/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-180_zlmra1.jpg" alt="" />
+                        <img className="h-full w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239464/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-180_zlmra1-compressed_ivqjik.webp" alt="Nigerian International Tea Festival event coverage" />
                         <p className="flex h-full items-center justify-center p-4 text-center md:text-2xl">Video, photography, interviews, and headshots handled together</p>
                     </div>
                     <div className="grid h-114 grid-cols-1 grid-rows-[360px_96px] md:h-105 md:grid-cols-2 md:grid-rows-1">
-                        <img className="h-full w-full object-cover md:order-2" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778834104/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-19_nv9oek.jpg" alt="" />
+                        <img className="h-full w-full object-cover md:order-2" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239441/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-19_nv9oek-compressed_df1tk1.webp" alt="Nigerian International Tea Festival team coverage" />
                         <p className="flex h-full items-center justify-center p-4 text-center md:order-1 md:text-2xl">One reliable point of contact from planning through delivery</p>
                     </div>
                     <div className="grid h-114 grid-cols-1 grid-rows-[360px_96px] md:h-105 md:grid-cols-2 md:grid-rows-1">
-<img className="h-full w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778799431/DAY_1_PRADO_POWER_2026_RETREAT_11_v2gdnr.jpg" alt="" />
+<img className="h-full w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790241160/DAY_1_PRADO_POWER_2026_RETREAT_11_v2gdnr-compressed_el1xar.webp" alt="Prado Power retreat event coverage" />
                         
                         <p className="flex h-full items-center justify-center p-4 text-center md:text-2xl">A consistent, professional look across every deliverable</p>
                     </div>
                     <div className="grid h-114 grid-cols-1 grid-rows-[360px_96px] md:h-105 md:grid-cols-2 md:grid-rows-1">
-                        <img className="h-full w-full object-cover md:order-2" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778081241/tea2_arvxno.webp" alt="" />
+                        <img className="h-full w-full object-cover md:order-2" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778081241/tea2_arvxno.webp" alt="Tea festival event coverage" />
                         <p className="flex h-full items-center justify-center p-4 text-center md:order-1 md:text-2xl">Fewer vendors and less to coordinate on event day</p>
                     </div>
                 </div>
@@ -71,17 +71,17 @@ export default function HomePage() {
                 <h1 className="text-header-lg text-center text-blue-700">How We Work</h1>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 p-5">
                     <span>
-                        <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790199220/NBC_75-37_jjw6jj.jpg" alt="" />
+                        <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790199220/NBC_75-37_jjw6jj.jpg" alt="Event planning consultation" />
                         <h1 className="text-header text-blue-700">PLAN</h1>
                         <p>We discuss your goals, event schedule, priority moments, and final deliverables so everyone knows exactly what needs to be captured.</p>
                     </span>
                     <span>
-                        <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790156497/NBC_75-18-compressed_hdfnkg.jpg" alt="" />
+                        <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790156497/NBC_75-18-compressed_hdfnkg.jpg" alt="Vibes Effect team capturing an event" />
                         <h1 className="text-header text-blue-700">CAPTURE</h1>
                         <p>Our team arrives prepared, works professionally with your staff, and adapts quickly when schedules, locations, or coverage needs change.</p>
                     </span>
                     <span>
-                        <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790156507/NBC_75-compressed_mfm2xe.jpg" alt="" />
+                        <img src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790156507/NBC_75-compressed_mfm2xe.jpg" alt="Delivered corporate event photography" />
                         <h1 className="text-header text-blue-700">DELIVER</h1>
                         <p>Your final photos and videos are carefully edited, clearly organized, and delivered on time through an easy-to-access online gallery.</p>
                     </span>
@@ -93,14 +93,17 @@ export default function HomePage() {
                     <p className="text-center text-sm">Trusted by associations, nonprofits, and companies to professionally capture events across the country.</p>
                     <p className="text-center text-sm">Vibes Effect Media is fully insured for corporate photography, video production, conferences, and private events.</p>
 
-                    <div className="grid grid-cols-4 max-w-7xl mx-auto gap-2 items-center justify-center">
-                        <img src="/NBC.png" alt="" />
-                        <img src="/Afenoid.png" alt="" />
-                        <img src="/kindle.png" alt="" />
-                        <img src="/teafEST.png" alt="" />
-                        <img src="/pradoPower.png" alt="" />
-                        <img src="/Recap.png" alt="" />
-                        <img src="/hh.jpg" alt="" />
+                    <div className="grid grid-cols-5 max-w-7xl mx-auto gap-2 items-center justify-center">
+                        <img src="/NBC.png" alt="NBC client logo" />
+                        <img src="/Afenoid.png" alt="Afenoid client logo" />
+                        <img src="/kindle.png" alt="Kindle client logo" />
+                        <img src="/teafEST.png" alt="Nigerian International Tea Festival client logo" />
+                        <img src="/pradoPower.png" alt="Prado Power client logo" />
+                        <img src="/Recap.png" alt="Recap client logo" />
+                        <img src="/hh.jpg" alt="HH client logo" />
+                        <img src="/levene.jpg" alt="Levene client logo" />
+                        <img src="/nnpc.png" alt="NNPC client logo" />
+
                     </div>
                 </div>
             </section>
