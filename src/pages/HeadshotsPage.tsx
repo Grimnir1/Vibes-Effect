@@ -59,7 +59,7 @@ const Faq = [
 export default function HeadshotsPage() {
     return (
         <>
-            <Hero title="Event Headshots" backgroundUrl="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778833897/VIB_6385_ttpkxq.jpg" />
+            <Hero title="Event Headshots" backgroundUrl="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790283627/NBC_75-35-compressed_d5n0gr.webp" />
             <section>
                 <div className="mx-auto mt-7 md:mt-18 text-center text-blue-700 max-w-6xl p-5">
                     {/* <h1 className="text-header-lg max-w-5xl mx-auto mb-10">Corporate Event</h1> */}
@@ -74,7 +74,7 @@ export default function HeadshotsPage() {
                 </div>
             </section>
 
-            <section className="mx-auto max-w-7xl">
+            <section className="mx-auto p-5 max-w-7xl">
                 <h1 className="text-header-lg text-center mb-10">What We Bring To Your Event</h1>
                 <span className="flex flex-col gap-4 max-w-3xl mx-auto">
                     <h6 className="text-lg ">We provide everything needed to create a smooth, professional headshot experience for your attendees.</h6>
@@ -94,7 +94,7 @@ export default function HeadshotsPage() {
                         <h2 className="text-xs md:text-lg  mb-2">Conferences and Conventions</h2>
                     </div>
                     <div className="text-center">
-                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778881159/PP_2026_RETREAT_DAY_2_102_ntlbjl.jpg" alt="Testimonial and explainer video" />
+                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790240519/VIB_6133_ff017t-compressed_lk3i0k.webp" alt="Testimonial and explainer video" />
                         <h2 className="text-xs md:text-lg  mb-2">Association Annual Meetings</h2>
                     </div>
                     <div className="text-center">
@@ -102,7 +102,7 @@ export default function HeadshotsPage() {
                         <h2 className="text-xs md:text-lg  mb-2">Trade Shows</h2>
                     </div>
                     <div className="text-center">
-                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778799433/DAY_1_PRADO_POWER_2026_RETREAT_12_gdxf4b.jpg" alt="Brand and milestone video" />
+                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790241169/DAY_1_PRADO_POWER_2026_RETREAT_4_xzv55n-compressed_piwkat.webp" alt="Brand and milestone video" />
                         <h2 className="text-xs md:text-lg  mb-2">Corporate Away Days</h2>
                     </div>
                     

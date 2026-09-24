@@ -58,7 +58,7 @@ const Faq = [
 export default function PhotographyPage() {
     return (
         <>
-            <Hero title="Corporate Event Photography"  backgroundUrl="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778833897/VIB_6385_ttpkxq.jpg" />
+            <Hero title="Corporate Event Photography"  backgroundUrl="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790283627/NBC_75-35-compressed_d5n0gr.webp" />
             <section>
                 <div className="mx-auto mt-7 md:mt-18 text-center text-blue-700 max-w-6xl p-5">
                     {/* <h1 className="text-header-lg max-w-5xl mx-auto mb-10">Corporate Event</h1> */}
@@ -72,23 +72,23 @@ export default function PhotographyPage() {
                     </Link>
                 </div>
             </section>
-            <section>
+            <section className="mx-auto mb-20 px-5 py-20">
                 <h1 className="text-header-lg text-center text-blue-700  m-10">Events We Cover</h1>
                 <div className="grid p-1 md:p-4 grid-cols-3">
                     <div className="text-center">
-                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1780441884/BOVI-NO-STRINGS-ATTACHED-EVENT-_103_1_hyyukx.jpg" alt="Event and conference recap video" />
+                        <img className="h-32 md:h-128 w-full object-top object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790283625/NBC_75-2-compressed_hiak1p.webp" alt="Event and conference recap video" />
                         <h2 className="text-xs md:text-lg  mb-2">Conferences & Events</h2>
                     </div>
                     <div className="text-center">
-                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778881159/PP_2026_RETREAT_DAY_2_102_ntlbjl.jpg" alt="Testimonial and explainer video" />
+                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790283626/NBC_75-8-compressed_mkprwj.webp" alt="Testimonial and explainer video" />
                         <h2 className="text-xs md:text-lg  mb-2">Retreats & Corporate Experiences</h2>
                     </div>
                     <div className="text-center">
-                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239448/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-37_hznzhr-compressed_it1kt1.webp" alt="Interview and announcement video" />
+                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239442/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-36_wktopl-compressed_ru8xyi.webp" alt="Interview and announcement video" />
                         <h2 className="text-xs md:text-lg  mb-2">Product Launches & Grand Openings</h2>
                     </div>
                     <div className="text-center">
-                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778799433/DAY_1_PRADO_POWER_2026_RETREAT_12_gdxf4b.jpg" alt="Brand and milestone video" />
+                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790283627/NBC_75-13-compressed_opxtoh.webp" alt="Brand and milestone video" />
                         <h2 className="text-xs md:text-lg  mb-2">Holiday & Celebration Parties</h2>
                     </div>
                     <div className="text-center">
@@ -96,7 +96,7 @@ export default function PhotographyPage() {
                         <h2 className="text-xs md:text-lg  mb-2">Charity & Fundraising Events</h2>
                     </div>
                     <div className="text-center">
-                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790199224/NBC_75-4_3_aw7vja.jpg" alt="Brand and milestone video" />
+                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261625/NBC_75-9-compressed_jgnhax-compressed_ftfyv7.webp" alt="Brand and milestone video" />
                         <h2 className="text-xs md:text-lg  mb-2">Awards Ceremonies & Galas</h2>
                     </div>
                 </div>
@@ -105,7 +105,7 @@ export default function PhotographyPage() {
                 <h1 className="text-header-lg text-center mb-10">Recent Corporate Photography Work</h1>
                 <ImageGallery />
             </section>
-            <section className="mx-auto max-w-7xl">
+            <section className="mx-auto p-5 max-w-7xl">
                             <h1 className="text-header-lg text-center mb-10">What You Can Expect</h1>
                             <span className="flex flex-col gap-4 max-w-3xl mx-auto">
                                 <h6 className="text-lg ">Dependable corporate event coverage designed around your schedule, priorities, and final image needs.</h6>

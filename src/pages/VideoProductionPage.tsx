@@ -75,11 +75,11 @@ export default function VideoProductionPage() {
                 <h1 className="text-header-lg text-center text-blue-700  m-10">The Videos We Produce</h1>
                 <div className="grid p-1 md:p-4 gap-3 grid-cols-2">
                     <div className="text-center">
-                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1780441884/BOVI-NO-STRINGS-ATTACHED-EVENT-_103_1_hyyukx.jpg" alt="Event and conference recap video" />
+                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790272620/VIB_6323_krxeri-compressed_zhyo96.webp" alt="Event and conference recap video" />
                         <h2 className="text-xs md:text-lg  mb-2">Event & Conference Recap Videos</h2>
                     </div>
                     <div className="text-center">
-                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1778834102/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-172_rpj6le.jpg" alt="Testimonial and explainer video" />
+                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239461/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-171_h7qyvf-compressed_vfycpk.webp" alt="Testimonial and explainer video" />
                         <h2 className="text-xs md:text-lg  mb-2">Testimonial & Explainer Videos</h2>
                     </div>
                     <div className="text-center">
@@ -87,7 +87,7 @@ export default function VideoProductionPage() {
                         <h2 className="text-xs md:text-lg  mb-2">Interviews & Announcement Videos</h2>
                     </div>
                     <div className="text-center">
-                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790199224/NBC_75-4_3_aw7vja.jpg" alt="Brand and milestone video" />
+                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261625/NBC_75-9-compressed_jgnhax-compressed_ftfyv7.webp" alt="Brand and milestone video" />
                         <h2 className="text-xs md:text-lg  mb-2">Brand & Milestone Videos</h2>
                     </div>
                 </div>
