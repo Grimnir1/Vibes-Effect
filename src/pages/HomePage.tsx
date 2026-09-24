@@ -135,10 +135,10 @@ export default function HomePage() {
                     <h1 className="text-header text-blue-700">What types of corporate video do you produce?</h1>
                     <p>We produce conference recap videos, corporate interviews, customer testimonials, brand films, event highlight videos, promotional content, training videos, and social media clips. Each project is planned around your audience, communication goals, preferred platforms, and the specific story you need to tell.</p>
                 </div>
-                <div className="mx-auto pb-10 items-start justify-center flex flex-col gap-4">
+                {/* <div className="mx-auto pb-10 items-start justify-center flex flex-col gap-4">
                     <h1 className="text-header text-blue-700">Are you insured for corporate and event shoots?</h1>
-                    <p>Yes, Trulove Studios is fully insured for corporate photography, video production, conferences, and private events. We can provide a certificate of insurance when required by your company, venue, event planner, or production partner before the scheduled event.</p>
-                </div>
+                    <p>Yes, Vibes Effect Media is fully insured for corporate photography, video production, conferences, and private events. We can provide a certificate of insurance when required by your company, venue, event planner, or production partner before the scheduled event.</p>
+                </div> */}
 
             </section>
             <CTA />

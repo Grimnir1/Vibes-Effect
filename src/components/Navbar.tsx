@@ -3,7 +3,7 @@ import { Link, NavLink, useLocation } from "react-router-dom";
 import {
   ArrowUpRight,
   BookOpen,
-  Building2,
+  // Building2,
   Camera,
   ChevronDown,
   CircleHelp,

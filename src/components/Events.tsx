@@ -1,14 +1,8 @@
 
 const eventImages = [
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778880922/BOVI-NO-STRINGS-ATTACHED-EVENT-_57_xxu9fp.jpg",
-    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778880921/BOVI-NO-STRINGS-ATTACHED-EVENT-_103_gnkiym.jpg",
-    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778790575/VIB_4625_vhazst.jpg",
-    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778799449/DAY_1_PRADO_POWER_2026_RETREAT_4_xzv55n.jpg",
-    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834109/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-36_wktopl.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834091/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-10_dvzava.jpg",
-    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834098/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-15_kxoomm.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834102/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-172_rpj6le.jpg",
-    // "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834106/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-2_kfejtp.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834109/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-36_wktopl.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441748/VIB_6166_jyznvz.jpg",
     "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441745/BOVI-NO-STRINGS-ATTACHED-EVENT-_28_ilqodi.jpg",

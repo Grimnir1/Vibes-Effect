@@ -60,7 +60,7 @@ export default function VideoProductionPage() {
             <section>
                 <div className="mx-auto mt-14 md:mt-36 text-center text-blue-700 max-w-6xl p-5">
                     <h1 className="text-header-lg max-w-5xl mx-auto mb-10">Corporate Video Production</h1>
-                    <span className="flex items-center mb-10 justify-center text-center gap-2">Trulove Studios is a corporate video production team that helps brands tell their story through professional video. We create brand videos, customer testimonials, product launch films, and promotional content designed to connect with audiences and support clear business goals. From planning through final delivery, our corporate video services make the process organized, reliable, and easy to manage.</span>
+                    <span className="flex items-center mb-10 justify-center text-center gap-2">Vibes Effect Media is a corporate video production team that helps brands tell their story through professional video. We create brand videos, customer testimonials, product launch films, and promotional content designed to connect with audiences and support clear business goals. From planning through final delivery, our corporate video services make the process organized, reliable, and easy to manage.</span>
 
                     <Link
                         to="/contact"

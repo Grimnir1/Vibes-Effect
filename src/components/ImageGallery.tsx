@@ -12,34 +12,77 @@ const galleryImages = [
     alt: "Guest speaking at an event",
   },
   {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834102/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-172_rpj6le.jpg",
-    alt: "Crowd at a tea festival",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834091/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-10_dvzava.jpg",
-    alt: "Guests gathered at a tea festival",
-  },
-  {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778880922/BOVI-NO-STRINGS-ATTACHED-EVENT-_57_xxu9fp.jpg",
-    alt: "Guest speaking at an event",
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790199223/NBC_75-40_lbxzdf.jpg",
+    alt: "Guests enjoying a corporate event",
   },
   {
     src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834102/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-172_rpj6le.jpg",
-    alt: "Crowd at a tea festival",
+    alt: "Guest at a tea festival",
   },
   {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834091/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-10_dvzava.jpg",
-    alt: "Guests gathered at a tea festival",
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834109/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-36_wktopl.jpg",
+    alt: "Guest at a tea festival",
   },
   {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778880922/BOVI-NO-STRINGS-ATTACHED-EVENT-_57_xxu9fp.jpg",
-    alt: "Guest speaking at an event",
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441748/VIB_6166_jyznvz.jpg",
+    alt: "Guest at an event",
   },
   {
-    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1778834102/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-172_rpj6le.jpg",
-    alt: "Crowd at a tea festival",
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441745/BOVI-NO-STRINGS-ATTACHED-EVENT-_28_ilqodi.jpg",
+    alt: "Guest at an event",
   },
-
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441745/VIB_6246_iih0ga.jpg",
+    alt: "Guest at an event",
+  },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441746/BOVI-NO-STRINGS-ATTACHED-EVENT-_77_zq3rlu.jpg",
+    alt: "Guest at an event",
+  },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441748/VIB_6394_xrfmfp.jpg",
+    alt: "Guest at an event",
+  },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441746/VIB_6323_krxeri.jpg",
+    alt: "Guest at an event",
+  },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441745/BOVI-NO-STRINGS-ATTACHED-EVENT-_34_a9kgyr.jpg",
+    alt: "Guest at an event",
+  },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441749/VIB_6389_luxhdl.jpg",
+    alt: "Guest at an event",
+  },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441747/VIB_6384_mpoual.jpg",
+    alt: "Guest at an event",
+  },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441740/VIB_4679_y1itry.jpg",
+    alt: "Guest at an event",
+  },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441740/VIB_4812_nfh5ev.jpg",
+    alt: "Guest at an event",
+  },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441740/VIB_4812_nfh5ev.jpg",
+    alt: "Guest at an event",
+  },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441738/BOVI-NO-STRINGS-ATTACHED-EVENT-_86_xgf6zs.jpg",
+    alt: "Guest at an event",
+  },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441737/BOVI-NO-STRINGS-ATTACHED-EVENT-_56_mrmga5.jpg",
+    alt: "Guest at an event",
+  },
+  {
+    src: "https://res.cloudinary.com/dzdnu1rsc/image/upload/q_auto/f_auto/v1780441740/VIB_4440_zni4sh.jpg",
+    alt: "Guest at an event",
+  }
 ];
 
 export default function ImageGallery() {
@@ -129,7 +172,7 @@ export default function ImageGallery() {
               onClick={() => setActiveIndex(index)}
               aria-label={`Show image ${index + 1}`}
               aria-current={isActive ? "true" : undefined}
-              className={`relative w-15  flex-none snap-start aspect-[4/3] overflow-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900 sm:w-52 ${
+              className={`relative w-10  flex-none snap-start aspect-[4/3] overflow-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900 sm:w-24 ${
                 isActive ? "ring-2 ring-neutral-900 ring-offset-2" : "opacity-55 hover:opacity-90"
               }`}
             >

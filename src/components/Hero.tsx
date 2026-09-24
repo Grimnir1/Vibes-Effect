@@ -1,4 +1,4 @@
-import Typewriter from "../assets/Typewriter";
+// import Typewriter from "../assets/Typewriter";
 // import "../css/hero.css"
   
 
@@ -15,8 +15,8 @@ export default function Hero(props : { title: string; description?: string; back
       }}
     >
       <div className="max-w-7xl">
-        <h1 className="text-4xl sm:text-7xl mt-72"> <Typewriter text={props.title} /></h1>
-        {props.description && <p className="sm:text-xl"><Typewriter text={props.description} delay={2000}/></p>}
+        <h1 className="text-4xl sm:text-7xl mt-72"> {props.title} </h1>
+        {props.description && <p className="sm:text-xl">{props.description}</p>}
       </div>
     </div>
   );
