@@ -15,7 +15,7 @@ export const galleryLinks = [
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261595/NBC_75-4_3_aw7vja-compressed_sev5zg.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790286058/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-26-compressed_rgeh3l.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261616/NBC_75-37_jjw6jj-compressed_bkcreo.webp",
-  "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261616/NBC_75-37_jjw6jj-compressed_bkcreo.webp",
+  // "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261616/NBC_75-37_jjw6jj-compressed_bkcreo.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790283627/NBC_75-24-compressed_ewd381.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239461/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-171_h7qyvf-compressed_vfycpk.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790283625/DSC_7546-compressed_ei7bzt.webp",
@@ -119,7 +119,7 @@ export default function ImageGallery() {
               onClick={() => setActiveIndex(index)}
               aria-label={`Show image ${index + 1}`}
               aria-current={isActive ? "true" : undefined}
-              className={`relative w-10  flex-none snap-start aspect-[4/3] overflow-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900 sm:w-24 ${
+              className={`relative w-27  flex-none snap-start aspect-[4/3] overflow-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900  ${
                 isActive ? "ring-2 ring-neutral-900 ring-offset-2" : "opacity-55 hover:opacity-90"
               }`}
             >

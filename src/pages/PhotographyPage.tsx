@@ -72,7 +72,7 @@ export default function PhotographyPage() {
                     </Link>
                 </div>
             </section>
-            <section className="mx-auto mb-20 px-5 py-20">
+            <section className="mx-auto mb-5 md:mb-20 py-20">
                 <h1 className="text-header-lg text-center text-blue-700  m-10">Events We Cover</h1>
                 <div className="grid p-1 md:p-4 grid-cols-3">
                     <div className="text-center">
