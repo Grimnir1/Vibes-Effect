@@ -81,8 +81,8 @@ export default function HomePage() {
                         <p className="flex h-full items-center justify-center p-4 text-center md:order-1 md:text-2xl">One reliable point of contact from planning through delivery</p>
                     </div>
                     <div className="grid h-114 grid-cols-1 grid-rows-[360px_96px] md:h-105 md:grid-cols-2 md:grid-rows-1">
-<img className="h-full w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790241160/DAY_1_PRADO_POWER_2026_RETREAT_11_v2gdnr-compressed_el1xar.webp" alt="Prado Power retreat event coverage" />
-                        
+                        <img className="h-full w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790241160/DAY_1_PRADO_POWER_2026_RETREAT_11_v2gdnr-compressed_el1xar.webp" alt="Prado Power retreat event coverage" />
+
                         <p className="flex h-full items-center justify-center p-4 text-center md:text-2xl">A consistent, professional look across every deliverable</p>
                     </div>
                     <div className="grid h-114 grid-cols-1 grid-rows-[360px_96px] md:h-105 md:grid-cols-2 md:grid-rows-1">
@@ -90,21 +90,21 @@ export default function HomePage() {
                         <p className="flex h-full items-center justify-center p-4 text-center md:order-1 md:text-2xl">Fewer vendors and less to coordinate on event day</p>
                     </div>
                 </div>
-                
+
             </section>
 
             <section className="py-12 md:py-20 px-4 max-w-7xl md:px-20 text-blue-700 mx-auto">
                 <div className="mx-auto pb-10 items-center justify-center flex flex-col gap-4">
                     <h2 className="text-header-lg text-center text-blue-700">Simple, Clear Pricing</h2>
                     <p className="text-center text-sm">Our pricing is built around your event schedule, coverage needs, team size, and final deliverables. You’ll receive a clear, customized proposal outlining exactly what’s included—so there are no hidden fees, confusing packages, or last-minute surprises.</p>
-                    
+
                     <Link
-            to="/contact"
-            className="inline-flex min-w-56 items-center justify-center gap-3 rounded-full bg-blue-500 px-7 py-4 text-[11px] font-extrabold uppercase tracking-[0.3em] text-white no-underline transition-all hover:-translate-y-0.5 hover:bg-[#078fc5]"
-          >
-            Get a quote <ArrowUpRight size={16} strokeWidth={2} />
-          </Link>
-                    
+                        to="/contact"
+                        className="inline-flex min-w-56 items-center justify-center gap-3 rounded-full bg-blue-500 px-7 py-4 text-[11px] font-extrabold uppercase tracking-[0.3em] text-white no-underline transition-all hover:-translate-y-0.5 hover:bg-[#078fc5]"
+                    >
+                        Get a quote <ArrowUpRight size={16} strokeWidth={2} />
+                    </Link>
+
                 </div>
             </section>
 
@@ -144,7 +144,21 @@ export default function HomePage() {
                         <img src="/hh.jpg" alt="HH client logo" />
                         <img src="/levene.jpg" alt="Levene client logo" />
                         <img src="/nnpc.png" alt="NNPC client logo" />
+                    </div>
+                    <div>
 
+                        <video
+                            src="https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790376590/TOE_exb9a1.mp4"
+                            //   poster={activeVideo.poster}
+                            // autoPlay
+                            muted
+                            playsInline
+                            controls
+                            preload="metadata"
+                            className="h-full w-full object-cover"
+                        >
+                            Your browser does not support the video tag.
+                        </video>
                     </div>
                 </div>
             </section>

@@ -23,13 +23,13 @@ const galleryVideos = [
   },
   {
     title: "Halhad Foundation",
-    src: "https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790376783/HALHAD_Foundation_2_dr4z0a.mp4",
+    src: "https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790378950/HALHAD_Foundation_2_2_ikkykw.mp4",
     poster:
       "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261858/DJI_0306.JPG-compressed_dqz8jg.webp",
   },
   {
     title: "Halhad Foundation Founder's Speech",
-    src: "https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790376776/HALHAD_Foundation_Founders_Speech_2_2_gfzbfq.mp4",
+    src: "https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790378935/HALHAD_Foundation_Founders_Speech_2_2_2_nahr7d.mp4",
     poster:
       "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790377499/Screenshot_2026-09-26_000438_ir09ok.png",
   },
