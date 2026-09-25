@@ -106,7 +106,7 @@ export default function ImageGallery() {
 
       <div
         ref={thumbnailStripRef}
-        className="mt-5 flex justify-center snap-x overflow-x-auto overscroll-x-contain pb-2 scroll-smooth [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="mt-5 flex justify-start snap-x overflow-x-auto overscroll-x-contain pb-2 scroll-smooth /sm:justify-center [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
         {galleryLinks.map((link, index) => {
           const isActive = index === activeIndex;
