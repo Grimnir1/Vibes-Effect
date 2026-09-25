@@ -2,14 +2,55 @@ import Hero from "../components/Hero1";
 import CTA from "../components/CTA";
 import HomeServices from "../components/HomeServices";
 import VideoGallery from "../components/VideoGallery";
+import SEO from "../components/SEO";
+import { PAGE_META } from "../lib/seoMeta";
+import { createFaqStructuredData, createProfessionalServiceStructuredData } from "../lib/siteMeta";
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
+
+const homeFaq = [
+    {
+        title: "How much does video production cost?",
+        description: "Video production costs vary based on the length of coverage, crew size, equipment, travel, editing, and final deliverables. Vibes Effect Media provides a clear, customized proposal based on your event schedule and goals, so you know exactly what is included before booking.",
+    },
+    {
+        title: "What does a video production company do?",
+        description: "A video production company plans, captures, edits, and delivers professional video content for businesses and organizations. Vibes Effect Media produces conference recaps, corporate interviews, testimonials, brand films, event highlights, and supporting photography designed for marketing, communications, social media, and future promotions.",
+    },
+    {
+        title: "Do you offer both video and photography for the same event?",
+        description: "Yes, we provide video and photography coverage through one coordinated team. We can handle event photography, recap videos, interviews, professional headshots, and other visual needs together—giving you one point of contact and a consistent look across every final deliverable.",
+    },
+    {
+        title: "How far in advance should we book your team?",
+        description: "We recommend booking as soon as your event dates and location are confirmed. Four to eight weeks is typically enough for smaller events, while large conferences and multi-day productions should ideally be booked several months in advance to secure the right team and equipment.",
+    },
+    {
+        title: "Do you travel outside Abuja for events?",
+        description: "Yes, Vibes Effect Media provides corporate photography and video production nationwide. Our team regularly travels from Abuja to cover conferences, corporate events, private gatherings, interviews, and headshot experiences across the country, with all necessary travel costs clearly outlined in your proposal.",
+    },
+    {
+        title: "How long does it take to receive our final video and photos?",
+        description: "Final event photos are typically delivered within five business days, while completed videos are generally delivered within fourteen business days. Your exact delivery schedule will be confirmed before the event and may vary depending on the project size, number of deliverables, and revision requirements.",
+    },
+    {
+        title: "What types of corporate video do you produce?",
+        description: "We produce conference recap videos, corporate interviews, customer testimonials, brand films, event highlight videos, promotional content, training videos, and social media clips. Each project is planned around your audience, communication goals, preferred platforms, and the specific story you need to tell.",
+    },
+];
 
 
 
 export default function HomePage() {
     return (
         <>
+            <SEO
+                meta={PAGE_META.home}
+                structuredData={[
+                    createProfessionalServiceStructuredData(),
+                    createFaqStructuredData(homeFaq),
+                ]}
+            />
             <Hero />
             <section className="py-12 md:py-20 px-4 md:px-20 text-blue-700 mx-auto max-w-4xl">
                 {/* <h1 className="text-header-lg text-blue-700 text-center/">Corparate photography and Event coverage, Handled by professionals</h1>
@@ -110,39 +151,12 @@ export default function HomePage() {
 
             <section className="py-12 md:py-20  px-4 max-w-7xl md:px-20 text-blue-700/ mx-auto">
                 <h2 className="text-header-lg mb-10 text-center text-blue-700">Frequently Asked Questions</h2>
-                <div className="mx-auto pb-10 items-start justify-center flex flex-col gap-4">
-                    <h1 className="text-header text-blue-700">How much does video production cost?</h1>
-                    <p>Video production costs vary based on the length of coverage, crew size, equipment, travel, editing, and final deliverables. Vibes Effect Media provides a clear, customized proposal based on your event schedule and goals, so you know exactly what is included before booking.</p>
-                </div>
-                <div className="mx-auto pb-10 items-start justify-center flex flex-col gap-4">
-                <h1 className="text-header text-blue-700">What does a video production company do?</h1>
-                <p>A video production company plans, captures, edits, and delivers professional video content for businesses and organizations. Vibes Effect Media produces conference recaps, corporate interviews, testimonials, brand films, event highlights, and supporting photography designed for marketing, communications, social media, and future promotions.</p>
-                </div>
-                <div className="mx-auto pb-10 items-start justify-center flex flex-col gap-4">
-                    <h1 className="text-header text-blue-700">Do you offer both video and photography for the same event?</h1>
-                    <p>Yes, we provide video and photography coverage through one coordinated team. We can handle event photography, recap videos, interviews, professional headshots, and other visual needs together—giving you one point of contact and a consistent look across every final deliverable.</p>
-                </div>
-                <div className="mx-auto pb-10 items-start justify-center flex flex-col gap-4">
-                    <h1 className="text-header text-blue-700">How far in advance should we book your team?</h1>
-                    <p>We recommend booking as soon as your event dates and location are confirmed. Four to eight weeks is typically enough for smaller events, while large conferences and multi-day productions should ideally be booked several months in advance to secure the right team and equipment.</p>
-                </div>
-                <div className="mx-auto pb-10 items-start justify-center flex flex-col gap-4">
-                    <h1 className="text-header text-blue-700">Do you travel outside Abuja for events?</h1>
-                    <p>Yes, Vibes Effect Media provides corporate photography and video production nationwide. Our team regularly travels from Abuja to cover conferences, corporate events, private gatherings, interviews, and headshot experiences across the country, with all necessary travel costs clearly outlined in your proposal.</p>
-                </div>
-                <div className="mx-auto pb-10 items-start justify-center flex flex-col gap-4">
-                    <h1 className="text-header text-blue-700">How long does it take to receive our final video and photos?</h1>
-                    <p>Final event photos are typically delivered within five business days, while completed videos are generally delivered within fourteen business days. Your exact delivery schedule will be confirmed before the event and may vary depending on the project size, number of deliverables, and revision requirements.</p>
-                </div>
-                <div className="mx-auto pb-10 items-start justify-center flex flex-col gap-4">
-                    <h1 className="text-header text-blue-700">What types of corporate video do you produce?</h1>
-                    <p>We produce conference recap videos, corporate interviews, customer testimonials, brand films, event highlight videos, promotional content, training videos, and social media clips. Each project is planned around your audience, communication goals, preferred platforms, and the specific story you need to tell.</p>
-                </div>
-                {/* <div className="mx-auto pb-10 items-start justify-center flex flex-col gap-4">
-                    <h1 className="text-header text-blue-700">Are you insured for corporate and event shoots?</h1>
-                    <p>Yes, Vibes Effect Media is fully insured for corporate photography, video production, conferences, and private events. We can provide a certificate of insurance when required by your company, venue, event planner, or production partner before the scheduled event.</p>
-                </div> */}
-
+                {homeFaq.map((item) => (
+                    <div key={item.title} className="mx-auto pb-10 items-start justify-center flex flex-col gap-4">
+                        <h3 className="text-header text-blue-700">{item.title}</h3>
+                        <p>{item.description}</p>
+                    </div>
+                ))}
             </section>
             <CTA />
         </>

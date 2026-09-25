@@ -1,9 +1,12 @@
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
+import SEO from "../components/SEO";
+import { PAGE_META } from "../lib/seoMeta";
 
 export default function WCUpagePage() {
     return (
         <section>
+            <SEO meta={PAGE_META.whyChooseUs} />
             <div className="mx-auto mt-14 md:mt-36 max-w-6xl p-5">
                 <h1 className="text-header-lg max-w-5xl mx-auto mb-10">12 Reasons You Should Choose Vibes Effect Media.</h1>
                 <span>Planning a conference or corporate event is challenging, but finding the right photography and videography team shouldn’t be. Here are 12 reasons why Vibes Effect Media is the perfect choice for your event:</span>

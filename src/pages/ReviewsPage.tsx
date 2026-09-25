@@ -1,4 +1,6 @@
 import CTA from "../components/CTA";
+import SEO from "../components/SEO";
+import { PAGE_META } from "../lib/seoMeta";
 
 
 export default function ReviewsPage() {
@@ -28,6 +30,7 @@ export default function ReviewsPage() {
 
     return (
         <section className="bg-[#f5f5f5] max-w-7xl/ mx-auto">
+            <SEO meta={PAGE_META.reviews} />
             <div className="mx-auto mt-14 md:mt-20 max-w-6xl p-5 border-b border-blue-700">
                 <h1 className="text-header-lg text-center text-blue-700">Read Raves & Reviews From Our Past Clients</h1>
             </div>

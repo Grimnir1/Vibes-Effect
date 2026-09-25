@@ -3,6 +3,9 @@ import { Link } from "react-router-dom";
 import VideoGallery from "../components/VideoGallery";
 import CTA from "../components/CTA";
 import ProcessAccordion from "../components/ProcessAccordion";
+import SEO from "../components/SEO";
+import { PAGE_META } from "../lib/seoMeta";
+import { createFaqStructuredData } from "../lib/siteMeta";
 
 const productionSteps = [
     {
@@ -57,6 +60,7 @@ const Faq = [
 export default function VideoProductionPage() {
     return (
         <>
+            <SEO meta={PAGE_META.videoProduction} structuredData={createFaqStructuredData(Faq)} />
             <section>
                 <div className="mx-auto mt-14 md:mt-36 text-center text-blue-700 max-w-6xl p-5">
                     <h1 className="text-header-lg max-w-5xl mx-auto mb-10">Corporate Video Production</h1>

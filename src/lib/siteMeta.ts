@@ -6,8 +6,11 @@ export const SITE = {
     "Vibes Effect Media specializes in professional corporate visual storytelling and documentation. We provide comprehensive coverage for corporate events, training programs, CSR initiatives, brand storytelling, and project documentation across Nigeria and beyond.",
   defaultKeywords:
     'corporate events Nigeria, training documentation, CSR storytelling, corporate branding, project documentation, business event coverage, corporate photography, executive portraits, impact documentation, corporate storytelling, board meetings, AGM coverage, product launches, capacity building, visual reporting, brand communication, workplace culture, project milestones, stakeholder engagement, corporate visual content',
-  contactPhone: '+234 812 345 6789',
+  contactPhone: '+234 814 198 4085',
   contactEmail: 'business.vibeseffectmedia@gmail.com',
+  addressLocality: 'Abuja',
+  addressRegion: 'FCT',
+  twitterHandle: '@vibes_effects',
   openingHours: {
     dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
     opens: '08:00',
@@ -54,6 +57,8 @@ export function createProfessionalServiceStructuredData() {
       "Nigeria's premier corporate visual documentation partner, specializing in professional coverage of corporate events, training programs, CSR initiatives, and brand storytelling.",
     address: {
       '@type': 'PostalAddress',
+      addressLocality: SITE.addressLocality,
+      addressRegion: SITE.addressRegion,
       addressCountry: 'Nigeria',
     },
     url: SITE.url,
@@ -111,5 +116,26 @@ export function createAboutPageStructuredData() {
         'Corporate Communication',
       ],
     },
+  };
+}
+
+/**
+ * Builds FAQPage structured data from the same { title, description } pair each
+ * page already renders, so the markup and the schema can never drift apart.
+ */
+export function createFaqStructuredData(
+  items: ReadonlyArray<{ title: string; description: string }>,
+) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: items.map((item) => ({
+      '@type': 'Question',
+      name: item.title,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.description,
+      },
+    })),
   };
 }

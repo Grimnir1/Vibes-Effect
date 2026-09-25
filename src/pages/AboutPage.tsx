@@ -1,7 +1,11 @@
+import SEO from "../components/SEO";
+import { PAGE_META } from "../lib/seoMeta";
+import { createAboutPageStructuredData } from "../lib/siteMeta";
 
 export default function AboutPage() {
   return (
     <main className="bg-white text-[#071422]">
+      <SEO meta={PAGE_META.about} structuredData={createAboutPageStructuredData()} />
       <section className="mx-auto max-w-290 px-6 pb-20 pt-32 sm:px-10 lg:px-12 lg:pt-40">
         <header className="text-center">
           <p className="mb-5 text-[10px] font-bold uppercase tracking-[0.28em] text-[#159fce]">Vibes Effect Media</p>

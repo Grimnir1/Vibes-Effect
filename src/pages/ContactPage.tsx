@@ -2,6 +2,7 @@ import { useState } from "react";
 import type { FormEvent } from "react";
 import { ArrowUpRight, CalendarDays, Check, Clock3, Mail, MapPin, Phone } from "lucide-react";
 import SEO from "../components/SEO";
+import { PAGE_META } from "../lib/seoMeta";
 import ImageGallery from "../components/ImageGallery";
 const contactDetails = [
   { icon: Mail, label: "Email us", value: "business.vibeseffectmedia@gmail.com", href: "mailto:business.vibeseffectmedia@gmail.com" },
@@ -19,7 +20,7 @@ export default function ContactPage() {
 
   return (
     <>
-      <SEO title="Contact Us" description="Tell Vibes Effect Media about your next event, campaign, or storytelling project." url="/contact" />
+      <SEO meta={PAGE_META.contact} />
 
       <main className="overflow-hidden bg-[#f7f8fa] pt-[76px] text-[#071422]">
         <section className="relative isolate overflow-hidden bg-[#071422] px-5 py-20 text-white sm:px-8 sm:py-24 lg:px-12 lg:py-28">

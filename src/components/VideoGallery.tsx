@@ -31,7 +31,7 @@ const galleryVideos = [
     title: "Halhad Foundation Founder's Speech",
     src: "https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790376776/HALHAD_Foundation_Founders_Speech_2_2_gfzbfq.mp4",
     poster:
-      "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261858/DJI_0306.JPG-compressed_dqz8jg.webp",
+      "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790377499/Screenshot_2026-09-26_000438_ir09ok.png",
   },
   
 ];
@@ -83,7 +83,7 @@ export default function VideoGallery() {
           key={activeVideo.src}
           src={activeVideo.src}
           poster={activeVideo.poster}
-          autoPlay
+          // autoPlay
           muted
           playsInline
           controls

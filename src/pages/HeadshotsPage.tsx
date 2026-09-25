@@ -4,6 +4,9 @@ import Hero from "../components/Hero";
 import ImageGallery2 from "../components/ImageGallery2";
 import ProcessAccordion from "../components/ProcessAccordion";
 import CTA from "../components/CTA";
+import SEO from "../components/SEO";
+import { PAGE_META } from "../lib/seoMeta";
+import { createFaqStructuredData } from "../lib/siteMeta";
 
 const productionSteps = [
     {
@@ -47,7 +50,7 @@ const Faq = [
     },
     {
         title: "Do you travel for conference headshots?",
-        description: "Yes, Vibes Effect Media provides conference headshots in Houston and at events nationwide. Our team travels with the necessary photography, lighting, and delivery equipment to create a consistent professional experience, with transportation, lodging, and other travel expenses clearly included in your proposal.",
+        description: "Yes, Vibes Effect Media provides conference headshots in Abuja and at events nationwide. Our team travels with the necessary photography, lighting, and delivery equipment to create a consistent professional experience, with transportation, lodging, and other travel expenses clearly included in your proposal.",
     },
     {
         title: "How do attendees receive and download their photos?",
@@ -59,6 +62,7 @@ const Faq = [
 export default function HeadshotsPage() {
     return (
         <>
+            <SEO meta={PAGE_META.headshots} structuredData={createFaqStructuredData(Faq)} />
             <Hero title="Event Headshots" backgroundUrl="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790283627/NBC_75-35-compressed_d5n0gr.webp" />
             <section>
                 <div className="mx-auto mt-7 md:mt-18 text-center text-blue-700 max-w-6xl p-5">

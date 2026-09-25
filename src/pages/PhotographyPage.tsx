@@ -4,6 +4,9 @@ import Hero from "../components/Hero";
 import ImageGallery from "../components/ImageGallery";
 import ProcessAccordion from "../components/ProcessAccordion";
 import CTA from "../components/CTA";
+import SEO from "../components/SEO";
+import { PAGE_META } from "../lib/seoMeta";
+import { createFaqStructuredData } from "../lib/siteMeta";
 
 const productionSteps = [
     {
@@ -39,7 +42,7 @@ const Faq = [
     },
     {
         title: "Do you travel for corporate events?",
-        description: "Yes, Vibes Effect Media provides corporate event photography in Houston and nationwide. Our team regularly travels to photograph multi-day conferences, leadership retreats, corporate celebrations, association events, and nonprofit gatherings, with all necessary travel expenses clearly outlined in your proposal before booking.",
+        description: "Yes, Vibes Effect Media provides corporate event photography in Abuja and nationwide. Our team regularly travels to photograph multi-day conferences, leadership retreats, corporate celebrations, association events, and nonprofit gatherings, with all necessary travel expenses clearly outlined in your proposal before booking.",
     },
     {
         title: "How far in advance should we book a corporate event photographer?",
@@ -58,6 +61,7 @@ const Faq = [
 export default function PhotographyPage() {
     return (
         <>
+            <SEO meta={PAGE_META.photography} structuredData={createFaqStructuredData(Faq)} />
             <Hero title="Corporate Event Photography"  backgroundUrl="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790283627/NBC_75-35-compressed_d5n0gr.webp" />
             <section>
                 <div className="mx-auto mt-7 md:mt-18 text-center text-blue-700 max-w-6xl p-5">
