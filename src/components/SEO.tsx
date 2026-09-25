@@ -51,7 +51,9 @@ const SEO = ({
     : SITE.logoUrl;
   const pageKeywords = keywords || SITE.defaultKeywords;
   const isNoindex = noindex ?? (meta ? !meta.indexable : false);
-  const robots = isNoindex ? 'noindex, nofollow' : 'index, follow';
+  // `follow` is kept alongside `noindex` so placeholder pages still pass link
+  // equity through the navbar and footer while staying out of the index.
+  const robots = isNoindex ? 'noindex, follow' : 'index, follow';
 
   return (
     <Helmet>
