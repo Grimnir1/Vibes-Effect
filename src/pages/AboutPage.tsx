@@ -1,4 +1,5 @@
 import SEO from "../components/SEO";
+import { Link } from "react-router-dom";
 import { PAGE_META } from "../lib/seoMeta";
 import { createAboutPageStructuredData } from "../lib/siteMeta";
 
@@ -49,9 +50,9 @@ export default function AboutPage() {
                 <a href="tel:+2348141984085" className="hover:text-[#159fce]">+234 814 198 4085|</a>
                 <a href="mailto:business.vibeseffectmedia@gmail.com" className="underline decoration-[#159fce]/50 underline-offset-4 hover:text-[#159fce]">business.vibeseffectmedia@gmail.com</a>
               </div>
-              <a href="/contact" className="inline-flex min-h-14 items-center justify-center bg-[#12a8e0] px-8 text-[11px] font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-[#071422]">
+              <Link to="/contact" className="inline-flex min-h-14 items-center justify-center bg-[#12a8e0] px-8 text-[11px] font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-[#071422]">
                 We want to work with you!
-              </a>
+              </Link>
             </div>
           </div>
         </div>
