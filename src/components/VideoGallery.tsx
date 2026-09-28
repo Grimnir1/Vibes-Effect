@@ -33,7 +33,12 @@ const galleryVideos = [
     poster:
       "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790377499/Screenshot_2026-09-26_000438_ir09ok.png",
   },
-  
+  {
+    title: "SOMEA 2026",
+    src: "https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790603962/Sequence_02_2_2_oa3qhv.mp4",
+    poster:
+      "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790601920/SOMEA_EVENT_2026_10_-compressed_tx0leo.webp",
+  }
 ];
 
 export default function VideoGallery() {

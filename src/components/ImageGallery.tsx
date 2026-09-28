@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 export const galleryLinks = [
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790240528/VIB_6401_q3sglf-compressed_wditpm.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239464/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-180_zlmra1-compressed_ivqjik.webp",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790601923/SOMEA_EVENT_2026_37_-compressed_xguebr.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261629/NBC_75-40-compressed_aexzg7-compressed_znx9gv.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261595/NBC_75-4_3_aw7vja-compressed_sev5zg.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261610/NBC_75-25_tat8lm-compressed_yguoee.webp",
@@ -15,10 +16,11 @@ export const galleryLinks = [
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261595/NBC_75-4_3_aw7vja-compressed_sev5zg.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790286058/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-26-compressed_rgeh3l.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261616/NBC_75-37_jjw6jj-compressed_bkcreo.webp",
-  // "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261616/NBC_75-37_jjw6jj-compressed_bkcreo.webp",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790601920/SOMEA_EVENT_2026_10_-compressed_tx0leo.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790283627/NBC_75-24-compressed_ewd381.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239461/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-171_h7qyvf-compressed_vfycpk.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790283625/DSC_7546-compressed_ei7bzt.webp",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790601922/SOMEA_EVENT_2026_14_-compressed_ydnlek.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790272621/VIB_6394_xrfmfp-compressed_v1ibcf.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790241249/DAY_1_PRADO_POWER_2026_RETREAT_98_ntxymg-compressed_mldqfs.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790272602/VIB_4614_nwyyi5-compressed_vkybko.webp",
@@ -26,6 +28,7 @@ export const galleryLinks = [
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239439/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-10_dvzava-compressed_tqkllw.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790283626/NBC_75-11-compressed_w1zczk.webp",
   "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790240518/VIB_6171_vsnqh3-compressed_teu7to.webp",
+  "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790601923/SOMEA_EVENT_2026_35_-compressed_wqmswr.webp"
 
   
 ];

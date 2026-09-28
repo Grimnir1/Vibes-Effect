@@ -100,7 +100,7 @@ export default function PhotographyPage() {
                         <h2 className="text-xs md:text-lg  mb-2">Charity & Fundraising Events</h2>
                     </div>
                     <div className="text-center">
-                        <img className="h-32 md:h-128 w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261625/NBC_75-9-compressed_jgnhax-compressed_ftfyv7.webp" alt="Brand and milestone video" />
+                        <img className="h-32 md:h-128 w-full object-cover object-top" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790601921/SOMEA_EVENT_2026_22_-compressed_lwka7x.webp" alt="Brand and milestone video" />
                         <h2 className="text-xs md:text-lg  mb-2">Awards Ceremonies & Galas</h2>
                     </div>
                 </div>
