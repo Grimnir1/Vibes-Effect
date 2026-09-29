@@ -53,10 +53,24 @@ export default function HomePage() {
             />
             <Hero />
             <section className="py-12 md:py-20 px-4 md:px-20 text-blue-700 mx-auto max-w-4xl">
-                {/* <h1 className="text-header-lg text-blue-700 text-center/">Corparate photography and Event coverage, Handled by professionals</h1>
-                <p>Vibes Effect Media covers corporate events, summits and conferences, providing video and photography services for companies, associations, and nonprofits. We show up with a crew that knows how to stay out of the way, communicate before the event instead of during it, and turn footage around on a schedule you can put in front of a client. You run the event. We handle the camera.</p> */}
+                <div></div>
                 <h1 className="text-header-lg text-blue-700  text-center/">Corporate Event Media, Handled by One Team</h1>
                 <p className="">Vibes Effect Media Ltd is an video production and photography team covering corporate events and conferences for associations, nonprofits, and companies. With experienced professionals, clear communication, and dependable turnaround times, we ensure every keynote, connection, and important moment is captured properly, so you can stay focused on delivering a successful event.</p>
+                <div className="">
+
+                        <video
+                            src="https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790376590/TOE_exb9a1.mp4"
+                            //   poster={activeVideo.poster}
+                            // autoPlay
+                            muted
+                            playsInline
+                            controls
+                            preload="metadata"
+                            className="h-full w-full maw-w-2xl object-cover"
+                        >
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
             </section>
             <HomeServices />
             <section className="py-12 md:py-20 px-4 max-w-7xl md:px-20 text-blue-700 mx-auto">
@@ -145,21 +159,7 @@ export default function HomePage() {
                         <img src="/levene.jpg" alt="Levene client logo" />
                         <img src="/nnpc.png" alt="NNPC client logo" />
                     </div>
-                    <div>
-
-                        <video
-                            src="https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790376590/TOE_exb9a1.mp4"
-                            //   poster={activeVideo.poster}
-                            // autoPlay
-                            muted
-                            playsInline
-                            controls
-                            preload="metadata"
-                            className="h-full w-full object-cover"
-                        >
-                            Your browser does not support the video tag.
-                        </video>
-                    </div>
+                    
                 </div>
             </section>
 
