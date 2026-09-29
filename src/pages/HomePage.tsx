@@ -73,7 +73,7 @@ export default function HomePage() {
                 </div>
                 <div>
                     <div className="grid h-114 grid-cols-1 grid-rows-[360px_96px] md:h-105 md:grid-cols-2 md:grid-rows-1">
-                        <img className="h-full w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790239464/2025_NIGERIAN_INTERNATIONAL_TEA_FESTIVAL-180_zlmra1-compressed_ivqjik.webp" alt="Nigerian International Tea Festival event coverage" />
+                        <img className="h-full w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261627/NBC-_-75-24.jpg-compressed_utgzdi-compressed_cgntzr.webp" alt="Nigerian International Tea Festival event coverage" />
                         <p className="flex h-full items-center justify-center p-4 text-center md:text-2xl">Video, photography, interviews, and headshots handled together</p>
                     </div>
                     <div className="grid h-114 grid-cols-1 grid-rows-[360px_96px] md:h-105 md:grid-cols-2 md:grid-rows-1">
@@ -81,7 +81,7 @@ export default function HomePage() {
                         <p className="flex h-full items-center justify-center p-4 text-center md:order-1 md:text-2xl">One reliable point of contact from planning through delivery</p>
                     </div>
                     <div className="grid h-114 grid-cols-1 grid-rows-[360px_96px] md:h-105 md:grid-cols-2 md:grid-rows-1">
-                        <img className="h-full w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790241160/DAY_1_PRADO_POWER_2026_RETREAT_11_v2gdnr-compressed_el1xar.webp" alt="Prado Power retreat event coverage" />
+                        <img className="h-full w-full object-cover" src="https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790691492/NBC-_-75-94.jpg-compressed_aolfqq.webp" alt="Prado Power retreat event coverage" />
 
                         <p className="flex h-full items-center justify-center p-4 text-center md:text-2xl">A consistent, professional look across every deliverable</p>
                     </div>

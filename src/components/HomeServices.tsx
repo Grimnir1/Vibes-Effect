@@ -34,7 +34,7 @@ const services = [
         title: 'Corporate Headshots And Event Headshot Booths',
         description: 'Professional headshot photography for your team, events and marketing materials',
         linkLabel: 'See headshots and booths',
-        image: 'https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790262405/NNPC_IT_LEADERSHIP_RETREAT_2026_HEADSHOT_15_-compressed_of2cwt.webp',
+        image: 'https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790262456/VIB_1133_qu5lvw-compressed_b92shp.webp',
         alt: 'Event headshot booth in use',
         focus: 'object-top',
     },
