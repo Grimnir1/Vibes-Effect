@@ -22,6 +22,12 @@ const galleryVideos = [
       "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790261858/DJI_0306.JPG-compressed_dqz8jg.webp",
   },
   {
+    title: "PradoPower",
+    src: "https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790716258/PradoPower1_udcjsm.mp4",
+    poster:
+      "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790241177/DAY_1_PRADO_POWER_2026_RETREAT_12_gdxf4b-compressed_rfvph1.webp",
+  },
+  {
     title: "Halhad Foundation",
     src: "https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790378950/HALHAD_Foundation_2_2_ikkykw.mp4",
     poster:
@@ -38,6 +44,12 @@ const galleryVideos = [
     src: "https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790603962/Sequence_02_2_2_oa3qhv.mp4",
     poster:
       "https://res.cloudinary.com/dzdnu1rsc/image/upload/v1790601920/SOMEA_EVENT_2026_10_-compressed_tx0leo.webp",
+  },
+  {
+    title: "PradoPower",
+    src: "https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790716261/PradoPower2_c5qjha.mp4",
+    poster:
+      "/pradoPower.png",
   }
 ];
 
