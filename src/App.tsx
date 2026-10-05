@@ -2,10 +2,12 @@ import {
   Route, 
   Routes, useLocation } from "react-router-dom";
 import { useEffect } from "react";
+
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import PageLoader from "./components/PageLoader";
 import { useLoading } from "./context/LoadingContext";
+import PageNotFound from "./pages/PageNotFound";
 
 
 import HomePage from "./pages/HomePage";
@@ -47,7 +49,11 @@ function App() {
         <Route path="/reviews" element={<ReviewsPage />} />
         <Route path="/video-production" element={<VideoProductionPage />} />
         <Route path="/why-chose-us" element={<WCUpagePage />} />
-    
+
+
+
+        <Route path="*" element={<PageNotFound />} />
+
 
       </Routes>
       <Footer />
