@@ -55,7 +55,7 @@ export default function HomePage() {
             <section className="py-12 md:py-20 px-4 md:px-20 text-blue-700 mx-auto max-w-4xl">
                 <div>
                     <h1 className="text-header-lg text-blue-700  text-center/">Corporate Event Media, Handled by One Team</h1>
-                    <p className="">Vibes Effect Media Ltd is an video production and photography team covering corporate events and conferences for associations, nonprofits, and companies. With experienced professionals, clear communication, and dependable turnaround times, we ensure every keynote, connection, and important moment is captured properly, so you can stay focused on delivering a successful event.</p>
+                    <p className="">Vibes Effect Media Ltd is a video production and photography team covering corporate events and conferences for associations, nonprofits, and companies. With experienced professionals, clear communication, and dependable turnaround times, we ensure every keynote, connection, and important moment is captured properly, so you can stay focused on delivering a successful event.</p>
                 </div>
                 <div className=" max-w-2xl">
 
