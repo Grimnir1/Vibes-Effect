@@ -1,5 +1,12 @@
 {
   "buildCommand": "npm install --legacy-peer-deps && npm run build",
+  "redirects": [
+    {
+      "source": "/mainsitemap.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",
