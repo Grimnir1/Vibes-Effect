@@ -1,38 +1,5 @@
 {
   "buildCommand": "npm install --legacy-peer-deps && npm run build",
-  "redirects": [
-    
-    {
-      "source": "/gallery/corporateheadshots",
-      "destination": "/headshots",
-      "permanent": true
-    },
-    {
-      "source": "/gallery/event",
-      "destination": "/photography",
-      "permanent": true
-    },
-    {
-      "source": "/gallery/portrait",
-      "destination": "/headshots",
-      "permanent": true
-    },
-    {
-      "source": "/gallery/wedding",
-      "destination": "/photography",
-      "permanent": true
-    },
-    {
-      "source": "/gallery",
-      "destination": "/photography",
-      "permanent": true
-    },
-    {
-      "source": "/services",
-      "destination": "/video-production",
-      "permanent": true
-    }
-  ],
   "rewrites": [
     {
       "source": "/(.*)",

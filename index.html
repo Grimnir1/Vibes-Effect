@@ -3,28 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <!--
-      Not managed by react-helmet-async, so deliberately left without data-rh.
-      If it were marked, Helmet would delete it, because Helmet never emits this tag.
-    -->
     <meta name="google-site-verification" content="2JNdXP7v03F7lXkx_NOKvZ-iXBsqFB_E_GfI9aTj2FA" />
 
-    <!--
-      Fallback metadata for the initial HTML response, and for scrapers that do not
-      run JavaScript (Twitter, Facebook and LinkedIn link previews).
-
-      Every tag below carries data-rh="true" because react-helmet-async only ever
-      reconciles tags with that attribute — its updateTags() query is
-      `head.querySelectorAll('<type>[data-rh]')`. Without it, <SEO /> ADDS its own
-      canonical/description/og/twitter tags alongside these, so the document ships
-      two conflicting rel=canonical values and Lighthouse fails the audit.
-
-      Only mark tags that <SEO /> emits on every route: a data-rh tag Helmet does
-      not re-emit for the current route is removed from the head.
-
-      Keep these values aligned with PAGE_META.home in src/lib/seoMeta.ts.
-    -->
     <title>Corporate Event Media, Handled by One Team | Vibes Effect Media</title>
     <meta data-rh="true" name="title" content="Corporate Event Media, Handled by One Team | Vibes Effect Media" />
     <meta
@@ -46,7 +26,7 @@
 
     <!-- Open Graph / Facebook -->
     <meta data-rh="true" property="og:type" content="website" />
-    <meta data-rh="true" property="og:url" content="https://www.vibeseffectmedia.com/" />
+    <meta data-rh="true" property="og:url" content="https://vibeseffectmedia.com/" />
     <meta data-rh="true" property="og:title" content="Corporate Event Media, Handled by One Team | Vibes Effect Media" />
     <meta
       data-rh="true"
@@ -60,7 +40,7 @@
     <!-- Twitter -->
     <meta data-rh="true" name="twitter:card" content="summary_large_image" />
     <meta data-rh="true" name="twitter:site" content="@vibes_effects" />
-    <meta data-rh="true" name="twitter:url" content="https://www.vibeseffectmedia.com/" />
+    <meta data-rh="true" name="twitter:url" content="https://vibeseffectmedia.com/" />
     <meta data-rh="true" name="twitter:title" content="Corporate Event Media, Handled by One Team | Vibes Effect Media" />
     <meta
       data-rh="true"
@@ -70,7 +50,7 @@
     <meta data-rh="true" name="twitter:image" content="https://vibeseffectmedia.com/cannon.png" />
 
     <!-- Canonical URL -->
-    <link data-rh="true" rel="canonical" href="https://www.vibeseffectmedia.com/" />
+    <link data-rh="true" rel="canonical" href="https://vibeseffectmedia.com/" />
 
     <!-- Preconnect for Performance -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />

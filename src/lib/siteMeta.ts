@@ -1,7 +1,7 @@
 export const SITE = {
   name: 'Vibes Effect Media',
-  url: 'https://www.vibeseffectmedia.com',
-  logoUrl: 'https://www.vibeseffectmedia.com/logo.png',
+  url: 'https://vibeseffectmedia.com',
+  logoUrl: 'https://vibeseffectmedia.com/logo.png',
   defaultDescription:
     "Vibes Effect Media specializes in professional corporate visual storytelling and documentation. We provide comprehensive coverage for corporate events, training programs, CSR initiatives, brand storytelling, and project documentation across Nigeria and beyond.",
   defaultKeywords:
