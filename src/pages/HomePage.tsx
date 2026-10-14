@@ -57,19 +57,6 @@ export default function HomePage() {
                     <h1 className="text-header-lg text-blue-700  text-center/">Corporate Event Media, Handled by One Team</h1>
                     <p className="">Vibes Effect Media Ltd is a video production and photography team covering corporate events and conferences for associations, nonprofits, and companies. With experienced professionals, clear communication, and dependable turnaround times, we ensure every keynote, connection, and important moment is captured properly, so you can stay focused on delivering a successful event.</p>
                 </div>
-                <div className=" max-w-2xl">
-
-                        <video
-                            src="https://res.cloudinary.com/dzdnu1rsc/video/upload/v1790376590/TOE_exb9a1.mp4"
-                            muted
-                            playsInline
-                            controls
-                            preload="metadata"
-                            className="h-full w-full object-cover"
-                        >
-                            Your browser does not support the video tag.
-                        </video>
-                    </div>
             </section>
             <HomeServices />
             <section className="py-12 md:py-20 px-4 max-w-7xl md:px-20 text-blue-700 mx-auto">
